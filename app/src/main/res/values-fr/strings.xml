@@ -1,0 +1,449 @@
+﻿<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <string name="duckDuckGoLogoDescription">Logo DuckDuckGo</string>
+    <string name="duckDuckGoPrivacySimplified">Le respect de votre vie privée, simplifié.</string>
+    <string name="yes">Oui</string>
+    <string name="no">Non</string>
+    <string name="search">Rechercher</string>
+
+    <!-- Onboarding Activity -->
+    <string name="onboardingDefaultBrowserDescription">Accédez systématiquement aux paramètres pour faire des recherches et naviguer avec DuckDuckGo.</string>
+    <string name="onboardingDefaultBrowserTitle">Faites de DuckDuckGo votre appli par défaut</string>
+
+    <!-- Default Browser -->
+    <string name="cannotLaunchDefaultAppSettings">Impossible de lancer l\'écran des paramètres par défaut de l\'application</string>
+    <string name="settingsDefaultBrowserEnabled">Définir comme navigateur par défaut</string>
+    <string name="defaultBrowserMaybeLater">Peut-être plus tard</string>
+    <string name="defaultBrowserLetsDoIt">Allons-y !</string>
+    <string name="defaultBrowserDescriptionNoDefault">Des liens ouverts en toute tranquillité d\'esprit, à chaque fois.</string>
+    <string name="defaultBrowserInstructions">Sélectionnez DuckDuckGo et appuyez sur <font color="#678fff"> Toujours </font>.</string>
+
+    <!-- Browser Activity -->
+    <string name="browserPopupMenu">Menu du navigateur</string>
+    <string name="refresh">Actualiser</string>
+    <string name="back">Retour</string>
+    <string name="forward">Avancer</string>
+
+    <string name="omnibarInputHint">Faire des recherches ou saisir l\'URL</string>
+    <string name="clearButtonContentDescription">Effacer la recherche</string>
+    <string name="no_compatible_third_party_app_installed">Aucune application compatible installée</string>
+    <string name="addBookmarkMenuTitle">Ajouter un signet</string>
+    <string name="requestDesktopSiteMenuTitle">Site en version bureau</string>
+
+    <!-- Downloading files -->
+    <string name="downloadImage">Télécharger l\'image</string>
+    <string name="permissionRequiredToDownload">Le téléchargement nécessite une autorisation de stockage</string>
+    <string name="downloadComplete">Téléchargement terminé.</string>
+    <string name="downloadFailed">Échec du téléchargement</string>
+    <string name="downloadInProgress">Téléchargement en cours</string>
+
+    <!-- Sharing options -->
+    <string name="options">Options</string>
+    <string name="shareLink">Partager le lien</string>
+    <string name="shareMenuTitle">Partager…</string>
+    <string name="copyUrl">Copier l\'adresse du lien</string>
+
+    <!-- Find in page -->
+    <string name="findInPageMenuTitle">Rechercher dans la page</string>
+    <string name="nextSearchTermDescription">Rechercher le suivant</string>
+    <string name="previousSearchTermDescription">Rechercher le précédent</string>
+    <string name="closeFindInPageButtonDescription">Fermer la recherche en vue de page</string>
+    <string name="findInPageHint">Rechercher dans la page</string>
+
+    <!-- AutoComplete Suggestions -->
+    <string name="editQueryBeforeSubmitting">Modifier la requête avant la recherche</string>
+    <string name="settingsAutocompleteEnabled">Afficher les suggestions de saisie semi-automatique</string>
+
+    <!-- Opening external apps -->
+    <string name="openExternalApp">Ouvrir une application externe</string>
+    <string name="launchingExternalApp">Ouvrir dans une autre application</string>
+    <string name="confirmOpenExternalApp">Souhaitez-vous quitter DuckDuckGo pour afficher ce contenu ?</string>
+    <string name="unableToOpenLink">Impossible d\'ouvrir ce type de lien</string>
+
+    <!-- Tabs -->
+    <string name="tabActivityTitle">Onglets</string>
+    <string name="tabsMenuItem">Onglets</string>
+    <string name="newTabMenuItem">Nouvel onglet</string>
+    <string name="openInNewTab">Ouvrir dans un nouvel onglet</string>
+    <string name="openInNewBackgroundTab">Ouvrir en arrière-plan</string>
+    <string name="openImageInNewTab">Ouvrir l\'image en arrière-plan</string>
+    <string name="faviconContentDescription">Favicon</string>
+    <string name="closeContentDescription">Fermer</string>
+    <string name="closeAllTabsMenuItem">Fermer tous les onglets</string>
+    <string name="closeTab">Fermer onglet</string>
+
+    <!-- Privacy Dashboard Activities -->
+    <string name="privacyProtectionToggle">Protection de la confidentialité du site</string>
+    <string name="privacyProtectionEnabled">PROTECTION DU SITE ACTIVÉE</string>
+    <string name="privacyProtectionDisabled">PROTECTION DU SITE DÉSACTIVÉE</string>
+    <string name="privacyDashboardActivityTitle">Tableau de bord de confidentialité</string>
+    <string name="privacyProtectionUpgraded" tools:ignore="TypographyQuotes">AMÉLIORÉ DE &lt;img src="%d" /&gt; À &lt;img src="%d" /&gt;</string>
+    <string name="privacyGradeContentDescription">Degré de confidentialité</string>
+
+    <string name="httpsGood">Connexion chiffrée</string>
+    <string name="httpsMixed">Connexion de chiffrement mixte</string>
+    <string name="httpsBad">Connexion non chiffrée</string>
+
+    <string name="networksActivityTitle">Réseaux de trackers</string>
+    <string name="networksContentDescription">Réseaux de trackers</string>
+    <string name="networksOverview">Les réseaux de trackers regroupent votre historique Web dans un profil de données vous concernant. Les réseaux majeurs de trackers sont plus nuisibles, car ils peuvent vous suivre et vous cibler sur une plus grande partie du Web.</string>
+
+    <plurals name="trackersFound">
+        <item quantity="one">%s Tracker trouvé</item>
+        <item quantity="other">%s Trackers trouvés</item>
+    </plurals>
+
+    <plurals name="trackerBlocked">
+        <item quantity="one">%s Tracker bloqué</item>
+        <item quantity="other">%s Trackers bloqués</item>
+    </plurals>
+
+    <plurals name="majorNetworksFound">
+        <item quantity="one">%s réseau majeur de trackers trouvé</item>
+        <item quantity="other">%s réseaux majeurs de trackers trouvés</item>
+    </plurals>
+
+    <plurals name="majorNetworksBlocked">
+        <item quantity="one">%s réseau majeur de trackers bloqué</item>
+        <item quantity="other">%s réseaux majeurs de trackers bloqués</item>
+    </plurals>
+
+    <string name="scorecardActivityTitle">Degré de confidentialité</string>
+    <string name="scorecardSiteIsMemberOfMajorNetwork">Le site est un réseau majeur de trackers</string>
+    <string name="scorecardPrivacyGrade">Degré de confidentialité</string>
+    <string name="scorecardEnhancedGrade">Degré amélioré</string>
+
+    <string name="privacyTermsActivityTitle">Pratiques de confidentialité</string>
+    <string name="practicesGood">Bonnes pratiques de confidentialité</string>
+    <string name="practicesMixed">« Pratiques de confidentialité mixtes »</string>
+    <string name="practicesBad">« Mauvaises pratiques de confidentialité »</string>
+    <string name="practicesUnknown">Pratiques de confidentialité inconnues</string>
+    <string name="practicesOverview">Les pratiques de confidentialité indiquent dans quelle mesure les informations personnelles que vous partagez avec un site Web sont protégées.</string>
+    <string name="practicesTosdrLink">Les pratiques de confidentialité résultent de <b><u>ToS;DR</u></b></string>
+    <string name="practicesIconContentGood">Icône de bonne pratique</string>
+    <string name="practicesIconContentBad">Icône de mauvaise pratique</string>
+
+    <string name="networkTrackerSummaryHeader">PRINCIPAUX COUPABLES DES RÉSEAUX DE TRACKER</string>
+    <string name="networkTrackerSummaryNotReady">Nous recueillons toujours des données pour indiquer le nombre de trackers que nous avons bloqués.</string>
+
+    <!-- Fire -->
+    <string name="fireMenu">Effacer les données</string>
+    <string name="fireClearAll">Effacer tous les onglets et données</string>
+    <string name="fireCancel">Annuler</string>
+    <string name="fireDataCleared">Données effacées</string>
+
+    <!-- Settings Activity -->
+    <string name="settingsActivityTitle">Paramètres</string>
+    <string name="settingsMenuItemTitle">Paramètres</string>
+    <string name="settingsHeadingGeneral">Général</string>
+    <string name="settingsHeadingOther">Autre</string>
+    <string name="settingsHeadingPrivacy">Confidentialité</string>
+    <string name="settingsLightTheme">Thème clair</string>
+    <string name="settingsAboutDuckduckgo">À propos de DuckDuckGo</string>
+    <string name="settingsVersion">Version</string>
+    <string name="leaveFeedback">Laisser un commentaire</string>
+
+    <!-- Settings - Automatically clearing data -->
+    <string name="settingsAutomaticallyClearingDialogSave">Enregistrer</string>
+
+    <string name="settingsAutomaticallyClearWhat">Effacer automatiquement…</string>
+    <string name="settingsAutomaticallyClearWhatOptionNone">Aucun</string>
+    <string name="settingsAutomaticallyClearWhatOptionTabs">Onglets</string>
+    <string name="settingsAutomaticallyClearWhatOptionTabsAndData">Onglets et données</string>
+
+    <string name="settingsAutomaticallyClearWhen">Effacer le…</string>
+    <string name="settingsAutomaticallyClearWhenAppExitOnly">Quitter l\'application uniquement</string>
+    <string name="settingsAutomaticallyClearWhenAppExit5Seconds">Quitter l\'application, inactivité pendant 5 secondes</string>
+    <string name="settingsAutomaticallyClearWhenAppExit5Minutes">Quitter l\'application, inactivité pendant 5 minutes</string>
+    <string name="settingsAutomaticallyClearWhenAppExit15Minutes">Quitter l\'application, inactivité pendant 15 minutes</string>
+    <string name="settingsAutomaticallyClearWhenAppExit30Minutes">Quitter l\'application, inactivité pendant 30 minutes</string>
+    <string name="settingsAutomaticallyClearWhenAppExit60Minutes">Quitter l\'application, inactivité pendant 60 minutes</string>
+
+    <!-- About Activity -->
+    <string name="aboutActivityTitle">À propos de nous</string>
+    <string name="aboutDescription">
+        Chez DuckDuckGo, nous établissons la nouvelle norme de confiance en ligne. \n\ Le navigateur de confidentialité DuckDuckGo fournit tous les éléments de confidentialité essentiels dont vous avez besoin pour vous protéger lorsque vous faites des recherches et naviguez sur le Web, notamment le blocage des trackers, le chiffrement plus intelligent et la recherche privée DuckDuckGo.\n\ Après tout, Internet ne devrait pas être aussi effrayant, et obtenir la confidentialité que vous méritez en ligne devrait être aussi simple que de fermer les stores.</string>
+    <string name="aboutMoreLink">Pour en savoir plus, visitez duckduckgo.com/about</string>
+    <string name="no_suggestions">Aucune suggestion</string>
+
+    <!-- Broken Site Activity -->
+    <string name="brokenSiteReportBrokenSiteMenuItem">Signaler un problème de site</string>
+    <string name="brokenSiteHeading">Signaler un problème de site</string>
+    <string name="brokenSiteSubmitted">Merci ! Commentaire envoyé</string>
+    <string name="brokenSitesCategoriesTitle">Décrivez ce qui s\'est passé :</string>
+    <string name="brokenSitesCategoriesHint">Décrivez ce qui s\'est passé</string>
+    <string name="brokenSiteSubmitButton">Envoyer un rapport</string>
+    <string name="brokenSiteDescription">La soumission d\'un rapport anonyme pour signaler le mauvais fonctionnement du site nous aide à déboguer ces problèmes et à améliorer l\'application.</string>
+
+    <string name="brokenSiteCategoryImages">Les images ne se sont pas chargées</string>
+    <string name="brokenSiteCategoryPaywall">Le site m\'a demandé de désactiver</string>
+    <string name="brokenSiteCategoryComments">Les commentaires n\'ont pas été chargés</string>
+    <string name="brokenSiteCategoryVideos">La vidéo n\'a pas été lue</string>
+    <string name="brokenSiteCategoryLinks">Les liens ou les boutons ne fonctionnent pas</string>
+    <string name="brokenSiteCategoryContent">Le contenu est manquant</string>
+    <string name="brokenSiteCategoryLogin">Je ne peux pas me connecter</string>
+    <string name="brokenSiteCategoryUnsupported">Le navigateur est incompatible</string>
+    <string name="brokenSiteCategoryOther">Autre chose</string>
+
+    <!-- Bookmarks Activity -->
+    <string name="bookmarksMenuTitle">Signets</string>
+    <string name="bookmarksActivityTitle">Signets</string>
+    <string name="bookmarkDeleteConfirmMessage">Êtes-vous sûr(e) de vouloir supprimer le signet &lt;b&gt;%s&lt;/b&gt; ?</string>
+    <string name="dialogConfirmTitle">Confirmer</string>
+    <string name="bookmarkAddedFeedback">Signet ajouté</string>
+    <string name="bookmarkTitleHint">Titre du signet</string>
+    <string name="bookmarkUrlHint">URL du signet</string>
+    <string name="dialogSave">Enregistrer</string>
+    <string name="bookmarkTitleEdit">Modifier le signet</string>
+    <string name="noBookmarks">Aucun signet ajouté pour le moment</string>
+    <string name="bookmarkOverflowContentDescription">Plus d\'options pour le signet %s</string>
+    <string name="delete">Supprimer</string>
+    <string name="edit">Modifier</string>
+    <string name="bookmarkEdited">Favori ajouté</string>
+
+    <!-- Widget -->
+    <string name="searchWidgetTextHint">Recherche DuckDuckGo</string>
+
+    <!-- Home Screen Shortcuts -->
+    <string name="addToHome">Ajouter à la page d\'accueil</string>
+
+    <!-- User Survey -->
+    <string name="surveyCtaTitle">Aidez-nous à améliorer l\'application !</string>
+    <string name="surveyCtaDescription">Répondez à notre courte enquête anonyme et faites-nous part de vos commentaires.</string>
+    <string name="surveyCtaLaunchButton">Participer à l\'enquête</string>
+    <string name="surveyCtaDismissButton">Non merci</string>
+    <string name="surveyActivityTitle">Enquête auprès des utilisateurs</string>
+    <string name="surveyTitle">ENQUÊTE DUCKDUCKGO</string>
+    <string name="surveyDismissContentDescription">Ignorer l\'enquête</string>
+    <string name="surveyLoadingErrorTitle">Oh non !</string>
+    <string name="surveyLoadingErrorText">Notre enquête ne se charge pas actuellement.\nVeuillez réessayer plus tard.</string>
+
+    <!-- Add widget -->
+    <string name="addWidgetCtaTitle">Essayez notre widget de recherche !</string>
+    <string name="addWidgetCtaDescription">Ajoutez notre widget de recherche à votre écran d\'accueil pour un accès rapide et facile.</string>
+    <string name="addWidgetCtaAutoLaunchButton">Ajouter un widget</string>
+    <string name="addWidgetCtaInstructionsLaunchButton">Afficher</string>
+    <string name="addWidgetCtaDismissButton">Ignorer</string>
+    <string name="addWidgetInstructionsActivityTitle">Ajouter un widget</string>
+    <string name="addWidgetInstruction1Label">1</string>
+    <string name="addWidgetInstruction1">Appuyez longuement sur votre écran d\'accueil, puis ouvrez le menu des widgets</string>
+    <string name="addWidgetInstruction2Label">2</string>
+    <string name="addWidgetInstruction2">Trouvez le widget DuckDuckGo</string>
+    <string name="addWidgetInstruction3Label">3</string>
+    <string name="addWidgetInstruction3">Faites glisser le widget sur votre écran d\'accueil</string>
+    <string name="addWidgetInstructionsButtonGoHome">Allez à l\'écran d\'accueil</string>
+    <string name="addWidgetInstructionsButtonClose">Fermer</string>
+
+    <!-- App Enjoyment / Rating / Feedback -->
+    <string name="appEnjoymentDialogTitle">Vous appréciez DuckDuckGo ?</string>
+    <string name="appEnjoymentDialogMessage">Nous aimerions avoir votre avis</string>
+    <string name="appEnjoymentDialogPositiveButton">J\'aime bien</string>
+    <string name="appEnjoymentDialogNegativeButton">À améliorer</string>
+
+    <string name="rateAppDialogTitle">Notez l\'application</string>
+    <string name="rateAppDialogMessage">Vos commentaires nous intéressent. Veuillez partager votre appréciation en donnant votre avis.</string>
+    <string name="rateAppDialogPositiveButton">Notez l\'application</string>
+
+    <string name="giveFeedbackDialogTitle">Nous regrettons de l\'apprendre</string>
+    <string name="giveFeedbackDialogMessage">Dites-nous comment nous pouvons améliorer l\'application pour vous</string>
+    <string name="giveFeedbackDialogPositiveButton">Donnez votre avis</string>
+
+    <string name="noThanks">Non merci</string>
+
+    <!-- Notification Channel Names -->
+    <string name="notificationChannelFileDownloading">Téléchargement du fichier</string>
+    <string name="notificationChannelFileDownloaded">Fichier téléchargé</string>
+    <string name="notificationChannelTutorials">Tutoriels</string>
+
+    <!-- Clear Notification -->
+    <string name="clearNotificationTitle">Effacement des données configuré sur manuel</string>
+    <string name="clearNotificationDescription">Personnalisez DuckDuckGo pour effacer automatiquement les données de navigation après chaque session.</string>
+
+    <!-- Privacy Protection Notification -->
+    <string name="privacyProtectionNotificationDefaultTitle">Nous protégeons votre vie privée</string>
+    <string name="privacyProtectionNotificationReportTitle">Votre rapport de confidentialité</string>
+    <string name="privacyProtectionNotificationDefaultDescription">L\'utilisation de l\'application DuckDuckGo protège vos données en bloquant les trackers et en chiffrant les connexions.</string>
+    <string name="privacyProtectionNotificationUpgadeDescription">Vous avez protégé vos données en sécurisant %d connexions non chiffrées lors de l\'utilisation de DuckDuckGo.</string>
+    <string name="privacyProtectionNotificationTrackerDescription">Vous avez protégé vos données en bloquant %d trackers lors de l\'utilisation de DuckDuckGo.</string>
+    <string name="privacyProtectionNotificationBothDescription">Vous avez protégé vos données en bloquant %d trackers et en sécurisant %d connexions non chiffrées lors de l\'utilisation de DuckDuckGo.</string>
+    <string name="privacyProtectionNotificationLaunchButton">Reprendre la navigation</string>
+
+    <!-- Authentication -->
+    <string name="authenticationDialogTitle">Se connecter</string>
+    <string name="authenticationDialogMessage">%s nécessite un nom d\'utilisateur et un mot de passe.</string>
+    <string name="authenticationDialogPositiveButton">Se connecter</string>
+    <string name="authenticationDialogNegativeButton">Annuler</string>
+    <string name="authenticationDialogUsernameHint">Nom d\'utilisateur</string>
+    <string name="authenticationDialogPasswordHint">Mot de passe</string>
+
+    <!-- User-facing label for when a user selects text and might want to search for that text -->
+    <string name="systemTextSearchMessage">Recherche DuckDuckGo</string>
+
+    <!-- App feedback disambiguation -->
+    <string name="feedbackActivityTitle">Partagez vos commentaires</string>
+    <string name="missingBrowserFeaturesTitleLong">Des fonctionnalités du navigateur sont manquantes ou peu satisfaisantes</string>
+    <string name="missingBrowserFeaturesTitleShort">Problèmes de fonctionnalités du navigateur</string>
+    <string name="missingBrowserFeaturesSubtitle">Quelle fonctionnalité de navigation pouvons-nous ajouter ou améliorer ?</string>
+    <string name="missingBrowserFeatureSubReasonNavigation">Naviguer vers l\'avant, vers l\'arrière, actualiser</string>
+    <string name="missingBrowserFeatureSubReasonTabManagement">Créer et gérer les onglets</string>
+    <string name="missingBrowserFeatureSubReasonAdPopups">Bloquer les publicités et les fenêtres contextuelles</string>
+    <string name="missingBrowserFeatureSubReasonVideos">Regarder des vidéos</string>
+    <string name="missingBrowserFeatureSubReasonImages">Interagir avec les images</string>
+    <string name="missingBrowserFeatureSubReasonBookmarks">Créer et gérer les signets</string>
+    <string name="missingBrowserFeatureSubReasonOther">Aucune de ces options</string>
+
+    <string name="websiteNotLoadingTitleLong">Certains sites Web ne se chargent pas correctement</string>
+    <string name="websiteNotLoadingTitleShort">Problèmes de chargement de sites Web</string>
+    <string name="websiteNotLoadingSubtitle">Quel site Web pose problème ?</string>
+
+    <string name="searchNotGoodEnoughTitleLong">La recherche DuckDuckGo n’est pas satisfaisante</string>
+    <string name="searchNotGoodEnoughTitleShort">Problèmes de recherche DuckDuckGo</string>
+    <string name="searchNotGoodEnoughSubtitle">Quelle fonctionnalité de recherche pouvons-nous ajouter ou améliorer ?</string>
+    <string name="searchNotGoodEnoughSubReasonTechnicalSearches">Programmation/recherche technique</string>
+    <string name="searchNotGoodEnoughSubReasonGoogleLayout">La mise en page devrait ressembler davantage à Google</string>
+    <string name="searchNotGoodEnoughSubReasonFasterLoadTimes">Temps de chargement plus rapide</string>
+    <string name="searchNotGoodEnoughSubReasonSpecificLanguage">Recherche dans une langue ou une région spécifique</string>
+    <string name="searchNotGoodEnoughSubReasonBetterAutocomplete">Meilleure saisie semi-automatique</string>
+    <string name="searchNotGoodEnoughSubReasonOther">Aucune de ces options</string>
+
+    <string name="needMoreCustomizationTitleLong">Il n\'y a pas assez de façons de personnaliser l\'application</string>
+    <string name="needMoreCustomizationTitleShort">Problèmes de personnalisation</string>
+    <string name="needMoreCustomizationSubtitle">Quelle option de personnalisation pouvons-nous ajouter ou améliorer ?</string>
+    <string name="needMoreCustomizationSubReasonHomeScreenConfiguration">La configuration de l\'écran d\'accueil</string>
+    <string name="needMoreCustomizationSubReasonTabDisplay">L\'affichage des onglets</string>
+    <string name="needMoreCustomizationSubReasonAppLooks">L\'aspect visuel de l\'application</string>
+    <string name="needMoreCustomizationSubReasonWhichDataIsCleared">Les données qui sont effacées</string>
+    <string name="needMoreCustomizationSubReasonWhenDataIsCleared">Quand les données sont effacées</string>
+    <string name="needMoreCustomizationSubReasonBookmarksDisplay">L\'affichage des signets</string>
+    <string name="needMoreCustomizationSubReasonOther">Aucune de ces options</string>
+
+    <string name="appIsSlowOrBuggyTitleLong">L\'application est lente, bogue ou plante</string>
+    <string name="appIsSlowOrBuggyTitleShort">Problèmes de performances</string>
+    <string name="appIsSlowOrBuggySubtitle">Quel problème rencontrez-vous ?</string>
+    <string name="appIsSlowOrBuggySubReasonSlowResults">Les pages Web ou les résultats de recherche se chargent lentement</string>
+    <string name="appIsSlowOrBuggySubReasonAppCrashesOrFreezes">L\'application plante ou se bloque</string>
+    <string name="appIsSlowOrBuggySubReasonMediaPlayback">Bogues de lecture vidéo ou multimédia</string>
+    <string name="appIsSlowOrBuggySubReasonOther">Aucune de ces options</string>
+
+    <string name="otherMainReasonTitleLong">Aucune de ces options</string>
+    <string name="otherMainReasonTitleShort">Autres problèmes</string>
+
+    <string name="openEndedInputHint">Comment pouvons-nous nous améliorer ? (Facultatif)</string>
+    <string name="submitFeedback">ENVOYER UN COMMENTAIRE</string>
+
+    <string name="tellUsHowToImprove">Faites-nous savoir ce que nous pouvons améliorer.</string>
+    <string name="thanksForTheFeedback">Merci pour vos commentaires !</string>
+    <string name="feedbackNegativeMainReasonPageSubtitle">À quoi votre insatisfaction est-elle la plus liée ?</string>
+    <string name="feedbackNegativeMainReasonPageTitle">Nous sommes désolés de l\'apprendre.</string>
+    <string name="feedbackShareDetails">Partager des informations</string>
+    <string name="sharePositiveFeedbackWithTheTeam">Y a-t-il des informations que vous aimeriez partager avec l\'équipe ?</string>
+    <string name="whatHaveYouBeenEnjoying">Qu\'avez-vous apprécié ?</string>
+    <string name="awesomeToHear">Nous sommes heureux de l\'apprendre !</string>
+    <string name="shareTheLoveWithARating">Veuillez partager votre appréciation en donnant une note sur le Play Store.</string>
+    <string name="rateTheApp">NOTEZ L\'APPLICATION</string>
+    <string name="declineFurtherFeedback">NON MERCI, J\'AI TERMINÉ</string>
+    <string name="whichBrokenSites">Où voyez-vous ces problèmes ?</string>
+    <string name="whichBrokenSitesHint">Quel site rencontre des problèmes ?</string>
+    <string name="feedbackSpecificAsPossible">Veuillez être aussi précis que possible</string>
+    <string name="feedbackInitialDisambiguationTitle">Commençons !</string>
+    <string name="feedbackInitialDisambiguationSubtitle">Comment catégoriseriez-vous vos commentaires ?</string>
+    <string name="feedbackInitialDisambiguationHappyButtonContentDescription">Bouton de commentaires positifs</string>
+    <string name="feedbackInitialDisambiguationSadButtonContentDescription">Bouton de commentaires négatifs</string>
+    <string name="feedbackIsImportantToUs">Vos commentaires anonymes sont importants pour nous.</string>
+
+    <!-- Webview Recovery -->
+    <string name="crashedWebViewErrorMessage">Impossible d\'afficher la page Web.</string>
+    <string name="crashedWebViewErrorAction">Recharger</string>
+
+    <!-- System Search -->
+    <string name="systemSearchOmnibarInputHint"><font size="13">Faire des recherches ou saisir l\'URL</font></string>
+    <string name="systemSearchDeviceAppLabel">Depuis cet appareil</string>
+    <string name="systemSearchAppNotFound">Impossible de trouver l\'application</string>
+    <string name="systemSearchOnboardingText">Merci d\'avoir choisi DuckDuckGo!\nDésormais, lorsque vous utilisez notre recherche ou notre application, vos recherches sont protégées.</string>
+    <string name="systemSearchOnboardingFeaturesIntroText">L\'appli DuckDuckGo offre également les fonctionnalités suivantes:</string>
+    <string name="systemSearchOnboardingFeatureOneText">Bloque les traqueurs dangereux</string>
+    <string name="systemSearchOnboardingFeatureTwoText">Force le cryptage sur les sites Web</string>
+    <string name="systemSearchOnboardingFeatureThreeText">Efface les données en un seul clic</string>
+    <string name="systemSearchOnboardingButtonMore">Afficher plus</string>
+    <string name="systemSearchOnboardingButtonLess">Masquer</string>
+    <string name="systemSearchOnboardingButtonOk">J\'ai compris</string>
+
+    <!-- Dax Dialog -->
+    <string name="daxDialogHideButton">MASQUER</string>
+    <string name="daxDialogPhew">Ouf !</string>
+    <string name="daxDialogNext">Suivant</string>
+    <string name="daxDialogHighFive">Bien joué !</string>
+    <string name="daxDialogGotIt">J\'ai compris</string>
+    <string name="hideTipsTitle">Masquer les conseils restants ?</string>
+    <string name="hideTipsText">Il n\'y en a que quelques-uns, et nous avons essayé de les rendre informatifs.</string>
+    <string name="hideTipsButton">Masquer les conseils pour toujours</string>
+
+    <!-- New Onboarding Experience -->
+    <string name="onboardingWelcomeTitle">Bienvenue sur DuckDuckGo !</string>
+    <string name="onboardingDaxText">Internet peut être intrusif.&lt;br/&gt;&lt;br/&gt;Cependant ne vous inquiétez pas ! Rechercher et naviguer de manière confidentielle est plus facile que vous ne le pensez.</string>
+    <string name="onboardingLetsDoItButton">Allons-y !</string>
+    <string name="daxIntroCtaText">Maintenant, essayez de visiter un de vos sites préférés !&lt;br/&gt;&lt;br/&gt;Je bloquerai les traqueurs afin qu\'ils ne puissent pas vous espionner. J\'améliorerai également la sécurité de votre connexion dans la mesure du possible. &#128274;</string>
+    <string name="daxEndCtaText">Bien joué !&lt;br/&gt;&lt;br/&gt;Rappelez vous : chaque fois que vous naviguez avec moi, des publicités intrusives disparaissent. &#128077;</string>
+    <string name="daxSerpCtaText">Vos recherches effectuées sur DuckDuckGo sont confidentielles et je ne conserve jamais votre historique de recherche. Jamais. &#128588;</string>
+    <plurals name="daxTrackersBlockedCtaText">
+        <item quantity="one">&#160;et &lt;b&gt;%d autre&lt;/b&gt; essayaient de vous traquer ici.  &lt;br/&gt;&lt;br/&gt;Je les ai bloqués !&lt;br/&gt;&lt;br/&gt; ☝️Vous pouvez voir dans la barre d\'adresse URL qui essaie de vous traquer lorsque vous visitez un nouveau site.️</item>
+        <item quantity="other">&#160;et &lt;b&gt;%d autres&lt;/b&gt; essayaient de vous traquer ici. &lt;br/&gt;&lt;br/&gt;Je les ai bloqués !&lt;br/&gt;&lt;br/&gt; ☝️Vous pouvez voir dans la barre d\'adresse URL qui essaie de vous traquer lorsque vous visitez un nouveau site.️</item>
+    </plurals>
+    <plurals name="daxTrackersBlockedCtaZeroText">
+        <item quantity="one" tools:ignore="ImpliedQuantity">&#160;essayait de vous traquer ici. &lt;br/&gt;&lt;br/&gt;Je l\'ai bloqué !&lt;br/&gt;&lt;br/&gt; ☝️Vous pouvez voir dans la barre d\'adresse URL qui essaie de vous traquer lorsque vous visitez un nouveau site.️️</item>
+        <item quantity="other">&#160;essayaient de vous traquer ici. &lt;br/&gt;&lt;br/&gt;Je l\'ai bloqué !&lt;br/&gt;&lt;br/&gt; ☝️Vous pouvez voir dans la barre d\'adresse URL qui essaie de vous traquer lorsque vous visitez un nouveau site.️️</item>
+    </plurals>
+    <string name="daxNonSerpCtaText">Lors de votre navigation, je bloque les traqueurs indésirables. &lt;br/&gt;&lt;br/&gt;Continuez à naviguer librement en toute tranquillité !</string>
+    <string name="daxMainNetworkOwnedCtaText">Attention ! %s appartient à %s. &lt;br/&gt;&lt;br/&gt;Les traqueurs de %s se cachent sur environ %s des sites Web les plus visités &#128561;, mais ne vous inquiétez pas ! &lt;br/&gt;&lt;br/&gt;J’empêche %s de voir votre activité sur ces sites.</string>
+    <string name="daxMainNetworkCtaText">Attention ! %s est un important réseau de traqueurs.&lt;br/&gt;&lt;br/&gt;Leurs traqueurs se cachent sur environ %s des sites les plus visités &#128561;, mais ne vous inquiétez pas ! &lt;br/&gt;&lt;br/&gt;J’empêche %s de voir votre activité sur ces sites.</string>
+
+    <!-- Download Confirmation -->
+    <string name="downloadConfirmationContinue">Continuer</string>
+    <string name="downloadConfirmationSaveFileTitle">Sauvegarder %1$s</string>
+    <string name="downloadConfirmationKeepBothFilesText">Garder les deux</string>
+    <string name="downloadConfirmationReplaceOldFileText">Remplacer</string>
+    <string name="downloadConfirmationOpenFileText">Ouvert</string>
+    <string name="downloadConfirmationUnableToOpenFileText">Impossible d\'ouvrir le fichier</string>
+    <string name="downloadConfirmationUnableToDeleteFileText">Impossible de supprimer l\'ancien fichier</string>
+
+    <!-- Change Icon Activity -->
+    <string name="changeIconActivityTitle">Icône de l\'appli</string>
+    <string name="changeIconCtaLabel">Changer l\'icône de l\'appli</string>
+    <string name="changeIconCtaAccept">Appliquer</string>
+    <string name="changeIconCtaCancel">Annuler</string>
+    <string name="changeIconDialogTitle">Appliquer une nouvelle icône ?</string>
+    <string name="changeIconDialogMessage">L\'appli peut se fermer pour appliquer les modifications. Revenez après avoir admiré votre magnifique nouvelle icône.</string>
+
+    <!-- New dashboard / menu buttons -->
+    <string name="manageWhitelist">Sites non protégés</string>
+    <string name="reportBrokenSite">Signaler un site cassé</string>
+
+    <!-- Dialogs -->
+    <string name="dialogAddTitle">Ajouter</string>
+    <string name="dialogEditTitle">Modifier</string>
+
+    <!-- Whitelist -->
+    <string name="whitelisetActivityTitle">Sites non protégés</string>
+    <string name="enablePrivacyProtection">Activer la protection de la confidentialité</string>
+    <string name="disablePrivacyProtection">Désactiver la protection de la confidentialité</string>
+    <string name="whitelistEntryOverflowContentDescription">Plus d\'options pour le site non protégé %s</string>
+    <string name="whitelistEntryDeleteConfirmMessage">Voulez-vous vraiment retirer &lt;b&gt;%s&lt;/b&gt; des sites non protégés ?</string>
+    <string name="whitelistExplanation">Les sites suivants ne bénéficient pas de la protection de la confidentialité.</string>
+    <string name="whitelistNoEntries">Aucun site non protégé</string>
+    <string name="whitelistDomainHint">www.example.com</string>
+    <string name="whitelistFormatError">Impossible d\'enregistrer, saisissez un domaine comme <b>example.com</b></string>
+
+    <!-- Settings -->
+    <string name="settingsPrivacyProtectionWhitelist">Sites non protégés</string>
+
+    <!-- Fireproof websites -->
+    <string name="fireproofWebsitesActivityTitle">Sites Web coupe-feu</string>
+    <string name="settingsFireproofWebsites">Sites Web coupe-feu</string>
+    <string name="fireproofWebsiteMenuTitleAdd">Site Web coupe-feu</string>
+    <string name="fireproofWebsiteSnackbarConfirmation">&lt;b&gt;%s&lt;/b&gt; est maintenant coupe-feu ! Visitez Paramètres pour en savoir plus.</string>
+    <string name="fireproofWebsiteSnackbarAction">Annuler</string>
+    <string name="fireproofWebsiteDeleteConfirmMessage">Voulez-vous vraiment supprimer &lt;b&gt;%s&lt;/b&gt; ?</string>
+    <string name="fireproofWebsiteEmptyListHint">Aucun site Web coupe-feu pour le moment</string>
+    <string name="fireproofWebsiteFeatureDescription">Les sites Web utilisent des cookies pour vous garder connecté. Lorsque vous mettez un site en coupe-feu, les cookies ne sont pas effacés et vous restez connecté, même après avoir utilisé le bouton Fire.</string>
+    <string name="fireproofWebsiteOverflowContentDescription">Plus d\'options pour le site Web coupe-feu %s</string>
+</resources>

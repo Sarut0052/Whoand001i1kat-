@@ -1,0 +1,456 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <string name="duckDuckGoLogoDescription">Logo DuckDuckGo</string>
+    <string name="duckDuckGoPrivacySimplified">Ochrana soukromí, zjednodušená.</string>
+    <string name="yes">Ano</string>
+    <string name="no">Ne</string>
+    <string name="search">Vyhledávání</string>
+
+    <!-- Onboarding Activity -->
+    <string name="onboardingDefaultBrowserDescription">Přejděte do Nastavení a vždy vyhledávejte a prohlížejte s DuckDuckGo.</string>
+    <string name="onboardingDefaultBrowserTitle">Nastavte si DuckDuckGo jako výchozí</string>
+
+    <!-- Default Browser -->
+    <string name="cannotLaunchDefaultAppSettings">Nelze spustit výchozí obrazovku nastavení aplikace.</string>
+    <string name="settingsDefaultBrowserEnabled">Nastavit jako výchozí prohlížeč</string>
+    <string name="defaultBrowserMaybeLater">Možná později</string>
+    <string name="defaultBrowserLetsDoIt">Pojďme na to!</string>
+    <string name="defaultBrowserDescriptionNoDefault">Otevírejte odkazy s klidem mysli, pokaždé.</string>
+    <string name="defaultBrowserInstructions">Vyberte DuckDuckGo a klepněte na <font color="#678fff">Vždy</font>.</string>
+
+    <!-- Browser Activity -->
+    <string name="browserPopupMenu">Menu prohlížeče</string>
+    <string name="refresh">Obnovit</string>
+    <string name="back">Zpět</string>
+    <string name="forward">Dopředu</string>
+
+    <string name="omnibarInputHint">Vyhledat nebo zadat URL</string>
+    <string name="clearButtonContentDescription">Vymazat vyhledávací vstup</string>
+    <string name="no_compatible_third_party_app_installed">Nebyla nainstalována žádná kompatibilní aplikace</string>
+    <string name="addBookmarkMenuTitle">Přidat záložku</string>
+    <string name="requestDesktopSiteMenuTitle">Stránka plochy</string>
+
+    <!-- Downloading files -->
+    <string name="downloadImage">Stáhnout obrázek</string>
+    <string name="permissionRequiredToDownload">Stahování vyžaduje povolení k ukládání.</string>
+    <string name="downloadComplete">Stahování dokončeno.</string>
+    <string name="downloadFailed">Stahování se nezdařilo.</string>
+    <string name="downloadInProgress">Stahování</string>
+
+    <!-- Sharing options -->
+    <string name="options">Možnosti</string>
+    <string name="shareLink">Sdílet odkaz</string>
+    <string name="shareMenuTitle">Sdílet…</string>
+    <string name="copyUrl">Kopírovat adresu odkazu</string>
+
+    <!-- Find in page -->
+    <string name="findInPageMenuTitle">Vyhledávání na stránce</string>
+    <string name="nextSearchTermDescription">Najít další</string>
+    <string name="previousSearchTermDescription">Najít předchozí</string>
+    <string name="closeFindInPageButtonDescription">Zavřít vyhledání v zobrazení stránky</string>
+    <string name="findInPageHint">Vyhledávání na stránce</string>
+
+    <!-- AutoComplete Suggestions -->
+    <string name="editQueryBeforeSubmitting">Upravit dotaz před vyhledáváním</string>
+    <string name="settingsAutocompleteEnabled">Zobrazit návrhy automatického doplňování</string>
+
+    <!-- Opening external apps -->
+    <string name="openExternalApp">Otevřít externí aplikaci</string>
+    <string name="launchingExternalApp">Otevřít v jiné aplikaci</string>
+    <string name="confirmOpenExternalApp">Chtěl/a byste opustit DuckDuckGo a zobrazit si tento obsah?</string>
+    <string name="unableToOpenLink">Tento typ odkazu nelze otevřít.</string>
+
+    <!-- Tabs -->
+    <string name="tabActivityTitle">Karty</string>
+    <string name="tabsMenuItem">Karty</string>
+    <string name="newTabMenuItem">Nová karta</string>
+    <string name="openInNewTab">Otevřít v nové kartě</string>
+    <string name="openInNewBackgroundTab">Otevřít na pozadí</string>
+    <string name="openImageInNewTab">Otevřít obrázek na pozadí</string>
+    <string name="faviconContentDescription">Favicon</string>
+    <string name="closeContentDescription">Zavřít</string>
+    <string name="closeAllTabsMenuItem">Zavřít všechny karty</string>
+    <string name="closeTab">Zavřít karta</string>
+
+    <!-- Privacy Dashboard Activities -->
+    <string name="privacyProtectionToggle">Ochrana osobních údajů na webových stránkách</string>
+    <string name="privacyProtectionEnabled">OCHRANA STRÁNKY ZAPNUTÁ</string>
+    <string name="privacyProtectionDisabled">OCHRANA STRÁNKY VYPNUTA</string>
+    <string name="privacyDashboardActivityTitle">Deska ochrany soukromí</string>
+    <string name="privacyProtectionUpgraded" tools:ignore="TypographyQuotes">VYLEPŠENO Z &lt;img src="%d" /&gt; NA &lt;img src="%d" /&gt;</string>
+    <string name="privacyGradeContentDescription">Hodnocení ochrany soukromí</string>
+
+    <string name="httpsGood">Šifrované připojení</string>
+    <string name="httpsMixed">Smíšené šifrovací připojení</string>
+    <string name="httpsBad">Nešifrované připojení</string>
+
+    <string name="networksActivityTitle">Sledovací sítě</string>
+    <string name="networksContentDescription">Sledovací sítě</string>
+    <string name="networksOverview">Sledovací sítě agregují vaši webovou historii do datového profilu o vás. Hlavní sledovací sítě jsou nebezpečnější, protože vás mohou sledovat a zaměřit přes více internetových stránek.</string>
+
+    <plurals name="trackersFound">
+        <item quantity="one">Nalezen %s tracker</item>
+        <item quantity="few">Nalezeny %s trackery</item>
+        <item quantity="other">Nalezeno %s trackerů</item>
+    </plurals>
+
+    <plurals name="trackerBlocked">
+        <item quantity="one">Zablokován %s tracker</item>
+        <item quantity="few">Zablokovány %s trackery</item>
+        <item quantity="other">Zablokováno %s trackerů</item>
+    </plurals>
+
+    <plurals name="majorNetworksFound">
+        <item quantity="one">Nalezena %s síť</item>
+        <item quantity="few">Nalezeny %s hlavní sítě</item>
+        <item quantity="other">Nalezeno %s hlavních sítí</item>
+    </plurals>
+
+    <plurals name="majorNetworksBlocked">
+        <item quantity="one">Zablokována %s hlavní síť</item>
+        <item quantity="few">Zablokovány %s hlavní sítě</item>
+        <item quantity="other">Zablokováno %s hlavních sítí</item>
+    </plurals>
+
+    <string name="scorecardActivityTitle">Hodnocení ochrany soukromí</string>
+    <string name="scorecardSiteIsMemberOfMajorNetwork">Stránky jsou hlavní sledovací sítí</string>
+    <string name="scorecardPrivacyGrade">Hodnocení ochrany soukromí</string>
+    <string name="scorecardEnhancedGrade">Rozšířené hodnocení</string>
+
+    <string name="privacyTermsActivityTitle">Zásady ochrany soukromí</string>
+    <string name="practicesGood">Správné postupy ochrany soukromí</string>
+    <string name="practicesMixed">Smíšené postupy ochrany soukromí"</string>
+    <string name="practicesBad">"Nesprávné postupy ochrany soukromí"</string>
+    <string name="practicesUnknown">Neznámé postupy ochrany soukromí</string>
+    <string name="practicesOverview">Postupy ochrany soukromí ukazují, do jaké míry jsou osobní údaje, které sdílíte s webovými stránkami, chráněny.</string>
+    <string name="practicesTosdrLink">Postupy ochrany soukromí jsou výsledkem <b><u>ToS;DR</u></b></string>
+    <string name="practicesIconContentGood">Ikona správného postupu</string>
+    <string name="practicesIconContentBad">Ikona nesprávného postupu</string>
+
+    <string name="networkTrackerSummaryHeader">NEJČASTĚJŠÍ DELIKVENTI SLEDOVACÍ SÍTĚ</string>
+    <string name="networkTrackerSummaryNotReady">Stále shromažďujeme data, abychom zjistili, kolik sledovacích zařízení jsme zablokovali.</string>
+
+    <!-- Fire -->
+    <string name="fireMenu">Vymazat data</string>
+    <string name="fireClearAll">Vymazat všechny karty a data</string>
+    <string name="fireCancel">Zrušit</string>
+    <string name="fireDataCleared">Data vymazána</string>
+
+    <!-- Settings Activity -->
+    <string name="settingsActivityTitle">Nastavení</string>
+    <string name="settingsMenuItemTitle">Nastavení</string>
+    <string name="settingsHeadingGeneral">Obecné</string>
+    <string name="settingsHeadingOther">Jiné</string>
+    <string name="settingsHeadingPrivacy">Soukromí</string>
+    <string name="settingsLightTheme">Lehký motiv</string>
+    <string name="settingsAboutDuckduckgo">O DuckDuckGo</string>
+    <string name="settingsVersion">Verze</string>
+    <string name="leaveFeedback">Zanechat zpětnou vazbu</string>
+
+    <!-- Settings - Automatically clearing data -->
+    <string name="settingsAutomaticallyClearingDialogSave">Uložit</string>
+
+    <string name="settingsAutomaticallyClearWhat">Automatické vymazání…</string>
+    <string name="settingsAutomaticallyClearWhatOptionNone">Žádný</string>
+    <string name="settingsAutomaticallyClearWhatOptionTabs">Karty</string>
+    <string name="settingsAutomaticallyClearWhatOptionTabsAndData">Karty a data</string>
+
+    <string name="settingsAutomaticallyClearWhen">Vymazat dne…</string>
+    <string name="settingsAutomaticallyClearWhenAppExitOnly">Pouze ukončení aplikace</string>
+    <string name="settingsAutomaticallyClearWhenAppExit5Seconds">Ukončení aplikace, neaktivní po dobu 5 sekund</string>
+    <string name="settingsAutomaticallyClearWhenAppExit5Minutes">Ukončení aplikace, neaktivní po dobu 5 minut</string>
+    <string name="settingsAutomaticallyClearWhenAppExit15Minutes">Ukončení aplikace, neaktivní po dobu 15 minut</string>
+    <string name="settingsAutomaticallyClearWhenAppExit30Minutes">Ukončení aplikace, neaktivní po dobu 30 minut</string>
+    <string name="settingsAutomaticallyClearWhenAppExit60Minutes">Ukončení aplikace, neaktivní po dobu 60 minut</string>
+
+    <!-- About Activity -->
+    <string name="aboutActivityTitle">O nás</string>
+    <string name="aboutDescription">
+        V DuckDuckGo přinášíme nový standard důvěry online.\n\ DuckDuckGo Privacy Browser poskytuje všechny základní prvky soukromí, které potřebujete k ochraně při vyhledávání a prohlížení webu, včetně blokování sledovacích zařízení, chytřejšího šifrování a soukromého vyhledávání DuckDuckGo.\n\ Internet by v konečném důsledku neměl být tak nebezpečný a získat soukromí, které si zasloužíte online, by mělo být stejně jednoduché jako zatáhnout žaluzie.</string>
+    <string name="aboutMoreLink">Více na duckduckgo.com/about</string>
+    <string name="no_suggestions">Žádné návrhy</string>
+
+    <!-- Broken Site Activity -->
+    <string name="brokenSiteReportBrokenSiteMenuItem">Nahlásit poškozené stránky</string>
+    <string name="brokenSiteHeading">Nahlásit poškozenou stránku</string>
+    <string name="brokenSiteSubmitted">Děkujeme! Zpětná vazba odeslána</string>
+    <string name="brokenSitesCategoriesTitle">Popište, co se stalo:</string>
+    <string name="brokenSitesCategoriesHint">Popište, co se stalo</string>
+    <string name="brokenSiteSubmitButton">Poslat zprávu</string>
+    <string name="brokenSiteDescription">Odeslání anonymní zprávy o nefunkčním webu nám pomůže tyto problémy řešit a vylepšovat aplikaci.</string>
+
+    <string name="brokenSiteCategoryImages">Obrázky nebyly načteny</string>
+    <string name="brokenSiteCategoryPaywall">Tato stránka mě požádala o deaktivaci</string>
+    <string name="brokenSiteCategoryComments">Komentáře nebyly načteny</string>
+    <string name="brokenSiteCategoryVideos">Video nebylo přehráno</string>
+    <string name="brokenSiteCategoryLinks">Odkazy nebo tlačítka nefungují</string>
+    <string name="brokenSiteCategoryContent">Chybí obsah</string>
+    <string name="brokenSiteCategoryLogin">Nemohu se přihlásit</string>
+    <string name="brokenSiteCategoryUnsupported">Prohlížeč je nekompatibilní</string>
+    <string name="brokenSiteCategoryOther">Něco jiného</string>
+
+    <!-- Bookmarks Activity -->
+    <string name="bookmarksMenuTitle">Záložky</string>
+    <string name="bookmarksActivityTitle">Záložky</string>
+    <string name="bookmarkDeleteConfirmMessage">Opravdu chcete smazat záložku &lt;b&gt;%s&lt;/b&gt;?</string>
+    <string name="dialogConfirmTitle">Potvrdit</string>
+    <string name="bookmarkAddedFeedback">Záložka přidána</string>
+    <string name="bookmarkTitleHint">Název záložky</string>
+    <string name="bookmarkUrlHint">URL záložky</string>
+    <string name="dialogSave">Uložit</string>
+    <string name="bookmarkTitleEdit">Upravit záložku</string>
+    <string name="noBookmarks">Zatím nebyly přidány žádné záložky.</string>
+    <string name="bookmarkOverflowContentDescription">Další možnosti záložky %s</string>
+    <string name="delete">Smazat</string>
+    <string name="edit">Upravit</string>
+    <string name="bookmarkEdited">Záložka přidána</string>
+
+    <!-- Widget -->
+    <string name="searchWidgetTextHint">Hledat DuckDuckGo</string>
+
+    <!-- Home Screen Shortcuts -->
+    <string name="addToHome">Přidat na domovskou stránku</string>
+
+    <!-- User Survey -->
+    <string name="surveyCtaTitle">Pomozte nám vylepšit aplikaci!</string>
+    <string name="surveyCtaDescription">Zúčastněte se našeho krátkého anonymního průzkumu a podělte se o zpětnou vazbu.</string>
+    <string name="surveyCtaLaunchButton">Zúčastnit se průzkumu</string>
+    <string name="surveyCtaDismissButton">Ne, děkuji</string>
+    <string name="surveyActivityTitle">Průzkum uživatelů</string>
+    <string name="surveyTitle">PRŮZKUM DUCKDUCKGO</string>
+    <string name="surveyDismissContentDescription">Odmítnout průzkum</string>
+    <string name="surveyLoadingErrorTitle">Ale ne!</string>
+    <string name="surveyLoadingErrorText">Náš průzkum se momentálně nenačítá.\nZkuste to prosím později.</string>
+
+    <!-- Add widget -->
+    <string name="addWidgetCtaTitle">Vyzkoušejte náš vyhledávací widget!</string>
+    <string name="addWidgetCtaDescription">Přidejte náš vyhledávací widget na domovskou obrazovku a získejte rychlý a snadný přístup.</string>
+    <string name="addWidgetCtaAutoLaunchButton">Přidat widget</string>
+    <string name="addWidgetCtaInstructionsLaunchButton">Zobrazit</string>
+    <string name="addWidgetCtaDismissButton">Odmítnout</string>
+    <string name="addWidgetInstructionsActivityTitle">Přidat widget</string>
+    <string name="addWidgetInstruction1Label">1.</string>
+    <string name="addWidgetInstruction1">Dlouhým stiskem domovské obrazovky otevřete nabídku widgetů</string>
+    <string name="addWidgetInstruction2Label">2.</string>
+    <string name="addWidgetInstruction2">Najděte widget DuckDuckGo</string>
+    <string name="addWidgetInstruction3Label">3.</string>
+    <string name="addWidgetInstruction3">Přetáhněte widget na domovskou obrazovku</string>
+    <string name="addWidgetInstructionsButtonGoHome">Přejít na domovskou obrazovku</string>
+    <string name="addWidgetInstructionsButtonClose">Zavřít</string>
+
+    <!-- App Enjoyment / Rating / Feedback -->
+    <string name="appEnjoymentDialogTitle">Líbí se vám DuckDuckGo?</string>
+    <string name="appEnjoymentDialogMessage">Rádi bychom věděli, co si o tom myslíte.</string>
+    <string name="appEnjoymentDialogPositiveButton">Líbí se mi.</string>
+    <string name="appEnjoymentDialogNegativeButton">Je co zlepšovat.</string>
+
+    <string name="rateAppDialogTitle">Ohodnoťte aplikaci</string>
+    <string name="rateAppDialogMessage">Na vaší zpětné vazbě záleží. Podělte se o pozitiva v hodnocení.</string>
+    <string name="rateAppDialogPositiveButton">Ohodnoťte aplikaci</string>
+
+    <string name="giveFeedbackDialogTitle">Je nám líto, že nejste spokojení.</string>
+    <string name="giveFeedbackDialogMessage">Dejte nám vědět, jak pro vás můžeme aplikaci vylepšit.</string>
+    <string name="giveFeedbackDialogPositiveButton">Poskytněte zpětnou vazbu.</string>
+
+    <string name="noThanks">Ne, děkuji</string>
+
+    <!-- Notification Channel Names -->
+    <string name="notificationChannelFileDownloading">Stahování souboru</string>
+    <string name="notificationChannelFileDownloaded">Soubor stažen</string>
+    <string name="notificationChannelTutorials">Školící semináře</string>
+
+    <!-- Clear Notification -->
+    <string name="clearNotificationTitle">Vymazání dat nastaveno na manuální</string>
+    <string name="clearNotificationDescription">Přizpůsobte DuckDuckGo pro automatické vymazání dat prohlížení po každé relaci.</string>
+
+    <!-- Privacy Protection Notification -->
+    <string name="privacyProtectionNotificationDefaultTitle">Chráníme vaše soukromí.</string>
+    <string name="privacyProtectionNotificationReportTitle">Vaše zpráva o ochraně soukromí</string>
+    <string name="privacyProtectionNotificationDefaultDescription">Použití aplikace DuckDuckGo chrání vaše data blokováním sledovacích zařízení a šifrováním připojení.</string>
+    <string name="privacyProtectionNotificationUpgadeDescription">Chránili jste svá data zabezpečením %d nešifrovaných připojení při používání DuckDuckGo.</string>
+    <string name="privacyProtectionNotificationTrackerDescription">Chránili jste svá data blokováním %d sledovacích zařízení při používání DuckDuckGo.</string>
+    <string name="privacyProtectionNotificationBothDescription">Chránili jste svá data blokováním %d sledovacích zařízení a zabezpečením %d nešifrovaných připojení při používání DuckDuckGo.</string>
+    <string name="privacyProtectionNotificationLaunchButton">Znovu začít prohlížení</string>
+
+    <!-- Authentication -->
+    <string name="authenticationDialogTitle">Přihlásit</string>
+    <string name="authenticationDialogMessage">%s vyžaduje uživatelské jméno a heslo.</string>
+    <string name="authenticationDialogPositiveButton">Přihlásit</string>
+    <string name="authenticationDialogNegativeButton">Zrušit</string>
+    <string name="authenticationDialogUsernameHint">Uživatelské jméno</string>
+    <string name="authenticationDialogPasswordHint">Heslo</string>
+
+    <!-- User-facing label for when a user selects text and might want to search for that text -->
+    <string name="systemTextSearchMessage">Hledat DuckDuckGo</string>
+
+    <!-- App feedback disambiguation -->
+    <string name="feedbackActivityTitle">Podělte se o svou zpětnou vazbu.</string>
+    <string name="missingBrowserFeaturesTitleLong">Funkce prohlížeče chybí nebo jsou frustrující.</string>
+    <string name="missingBrowserFeaturesTitleShort">Problémy s funkcemi prohlížeče</string>
+    <string name="missingBrowserFeaturesSubtitle">Kterou funkci prohlížení můžeme přidat nebo vylepšit?</string>
+    <string name="missingBrowserFeatureSubReasonNavigation">Navigace dopředu, dozadu, obnovení</string>
+    <string name="missingBrowserFeatureSubReasonTabManagement">Tvorba a správa karet</string>
+    <string name="missingBrowserFeatureSubReasonAdPopups">Blokování reklam a vyskakovacích oken</string>
+    <string name="missingBrowserFeatureSubReasonVideos">Při přehrávání videí</string>
+    <string name="missingBrowserFeatureSubReasonImages">Interakce s obrázky</string>
+    <string name="missingBrowserFeatureSubReasonBookmarks">Tvorba a správa záložek</string>
+    <string name="missingBrowserFeatureSubReasonOther">Žádné z výše uvedených</string>
+
+    <string name="websiteNotLoadingTitleLong">Určité webové stránky se nenačítají správně.</string>
+    <string name="websiteNotLoadingTitleShort">Potíže při načítání webu</string>
+    <string name="websiteNotLoadingSubtitle">Které webové stránky jsou poškozené?"</string>
+
+    <string name="searchNotGoodEnoughTitleLong">Vyhledávání DuckDuckGo není dostatečně dobré</string>
+    <string name="searchNotGoodEnoughTitleShort">Potíže s vyhledáváním DuckDuckGo</string>
+    <string name="searchNotGoodEnoughSubtitle">Kterou funkci vyhledávání můžeme přidat nebo vylepšit?</string>
+    <string name="searchNotGoodEnoughSubReasonTechnicalSearches">Programování/technické vyhledávání</string>
+    <string name="searchNotGoodEnoughSubReasonGoogleLayout">Rozložení by mělo být více podobné Googlu.</string>
+    <string name="searchNotGoodEnoughSubReasonFasterLoadTimes">Rychlejší načtení</string>
+    <string name="searchNotGoodEnoughSubReasonSpecificLanguage">Vyhledávání v určitém jazyce nebo regionu</string>
+    <string name="searchNotGoodEnoughSubReasonBetterAutocomplete">Lepší automatické doplňování</string>
+    <string name="searchNotGoodEnoughSubReasonOther">Žádné z výše uvedených</string>
+
+    <string name="needMoreCustomizationTitleLong">Není dostatek možností, jak aplikaci přizpůsobit.</string>
+    <string name="needMoreCustomizationTitleShort">Potíže při přizpůsobování</string>
+    <string name="needMoreCustomizationSubtitle">Kterou možnost přizpůsobení můžeme přidat nebo vylepšit?</string>
+    <string name="needMoreCustomizationSubReasonHomeScreenConfiguration">Konfigurace domovské obrazovky</string>
+    <string name="needMoreCustomizationSubReasonTabDisplay">Jak se zobrazují karty</string>
+    <string name="needMoreCustomizationSubReasonAppLooks">Jak aplikace vypadá</string>
+    <string name="needMoreCustomizationSubReasonWhichDataIsCleared">Která data jsou vymazána</string>
+    <string name="needMoreCustomizationSubReasonWhenDataIsCleared">Kdy jsou data vymazána</string>
+    <string name="needMoreCustomizationSubReasonBookmarksDisplay">Jak se záložky zobrazují</string>
+    <string name="needMoreCustomizationSubReasonOther">Žádné z výše uvedených</string>
+
+    <string name="appIsSlowOrBuggyTitleLong">Aplikace je pomalá, chybná nebo se hroutí</string>
+    <string name="appIsSlowOrBuggyTitleShort">Potíže s výkonností</string>
+    <string name="appIsSlowOrBuggySubtitle">Který problém zažíváte?</string>
+    <string name="appIsSlowOrBuggySubReasonSlowResults">Webové stránky nebo výsledky vyhledávání se načítají pomalu.</string>
+    <string name="appIsSlowOrBuggySubReasonAppCrashesOrFreezes">Aplikace se hroutí nebo zamrzne</string>
+    <string name="appIsSlowOrBuggySubReasonMediaPlayback">Chyby při přehrávání videa nebo médií</string>
+    <string name="appIsSlowOrBuggySubReasonOther">Žádné z výše uvedených</string>
+
+    <string name="otherMainReasonTitleLong">Žádné z výše uvedených</string>
+    <string name="otherMainReasonTitleShort">Další problémy</string>
+
+    <string name="openEndedInputHint">Jak se můžeme zlepšit? (Volitelné)</string>
+    <string name="submitFeedback">ODESLAT ZPĚTNOU VAZBU</string>
+
+    <string name="tellUsHowToImprove">Řekněte nám prosím, co můžeme zlepšit.</string>
+    <string name="thanksForTheFeedback">Děkujeme za zpětnou vazbu!</string>
+    <string name="feedbackNegativeMainReasonPageSubtitle">S čím souvisí vaše frustrace nejvíce?</string>
+    <string name="feedbackNegativeMainReasonPageTitle">Je nám líto, že nejste spokojení.</string>
+    <string name="feedbackShareDetails">Podělte se o podrobnosti.</string>
+    <string name="sharePositiveFeedbackWithTheTeam">Máte nějaké podrobnosti, o které byste se chtěli podělit s týmem?</string>
+    <string name="whatHaveYouBeenEnjoying">Co se vám líbilo?</string>
+    <string name="awesomeToHear">To rádi slyšíme!</string>
+    <string name="shareTheLoveWithARating">Podělte se prosím o pozitiva hodnocením na Play Store.</string>
+    <string name="rateTheApp">OHODNOŤTE APLIKACI</string>
+    <string name="declineFurtherFeedback">NE, DĚKUJI, JSEM HOTOV/A.</string>
+    <string name="whichBrokenSites">Kde jste narazili na tyto problémy?</string>
+    <string name="whichBrokenSitesHint">Které webové stránky mají problémy?</string>
+    <string name="feedbackSpecificAsPossible">Buďte co nejkonkrétnější.</string>
+    <string name="feedbackInitialDisambiguationTitle">Tak se do toho pustíme!</string>
+    <string name="feedbackInitialDisambiguationSubtitle">Do jaké kategorie byste zařadili svou zpětnou vazbu?</string>
+    <string name="feedbackInitialDisambiguationHappyButtonContentDescription">Tlačítko pozitivní zpětné vazby</string>
+    <string name="feedbackInitialDisambiguationSadButtonContentDescription">Tlačítko negativní zpětné vazby</string>
+    <string name="feedbackIsImportantToUs">Vaše anonymní zpětná vazba je pro nás důležitá.</string>
+
+    <!-- Webview Recovery -->
+    <string name="crashedWebViewErrorMessage">Tuto webovou stránku nelze zobrazit.</string>
+    <string name="crashedWebViewErrorAction">Načíst znovu</string>
+
+    <!-- System Search-->
+    <string name="systemSearchOmnibarInputHint"><font size="13">Vyhledat nebo zadat URL</font></string>
+    <string name="systemSearchDeviceAppLabel">Z tohoto zařízení</string>
+    <string name="systemSearchAppNotFound">Aplikace nebyla nalezena</string>
+    <string name="systemSearchOnboardingText">Děkujeme, že jste si vybrali DuckDuckGo!\nPři použití našeho vyhledávání nebo aplikace jsou od teď Vaše vyhledávání chráněna.</string>
+    <string name="systemSearchOnboardingFeaturesIntroText">Aplikace DuckDuckGo také:</string>
+    <string name="systemSearchOnboardingFeatureOneText">Blokuje nebezpečné sledovače</string>
+    <string name="systemSearchOnboardingFeatureTwoText">Vynutí šifrování na webových stránkách</string>
+    <string name="systemSearchOnboardingFeatureThreeText">Vymaže data jedním klepnutím</string>
+    <string name="systemSearchOnboardingButtonMore">Zobrazit více</string>
+    <string name="systemSearchOnboardingButtonLess">Skrýt</string>
+    <string name="systemSearchOnboardingButtonOk">Mám to</string>
+
+    <!-- Dax Dialog -->
+    <string name="daxDialogHideButton">SKRÝT</string>
+    <string name="daxDialogPhew">Pche!</string>
+    <string name="daxDialogNext">Další</string>
+    <string name="daxDialogHighFive">Plácnutí!</string>
+    <string name="daxDialogGotIt">Mám to</string>
+    <string name="hideTipsTitle">Skrýt zbývající tipy?</string>
+    <string name="hideTipsText">Je jich jen pár a snažili jsme se udělat je informativní.</string>
+    <string name="hideTipsButton">Navždy skrýt tipy</string>
+
+    <!-- New Onboarding Experience -->
+    <string name="onboardingWelcomeTitle">Vítejte v DuckDuckGo!</string>
+    <string name="onboardingDaxText">Internet může být někdy trochu strašidelný.&lt;br/&gt;&lt;br/&gt;Nebojte se! Anonymní vyhledávání a procházení je jednodušší, než si myslíte.</string>
+    <string name="onboardingLetsDoItButton">Pojďme na to!</string>
+    <string name="daxIntroCtaText">Dále zkuste navštívit některý z Vašich oblíbených webů! &lt;br/&gt;&lt;br/&gt;Zablokujeme sledovače, aby Vás nemohli špehovat. Pokud to bude možné, upgraduji také zabezpečení Vašeho připojení. &#128274;</string>
+    <string name="daxEndCtaText">Máte to! &lt;br/&gt;&lt;br/&gt;Pamatujte: pokaždé, když internet procházíte se mnou, hrozným reklamám jsou přistřižena křídla. &#128077;</string>
+    <string name="daxSerpCtaText">Vaše vyhledávání DuckDuckGo jsou anonymní a historii Vašeho vyhledávání nikdy nikam neukládáme. Vůbec nikdy. &#128588;</string>
+    <plurals name="daxTrackersBlockedCtaText">
+        <item quantity="one">&#160;a &lt;b&gt;%d další&lt;/b&gt; se Vás tu snažili sledovat. &lt;br/&gt;&lt;br/&gt;Zablokovali jsme je!&lt;br/&gt;&lt;br/&gt; ☝️Když navštívíte nový web, můžete se do adresního řádku prohlížeče podívat, kdo se Vás snaží sledovat.</item>
+        <item quantity="few">&#160;a &lt;b&gt;%d další&lt;/b&gt; se Vás tu snažili sledovat. &lt;br/&gt;&lt;br/&gt;Zablokovali jsme je!&lt;br/&gt;&lt;br/&gt; ☝️Když navštívíte nový web, můžete se do adresního řádku prohlížeče podívat, kdo se Vás snaží sledovat.</item>
+        <item quantity="other">&#160;a &lt;b&gt;%d další&lt;/b&gt; se Vás tu snažili sledovat. &lt;br/&gt;&lt;br/&gt;Zablokovali jsme je!&lt;br/&gt;&lt;br/&gt; ☝️Když navštívíte nový web, můžete se do adresního řádku prohlížeče podívat, kdo se Vás snaží sledovat.</item>
+    </plurals>
+    <plurals name="daxTrackersBlockedCtaZeroText">
+        <item quantity="one">&#160;se Vás tady snažil sledovat. &lt;br/&gt;&lt;br/&gt;Zablokovali jsme to!&lt;br/&gt;&lt;br/&gt; ☝️Když navštívíte nový web, můžete se do adresního řádku prohlížeče podívat, kdo se Vás snaží sledovat</item>
+        <item quantity="other">&#160;se Vás tu snažili sledovat. &lt;br/&gt;&lt;br/&gt;Zablokovali jsme to!&lt;br/&gt;&lt;br/&gt; ☝️Když navštívíte nový web, můžete se do adresního řádku prohlížeče podívat, kdo se Vás snaží sledovat</item>
+        <item quantity="few">&#160;se Vás tu snažili sledovat. &lt;br/&gt;&lt;br/&gt;Zablokovali jsme to!&lt;br/&gt;&lt;br/&gt; ☝️Když navštívíte nový web, můžete se do adresního řádku prohlížeče podívat, kdo se Vás snaží sledovat</item>
+    </plurals>
+    <string name="daxNonSerpCtaText">Zatímco Vy budete klepat a přejíždět, já budu blokovat zlovolné sledovače. &lt;br/&gt;&lt;br/&gt;Nenechejte se rušit — pokračujte v prohlížení!</string>
+    <string name="daxMainNetworkOwnedCtaText">Hlavy vzhůru! %s vlastní společnost %s.&lt;br/&gt;&lt;br/&gt; Sledovatelé %s číhají na přibližně %s významných webů &#128561;, ale netrapte se!&lt;br/&gt;&lt;br/&gt;Já %s zablokuji, aby Vaši aktivitu na těchto webech neviděl.</string>
+    <string name="daxMainNetworkCtaText">Hlavy vzhůru! %s je významná sledovací síť.&lt;br/&gt;&lt;br/&gt; Jejich sledovatelé číhají na přibližně %s významných webů &#128561;, ale netrapte se!&lt;br/&gt;&lt;br/&gt;Já %s zablokuji, aby Vaši aktivitu na těchto webech neviděl.</string>
+
+    <!-- Download Confirmation -->
+    <string name="downloadConfirmationContinue">Pokračovat</string>
+    <string name="downloadConfirmationSaveFileTitle">Uložit %1$s</string>
+    <string name="downloadConfirmationKeepBothFilesText">Nechat si oba</string>
+    <string name="downloadConfirmationReplaceOldFileText">Nahradit</string>
+    <string name="downloadConfirmationOpenFileText">Otevřít</string>
+    <string name="downloadConfirmationUnableToOpenFileText">Soubor nelze otevřít</string>
+    <string name="downloadConfirmationUnableToDeleteFileText">Starý soubor nelze smazat</string>
+
+    <!-- Change Icon Activity -->
+    <string name="changeIconActivityTitle">Ikona aplikace</string>
+    <string name="changeIconCtaLabel">Změnit ikonu aplikace</string>
+    <string name="changeIconCtaAccept">Aplikovat</string>
+    <string name="changeIconCtaCancel">Zrušit</string>
+    <string name="changeIconDialogTitle">Použít novou ikonu?</string>
+    <string name="changeIconDialogMessage">Aplikace se může zavřít, aby aplikovala změny. Až se pokocháte svou krásnou novou ikonou, vraťte se zpátky.</string>
+
+    <!-- New dashboard / menu buttons -->
+    <string name="manageWhitelist">Nechráněné stránky</string>
+    <string name="reportBrokenSite">Nahlásit nefunkční webové stránky</string>
+
+    <!-- Dialogs -->
+    <string name="dialogAddTitle">Přidat</string>
+    <string name="dialogEditTitle">Upravit</string>
+
+    <!-- Whitelist -->
+    <string name="whitelisetActivityTitle">Nechráněné stránky</string>
+    <string name="enablePrivacyProtection">Povolit ochranu soukromí</string>
+    <string name="disablePrivacyProtection">Zakázat ochranu soukromí</string>
+    <string name="whitelistEntryOverflowContentDescription">Další možnosti pro nechráněný web %s</string>
+    <string name="whitelistEntryDeleteConfirmMessage">Opravdu chcete odstranit &lt;b&gt;%s&lt;/b&gt; z nechráněných stránek?</string>
+    <string name="whitelistExplanation">Tyto stránky nebudou vylepšeny ochranou soukromí.</string>
+    <string name="whitelistNoEntries">Zatím žádné nechráněné stránky</string>
+    <string name="whitelistDomainHint">www.example.com</string>
+    <string name="whitelistFormatError">Nelze uložit, doménu zadejte jako <b>example.com</b>
+  </string>
+
+    <!-- Settings -->
+    <string name="settingsPrivacyProtectionWhitelist">Nechráněné stránky</string>
+
+    <!-- Fireproof websites -->
+    <string name="fireproofWebsitesActivityTitle">Webové stránky pro ochranu souborů</string>
+    <string name="settingsFireproofWebsites">Webové stránky pro ochranu souborů</string>
+    <string name="fireproofWebsiteMenuTitleAdd">Webová stránka pro ochranu souborů</string>
+    <string name="fireproofWebsiteSnackbarConfirmation">&lt;b&gt;%s&lt;/b&gt; je nyní chráněný! Další informace naleznete v části Nastavení.</string>
+    <string name="fireproofWebsiteSnackbarAction">Vrátit</string>
+    <string name="fireproofWebsiteDeleteConfirmMessage">Opravdu chcete smazat &lt;b&gt;%s&lt;/b&gt;?</string>
+    <string name="fireproofWebsiteEmptyListHint">Žádné webové stránky zatím nejsou chráněny</string>
+    <string name="fireproofWebsiteFeatureDescription">Webové stránky při přihlášení spoléhají na soubory cookie. Je-li web chráněný, cookies nebudou smazány a vy zůstanete přihlášeni, i po použití tlačítka Fire.</string>
+    <string name="fireproofWebsiteOverflowContentDescription">Další možnosti pro chráněné webové stránky %s</string>
+</resources>
