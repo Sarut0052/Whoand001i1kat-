@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ~ Copyright (c) 2022 DuckDuckGo
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<!-- smartling.entity_escaping = false -->
+<!-- smartling.instruction_attributes = instruction -->
+<resources>
+    <string name="managementDisabledModeCta"><b>Configurează în Setări</b></string>
+
+    <string name="saveLoginDialogButtonSave">Salvează parola</string>
+    <string name="saveLoginMissingUsernameDialogButtonSave">Salvează parola</string>
+    <string name="saveLoginDialogNotNow">Nu salva</string>
+    <string name="saveLoginDialogTitle">Dorești ca DuckDuckGo să-ți salveze parola?</string>
+    <string name="saveLoginDialogMoreOptionsButtonLabel">Mai multe opțiuni</string>
+
+    <string name="useSavedLoginDialogTitle">Folosești o parolă salvată?</string>
+    <string name="useSavedLoginDialogMissingUsernameButtonText" instruction="Placeholder is the name of a website">Parola pentru %1$s</string>
+    <string name="useSavedLoginDialogMissingUsernameMissingDomainButtonText">Parola pentru site</string>
+    <string name="useSavedLoginDialogGroupThisWebsite">De pe acest site web</string>
+    <string name="useSavedLoginDialogFromDomainLabel" instruction="Placeholder is the URL of a website">Din %1$s</string>
+
+    <string name="updateLoginDialogButtonUpdatePassword">Actualizează parola</string>
+    <string name="updateLoginDialogButtonNotNow">Nu salva</string>
+
+    <string name="updateLoginDialogTitleUpdateUsername">Actualizezi numele de utilizator?</string>
+    <string name="updateLoginDialogButtonUpdateUsername">Actualizează numele de utilizator</string>
+
+    <string name="updateLoginDialogTitleLine" instruction="Placeholder is the user&apos;s username for this site">Actualizezi parola pentru \n%1$s?</string>
+    <string name="updateLoginUpdatePasswordExplanation">DuckDuckGo va actualiza această parolă stocată pe dispozitivul tău.</string>
+
+    <string name="autofillDialogCloseButtonContentDescription">Închide dialogul de completare automată</string>
+
+    <string name="credentialManagementEditUsernameHint">Nume utilizator</string>
+    <string name="credentialManagementEditPasswordHint">Parolă</string>
+    <string name="credentialManagementEditWebsiteHint">URL-ul site-ului</string>
+    <string name="credentialManagementEditNotesHint">Note</string>
+    <string name="credentialManagementEditButtonDelete">Ștergere</string>
+    <string name="credentialManagementEditButtonSaveChanges">Salvează modificările</string>
+    <string name="credentialManagementEditButtonCopyUsername">Copiază numele de utilizator</string>
+    <string name="credentialManagementEditButtonCopyPassword">Copiază parola</string>
+
+    <string name="credentialManagementViewMenuEdit">Editează</string>
+    <string name="credentialManagementViewMenuDelete">Ștergere</string>
+
+    <string name="credentialManagementSuggestionsLabel">Sugerat</string>
+
+    <string name="credentialManagementWebViewIncompatibleErrorMessage">Completarea automată a parolelor nu este disponibilă, deoarece versiunea ta de Android WebView este prea veche.</string>
+
+    <string name="autofillManagementSearchClearDescription">Șterge datele introduse pentru căutare</string>
+    <string name="autofillManagementNoSearchResults" instruction="Placeholder is the query the user has searched for. e.g., No results for &apos;kittens&apos;">Nu există rezultate pentru „%1$s”</string>
+
+    <string name="autofillDeleteLoginDialogCancel">Anulare</string>
+    <string name="autofillDeleteLoginDialogDelete">Ștergere</string>
+
+
+    <string name="autofillManagementUsernameCopied">Numele de utilizator a fost copiat</string>
+    <string name="autofillManagementPasswordCopied">Parolă copiată</string>
+
+    <string name="autofill_password_generation_offer_title">Folosiți o parolă puternică de la DuckDuckGo?</string>
+    <string name="autofill_password_generation_offer_accept">Utilizați o parolă puternică</string>
+    <string name="autofill_password_generation_offer_decline">Îmi creez propria parolă</string>
+
+    <string name="deviceNotSupportedTitle">Dispozitivul nu este acceptat</string>
+
+    <string name="autofillManagementUndoDeletion">Anulează</string>
+
+    <string name="credentialManagementLinkButtonContentDescription" instruction="Accessibility text for a button that will show next to a text field containing a website address; it will launch the website when tapped">Deschide site-ul</string>
+
+    <string name="credentialManagementDuckAddressLabel" translatable="false">Duck Address</string>
+
+    <string name="credentialManagementDeactivateDuckAddressDialogTitle" instruction="&apos;Duck Address&apos; is the feature name, and should not be translated. We are confirming with the user that they are about to deactivate their private &apos;Duck Address&apos;">Dezactivează Duck Address privată?</string>
+    <string name="credentialManagementDeactivateDuckAddressDialogMessage" instruction="Placeholder is an email address">E-mailurile trimise la %1$s nu vor mai fi redirecționate către căsuța ta de inbox.</string>
+    <string name="credentialManagementDeactivateDuckAddressPositiveButton" instruction="This is the text shown on a button. When pressed, it will deactivate their email address, meaning emails sent there will no longer be forwarded to their inbox">Dezactivează</string>
+    <string name="credentialManagementActivateDuckAddressDialogTitle" instruction="&apos;Duck Address&apos; is the feature name, and should not be translated. We are confirming with the user that they are about to reactivate their private &apos;Duck Address&apos;">Reactivezi Duck Address privată?</string>
+    <string name="credentialManagementActivateDuckAddressDialogMessage" instruction="Placeholder is an email address">Mesajele de e-mail trimise la %1$s vor fi din nou redirecționate către căsuța ta de inbox.</string>
+    <string name="credentialManagementActivateDuckAddressPositiveButton" instruction="This is the text shown on a button. When pressed, it will reactivate their email address, meaning emails sent there will again be forwarded to their inbox">Reactivează</string>
+
+    <string name="credentialManagementDuckAddressActivatedLabel" instruction="This indicates that the &apos;status&apos; of their private &apos;Duck Address&apos; is active">Activ</string>
+    <string name="credentialManagementDuckAddressActivatingLabel" instruction="This is text shown briefly while changing the status of their &apos;Duck Address&apos;, going from deactivated to active">Se activează...</string>
+
+    <string name="credentialManagementDuckAddressDeactivatedLabel" instruction="This indicates that the &apos;status&apos; of their private &apos;Duck Address&apos; is deactivated">Dezactivat</string>
+    <string name="credentialManagementDuckAddressDeactivatingLabel" instruction="This is text shown briefly while changing the status of their &apos;Duck Address&apos;, going from active to deactivated">Se dezactivează...</string>
+
+    <string name="credentialManagementDuckAddressManagementTemporarilyUnavailable" instruction="Error message shown when unable to manage this &apos;Duck Address&apos; right now">Gestionarea acestei adrese este temporar indisponibilă.</string>
+
+    <string name="credentialManagementEnableEmailProtectionPrompt" instruction="&apos;Duck Addresses&apos; is the feature name, and should not be translated."><annotation type="enable_duck_address">Activează Email Protection</annotation> pentru a gestiona adresele Duck Address pe acest dispozitiv.</string>
+
+    <string name="autofill_email_protection_choose_email_dialog_title">Selectează adresa de e-mail</string>
+    <string name="autofillTooltipUseYourAliasDescription">Blochează tehnologiile de urmărire din e-mail</string>
+    <string name="autofillTooltipGenerateAddress" instruction="&apos;Duck Address&apos; is the feature name, and should not be translated.">Generează o Duck Address privată</string>
+    <string name="autofillTooltipGenerateAddressDescription" instruction="&apos;hide address&apos; refers to using an alias so your real email address is not used">Blochează tehnologiile de urmărire din e-mailuri și ascunde adresa</string>
+
+    <string name="autofillDisableAutofillPromptMessage">Poți dezactiva oricând acest lucru din Setări.</string>
+    <string name="autofillDisableAutofillPromptPositiveButton">Continuă să salvezi</string>
+    <string name="autofillDisableAutofillPromptNegativeButton">Dezactivează</string>
+
+    <string name="autofillEmailProtectionInContextSignUpDialogTitle">Ascunde-ți e-mailul și blochează tehnologiile de urmărire</string>
+    <string name="autofillEmailProtectionInContextSignUpDialogFeatureName">Protecția comunicațiilor prin e-mail</string>
+    <string name="autofillEmailProtectionInContextSignUpDialogExplanation">Creează o adresă unică, aleatorie, care elimină și tehnologiile de urmărire ascunse și redirecționează e-mailurile către căsuța ta de inbox.</string>
+    <string name="autofillEmailProtectionInContextSignUpDialogProtectEmailButtonText">Protejează-mi adresa de e-mail</string>
+    <string name="autofillEmailProtectionInContextSignUpDialogDoNotShowAgainButtonText">Nu mai afișa</string>
+    <string name="autofillEmailProtectionInContextSignUpConfirmExitDialogTitle">Dacă ieșiți acum, Duck Address nu va fi salvată</string>
+    <string name="autofillEmailProtectionInContextSignUpConfirmExitDialogPositiveButton">Continuă configurarea</string>
+    <string name="autofillEmailProtectionInContextSignUpConfirmExitDialogNegativeButton">Ieși din configurare</string>
+
+    <string name="autofillManagementScreenTitle">Parole</string>
+    <string name="credentialManagementNoLoginsSavedTitle">Nici o parolă nu a fost salvată încă</string>
+    <string name="credentialManagementAutofillToggleLabel">Salvează și completează automat parolele</string>
+    <string name="credentialManagementAutofillToggleSubtitle">Parolele sunt stocate în siguranță pe dispozitivul tău</string>
+    <string name="saveLoginDialogSubtitle">Parolele sunt stocate în siguranță pe dispozitivul tău.</string>
+    <string name="autofillManagementAddLogin">Adaugă parola</string>
+    <string name="credentialManagementEditLoginTitleHint">Titlu</string>
+    <string name="autofillDeleteLoginDialogTitle">Sigur dorești să ștergi această parolă?</string>
+    <string name="autofillManagementDeletedConfirmation">Parolă ștearsă</string>
+    <string name="credentialManagementEditLastUpdated" instruction="Placeholder is a date">Ultima actualizare %1$s</string>
+    <string name="autofillDisableAutofillPromptTitle">Dorești să continui să salvezi parolele?</string>
+    <string name="deviceNotSupportedSubtitle">Pentru a stoca parolele în siguranță, trebuie să le criptăm și să le stocăm pe dispozitivul tău. Deoarece dispozitivul tău nu acceptă stocarea criptată, salvarea și completarea automată a parolelor nu este disponibilă.</string>
+    <string name="autofill_password_generation_offer_message">Parolele sunt stocate în siguranță pe dispozitivul tău.</string>
+    <string name="autofillManagementSearchLogins">Caută parole</string>
+    <string name="biometric_prompt_title">Parole blocate</string>
+    <string name="autofill_auth_text_for_access">Deblochează dispozitivul pentru a accesa parolele</string>
+    <string name="managementDisabledModeTitle">Securizează-ți dispozitivul pentru a salva parolele</string>
+    <string name="managementDisabledModeSubtitle">Este necesar un model de blocare a dispozitivului, un cod PIN sau date biometrice pentru a-ți proteja parolele.</string>
+    <string name="credentialManagementEditTitle">Editează parola</string>
+
+    <string name="credentials_limit_warning"><b>Sincronizare întreruptă</b>\nLimita de conectări a fost depășită. Șterge câteva pentru a relua sincronizarea.\n\n<annotation type="manage_logins">Gestionează conectările</annotation></string>
+    <string name="credentials_limit_warning_notif"><b>Sincronizarea parolelor este întreruptă</b>\nAi depășit limita de sincronizare a parolelor. Încearcă să ștergi câteva parole. Până la rezolvarea acestei probleme, nu se va efectua backupul pentru parolele tale.</string>
+
+    <string name="saveLoginDialogNeverForThisSite">Nu solicita niciodată pentru acest site</string>
+    <string name="credentialManagementInstructionNeverForThisSite">Dacă resetezi site-urile excluse, ți se va solicita să îți salvezi parola data viitoare când te conectezi la oricare dintre aceste site-uri.</string>
+    <string name="credentialManagementClearNeverForThisSiteList">Resetează site-urile excluse</string>
+    <string name="credentialManagementClearNeverForThisSiteDialogTitle">Resetezi site-urile excluse?</string>
+    <string name="credentialManagementClearNeverForThisSiteDialogPositiveButton">Resetează</string>
+    <string name="credentialManagementClearNeverForThisSiteDialogNegativeButton">Anulare</string>
+
+    <string name="credentialManagementDeleteAllPasswordsMenu">Șterge toate parolele</string>
+    <plurals name="credentialManagementDeleteAllPasswordsConfirmationTitle" instruction="Placeholder is a number representing how many passwords will be deleted">
+        <item quantity="one">Sigur dorești să ștergi %1$d parolă?</item>
+        <item quantity="few">Sigur dorești să ștergi %1$d parole?</item>
+        <item quantity="other">Sigur dorești să ștergi această %1$d de parole?</item>
+    </plurals>
+
+    <string name="credentialManagementDeletePasswordConfirmationMessage">Parola ta va fi ștearsă de pe toate dispozitivele sincronizate. Asigură-te că ai în continuare posibilitatea de a-ți accesa contul.</string>
+    <string name="credentialManagementDeleteAllPasswordsConfirmationMessage">Parolele tale vor fi șterse de pe toate dispozitivele sincronizate. Asigură-te că ai în continuare posibilitatea de a-ți accesa conturile.</string>
+
+    <plurals name="credentialManagementDeleteAllPasswordsSnackbarConfirmation" instruction="Placeholder is a number representing how many passwords were deleted">
+        <item quantity="one">%1$d parolă ștearsă</item>
+        <item quantity="few">%1$d parole șterse</item>
+        <item quantity="other">%1$d de parole șterse</item>
+    </plurals>
+
+    <string name="autofill_auth_text_for_delete_all">Autentifică-te pentru a confirma că dorești să ștergi toate parolele</string>
+    <string name="autofill_title_text_for_delete_all">Șterge toate parolele</string>
+
+    <!-- Sync settings screen -->
+    <plurals name="syncCredentialInvalidItemsWarning" instruction="%1$ represents a site name or url, %2$d is the number of other invalid sites">
+        <item quantity="one">Parola ta pentru %1$s nu se poate sincroniza, deoarece unul dintre câmpuri depășește limita de caractere.</item>
+        <item quantity="few">Parolele tale pentru %1$s și încă alte %2$d site-uri nu se pot sincroniza, deoarece unele dintre câmpuri depășesc limita de caractere.</item>
+        <item quantity="other">Parolele tale pentru %1$s și încă alte %2$d de site-uri nu se pot sincroniza deoarece unele dintre câmpurile lor depășesc limita de caractere.</item>
+    </plurals>
+    <string name="syncCredentialInvalidItemsWarningLink"><annotation type="manage_passwords">Gestionează parolele</annotation></string>
+
+</resources>
