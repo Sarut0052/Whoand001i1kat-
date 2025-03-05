@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2022 DuckDuckGo
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- We won't have a translation for this, to be used later. -->
+    <string name="trackersOverviewEmpty">No tracking requests were blocked from loading on this page. If a company\'s requests are loaded, it can allow them to profile you.</string>
+
+    <!-- Onboarding Experiment-->
+    <string name="onboardingLetsSeeItButton">Let\'s See It!</string>
+    <string name="daxTrackersBlockedExperimentCtaBlockedText">Blocked  🙌</string>
+    <plurals name="daxTrackersBlockedExperimentCtaZeroText">
+        <item quantity="one" instruction="This sentence is preceded by the name of a company, i.e. Facebook was trying to track..."><![CDATA[&#160;was trying to track you. <br/><br/>I\'ll <b>block their trackers</b> from loading.️]]></item>
+        <item quantity="other" instruction="This sentence is preceded by the name of several companies, i.e. Facebook and Google were trying to track..."><![CDATA[&#160;were trying to track you. <br/><br/>I\'ll <b>block their trackers</b> from loading.️]]></item>
+    </plurals>
+    <plurals name="daxTrackersBlockedExperimentCtaText">
+        <item quantity="one" instruction="Placeholder is a number. This sentence is preceded by the name of a company, i.e. Facebook and 1 other..."><![CDATA[&#160;and <b>%1$d other</b> were trying to track you. <br/><br/>I\'ll <b>block their trackers</b> from loading.️]]></item>
+        <item quantity="other" instruction="Placeholder is a number. This sentence is preceded by the name of a company, i.e. Facebook and 3 others..."><![CDATA[&#160;and <b>%1$d others</b> were trying to track you. <br/><br/>I\'ll <b>block their trackers</b> from loading.️]]></item>
+    </plurals>
+
+    <!-- Sync -->
+    <string name="syncSettingsEntry">Sync</string>
+    <string name="syncSettingsDisabled">Off</string>
+    <string name="syncSettingsEnabled">On</string>
+
+</resources>
