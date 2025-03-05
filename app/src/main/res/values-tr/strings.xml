@@ -1,0 +1,764 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ~ Copyright (c) 2022 DuckDuckGo
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<!-- smartling.entity_escaping = false -->
+<!-- smartling.instruction_attributes = instruction -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="appName" translatable="false">DuckDuckGo</string>
+    <string name="appDescription" translatable="false">DuckDuckGo</string>
+    <string name="duckDuckGoLogoDescription">DuckDuckGo logosu</string>
+    <string name="duckDuckGoPrivacySimplified">Gizlilik, basitleştirildi</string>
+    <string name="yes">Evet</string>
+    <string name="no">Hayır</string>
+    <string name="open">Aç</string>
+    <string name="cancel">Vazgeç</string>
+    <string name="search">Arama yap</string>
+
+    <!-- Onboarding Activity -->
+    <string name="onboardingDefaultBrowserDescription">Her seferinde DuckDuckGo ile arama yapmak ve göz atmak için Ayarlar\'ı ziyaret edin.</string>
+    <string name="onboardingDefaultBrowserTitle">DuckDuckGo\'yu varsayılan yap</string>
+
+    <!-- Default Browser -->
+    <string name="cannotLaunchDefaultAppSettings">Varsayılan uygulama ayarları ekranı başlatılamıyor</string>
+    <string name="settingsDefaultBrowserEnabled">Varsayılan tarayıcı olarak ayarla</string>
+    <string name="defaultBrowserMaybeLater">Belki Sonra</string>
+    <string name="defaultBrowserLetsDoIt">Varsayılan tarayıcı olarak ayarla</string>
+    <string name="defaultBrowserDescriptionNoDefault">Her zaman gönül rahatlığıyla bağlantıları açın.</string>
+    <string name="defaultBrowserInstructions">DuckDuckGo\'yu seçin ve <font color="#678fff">Her zaman</font> ögesine dokunun.</string>
+
+    <!-- Browser Activity -->
+    <string name="browserPopupMenu">Tarayıcı menüsü</string>
+    <string name="refresh">Yenile</string>
+    <string name="back">Geri</string>
+    <string name="forward">İleri</string>
+
+    <string name="omnibarInputHint">Ara ya da URL girin</string>
+    <string name="clearButtonContentDescription">Arama girişini temizle</string>
+    <string name="no_compatible_third_party_app_installed">Yüklü uyumlu uygulama yok</string>
+    <string name="addBookmarkMenuTitle">Yer İmi ekle</string>
+    <string name="editBookmarkMenuTitle">Yer İşaretini Düzenle</string>
+    <string name="addFavoriteMenuTitle">Favori Ekle</string>
+    <string name="removeFavoriteMenuTitle">Favoriyi Kaldır</string>
+    <string name="favoriteAddedMessage">Favori eklendi</string>
+    <string name="bookmarkAddedMessage">Yer imi eklendi</string>
+    <string name="requestDesktopSiteMenuTitle">Masaüstü Sitesi</string>
+    <string name="fireproofWebsiteMenuTitleRemove">Korumayı Kaldır</string>
+    <string name="requestMobileSiteMenuTitle">Mobil Site</string>
+    <string name="downloadsMenuTitle">İndirilenler</string>
+    <string name="printMenuTitle">Sayfayı Yazdır</string>
+    <string name="favoriteDeleteConfirmationMessage">Favori kaldırıldı</string>
+    <string name="fireproofDeleteConfirmationMessage">Koruma kaldırıldı</string>
+    <string name="privacyProtectionEnabledConfirmationMessage" instruction="Placeholder is a website">%1$s için Gizlilik Koruması etkin</string>
+    <string name="privacyProtectionDisabledConfirmationMessage" instruction="Placeholder is a website">%1$s için Gizlilik Koruması devre dışı</string>
+    <string name="undoSnackbarAction">Geri al</string>
+
+    <!-- Downloading files -->
+    <string name="downloadImage">Resmi İndir</string>
+    <string name="permissionRequiredToDownload">İndirme için depolama izni gerekiyor</string>
+
+    <!-- Sharing options -->
+    <string name="options">Seçenekler</string>
+    <string name="shareLink">Bağlantıyı paylaş</string>
+    <string name="shareMenuTitle">Paylaş</string>
+    <string name="copyUrl">Bağlantı Adresini Kopyala</string>
+
+    <!-- Find in page -->
+    <string name="findInPageMenuTitle">Sayfada bul</string>
+    <string name="nextSearchTermDescription">Sonrakini bul</string>
+    <string name="previousSearchTermDescription">Öncekini bul</string>
+    <string name="closeFindInPageButtonDescription">Sayfa görünümünde bul özelliğini kapat</string>
+    <string name="findInPageHint">Sayfada bul</string>
+    <string name="findInPageMatches" translatable="false">%1$d/%2$d</string>
+
+    <!-- AutoComplete Suggestions -->
+    <string name="editQueryBeforeSubmitting">Aramadan önce sorguyu düzenle</string>
+    <string name="settingsAutocompleteEnabled">Otomatik Tamamlama Önerileri</string>
+
+    <!-- Opening external apps -->
+    <string name="openExternalApp">Haricî Uygulamayı Aç</string>
+    <string name="launchingExternalApp">Başka uygulamada aç</string>
+    <string name="confirmOpenExternalApp">Bu içeriği görüntülemek için DuckDuckGo\'dan ayrılmak ister misiniz?</string>
+    <string name="unableToOpenLink">Bu tür bağlantı açılamıyor</string>
+
+    <!-- Tabs -->
+    <string name="homeTab" translatable="false">DuckDuckGo</string>
+    <string name="tabActivityTitle">Sekmeler</string>
+    <string name="tabsMenuItem">Sekmeler</string>
+    <string name="newTabMenuItem">Yeni Sekme</string>
+    <string name="openInNewTab">Yeni Sekmede Aç</string>
+    <string name="openInNewBackgroundTab">Arka Plan Sekmesinde Aç</string>
+    <string name="openImageInNewTab">Görüntüyü Arka Plan Sekmesinde Aç</string>
+    <string name="faviconContentDescription">Favicon</string>
+    <string name="closeContentDescription">Kapat</string>
+    <string name="closeAllTabsMenuItem">Tüm Sekmeleri Kapat</string>
+    <string name="closeTab">Sekmeyi Kapat</string>
+    <string name="tabClosed">Sekme kapatıldı</string>
+    <string name="tabClosedUndo">Geri al</string>
+    <string name="downloadsMenuItemTitle">İndirilenler</string>
+
+    <!-- Fire -->
+    <string name="fireMenu">Verileri Temizle</string>
+    <string name="fireClearAll">Tüm Sekmeleri ve Verileri Temizle</string>
+    <string name="fireCancel">İptal</string>
+    <string name="fireDataCleared">Veri silindi</string>
+
+    <!-- Settings Activity -->
+    <string name="settingsActivityTitle">Ayarlar</string>
+    <string name="settingsMenuItemTitle">Ayarlar</string>
+    <string name="settingsHeadingPrivacy">Gizlilik</string>
+    <string name="settingsHeadingAppearance">Görünüm</string>
+    <string name="settingsHeadingCustomize">Özelleştir</string>
+    <string name="settingsHeadingAbout">Hakkında</string>
+    <string name="settingsAboutDuckduckgo">DuckDuckGo Hakkında</string>
+    <string name="settingsVersion">Versiyon</string>
+    <string name="leaveFeedback">Geri Bildirim Paylaş</string>
+    <string name="settingsEmailProtectionTitle">E-posta Koruması</string>
+    <string name="settingsEmailProtectionSubtitle">E-posta izleyicileri engelleyin ve adresinizi gizleyin</string>
+    <string name="settingsHeadingMore">DuckDuckGo\'dan Daha Fazlası</string>
+    <string name="settingsLightTheme">Açık</string>
+    <string name="settingsTheme">Tema</string>
+    <string name="settingsDarkTheme">Koyu</string>
+    <string name="settingsSystemTheme">Sistem Varsayılanı</string>
+    <string name="settingsThemeDialogSave">Tema Ayarla</string>
+    <string name="settingsTitleAppLinks">Uygulamalarda Bağlantıları Aç</string>
+    <string name="settingsTitleAppLinksDialog">Uygulamalarda bağlantıları aç</string>
+    <string name="settingsAppLinksAskEveryTime">Her seferinde sor</string>
+    <string name="settingsAppLinksAlways">Her zaman</string>
+    <string name="settingsAppLinksNever">Hiçbir zaman</string>
+    <string name="settingsTitleNotifications">Bildirimler</string>
+    <string name="settingsSubtitleNotificationsDisabled">Devre Dışı</string>
+    <string name="settingsSubtitleNotificationsEnabled">Etkin</string>
+    <string name="settingsDefaultBrowserTitle">Varsayılan Tarayıcı</string>
+    <string name="settingsDefaultBrowserSetDescription">DuckDuckGo varsayılan tarayıcınızdır</string>
+    <string name="settingsDefaultBrowserNotSetDescription">DuckDuckGo\'yu varsayılan tarayıcınız yapın</string>
+    <string name="settingsPrivateSearchTitle">Gizli Arama</string>
+    <string name="settingsPrivateSearchDescription">Varsayılan olarak etkinleştirildi</string>
+    <string name="settingsWebTrackingProtectionTitle">Web İzleme Koruması</string>
+    <string name="settingsWebTrackingProtectionDescription">Varsayılan olarak etkinleştirildi</string>
+    <string name="settingsHeadingSettings">Ayarlar</string>
+    <string name="settingsPermissionsSetting">İzinler</string>
+    <string name="settingsAutofillLoginsSetting">Girişleri Otomatik Doldur</string>
+    <string name="settingsSyncSetting">Senkronizasyon</string>
+    <string name="settingsFireButton">Fire Button</string>
+
+    <!-- Private Search -->
+    <string name="privateSearchActivityTitle">Gizli Arama</string>
+    <string name="privateSearchTitle">Private Search Etkinleştirildi</string>
+    <string name="privateSearchDescription">DuckDuckGo Private Search, varsayılan arama motorunuz olduğunda web\'de izlenmeden arama yapabilirsiniz.</string>
+    <string name="privateSearchHeadingSearchSettings">Arama Ayarları</string>
+    <string name="privateSearchAutocompleteToggle">Otomatik Tamamlama Önerileri</string>
+    <string name="privateSearchMoreSearchSettingsPrimaryText">Diğer Arama Ayarları</string>
+    <string name="privateSearchMoreSearchSettingsSecondaryText">Arama dilinizi, bölgenizi ve daha fazlasını özelleştirin</string>
+    <string name="privateSearchMoreSearchSettingsTitle">Diğer Arama Ayarları</string>
+
+    <!-- Web Tracking Protection -->
+    <string name="webTrackingProtectionActivityTitle">Web İzleme Koruması</string>
+    <string name="webTrackingProtectionLearnMoreTitle">Web İzleme Koruması</string>
+    <string name="webTrackingProtectionTitle">Web İzleme Engelleyici Etkinleştirildi</string>
+    <string name="webTrackingProtectionDescription"><![CDATA[DuckDuckGo sizi asla izlemez ve gizliliğinizi mümkün olduğunca korumayı amaçlar. Yeni izleme yöntemlerine ayak uydurmak ve diğer tarayıcıların varsayılan olarak sunmadığı birçok engellemeyi sağlamak için engelleme katmanlarını sürekli olarak güncel tutuyor ve geliştiriyoruz. <u><a href=\"\">Daha fazla bilgi edin</a><u/>]]></string>
+
+    <!-- Cookie Pop-Up Protection -->
+    <string name="cookiePopupProtectionTitle">Çerez Açılır Pencere Engelleyici</string>
+    <string name="cookiePopupProtectionDescription">Bu açılır pencereleri kaldırın ve çerezleri en aza indirin</string>
+    <string name="cookiePopupProtectionEnabled">Etkin</string>
+
+    <!-- Fire Button -->
+    <string name="fireButtonActivityTitle">Fire Button</string>
+
+    <!-- Permissions -->
+    <string name="permissionsActivityTitle">İzinler</string>
+
+    <!-- Appearance -->
+    <string name="appearanceActivityTitle">Görünüm</string>
+
+    <!-- Settings - Automatically clearing data -->
+    <string name="settingsAutomaticallyClearingDialogSave">Kaydet</string>
+
+    <string name="settingsAutomaticallyClearWhat">Otomatik Olarak Temizle...</string>
+    <string name="settingsAutomaticallyClearWhatDialogTitle">Otomatik olarak temizle...</string>
+    <string name="settingsAutomaticallyClearWhatOptionNone">Yok</string>
+    <string name="settingsAutomaticallyClearWhatOptionTabs">Sekmeler</string>
+    <string name="settingsAutomaticallyClearWhatOptionTabsAndData">Sekmeler ve veriler</string>
+
+    <string name="settingsAutomaticallyClearWhen">Temizle…</string>
+    <string name="settingsAutomaticallyClearWhenDialogTitle">Temizle…</string>
+    <string name="settingsAutomaticallyClearWhenAppExitOnly">Uygulamadan çık</string>
+    <string name="settingsAutomaticallyClearWhenAppExit5Seconds">Uygulamadan çık, 5 saniye boyunca inaktif</string>
+    <string name="settingsAutomaticallyClearWhenAppExit5Minutes">Uygulamadan çık, 5 dakika boyunca inaktif</string>
+    <string name="settingsAutomaticallyClearWhenAppExit15Minutes">Uygulamadan çık, 15 dakika boyunca inaktif</string>
+    <string name="settingsAutomaticallyClearWhenAppExit30Minutes">Uygulamadan çık, 30 dakika boyunca inaktif</string>
+    <string name="settingsAutomaticallyClearWhenAppExit60Minutes">1 saat boyunca hareket yoksa uygulamadan çık</string>
+
+    <!-- About Activity -->
+    <string name="aboutActivityTitle">DuckDuckGo Hakkında</string>
+    <string name="aboutDescription">
+        DuckDuckGo\'da, internet için yeni güven standardını belirliyoruz.\n\nDuckDuckGo Gizlilik Tarayıcısı, izleyici engelleme, akıllı şifreleme ve DuckDuckGo özel araması da dâhil olmak üzere web\'de arama ve göz atma sırasında kendinizi korumak için ihtiyacınız olan tüm gizlilik özelliklerini sağlar.\n\nNe de olsa, internet sizi korkutmamalı ve internette hakkınız olan gizliliği elde etmek panjurları kapatmak kadar basit olmalı.</string>
+    <string name="aboutMoreLink">Duckduckgo.com/about adresinde daha fazla bilgi edinin</string>
+    <string name="no_suggestions">Öneri yok</string>
+
+    <!-- Broken Site Activity -->
+    <string name="brokenSiteReportBrokenSiteMenuItem">Hatalı Siteyi Bildirin</string>
+    <string name="brokenSiteHeading">Hatalı Siteyi Bildir</string>
+    <string name="brokenSiteSubmitted">Teşekkürler! Geri bildirim gönderildi.</string>
+    <string name="brokenSitesCategoriesTitle">Ne olduğunu açıklayın</string>
+    <string name="brokenSitesCategoriesHint">Ne olduğunu açıklayın</string>
+    <string name="brokenSiteSubmitButton">Rapor gönder</string>
+    <string name="brokenSiteDescription">Anonim olarak hatalı site raporu göndermeniz, bu sorunları ayıklamamıza ve uygulamayı geliştirmemize yardımcı olur.</string>
+
+    <string name="brokenSiteCategoryImages">Resimler yüklenemedi</string>
+    <string name="brokenSiteCategoryPaywall">Site benden devre dışı bırakmamı istedi</string>
+    <string name="brokenSiteCategoryComments">Yorumlar yüklenmedi</string>
+    <string name="brokenSiteCategoryVideos">Video oynatılamadı</string>
+    <string name="brokenSiteCategoryLinks">Bağlantılar veya düğmeler çalışmıyor</string>
+    <string name="brokenSiteCategoryContent">İçerik eksik</string>
+    <string name="brokenSiteCategoryLogin">Oturum açamıyorum</string>
+    <string name="brokenSiteCategoryUnsupported">Tarayıcı uyumsuz</string>
+    <string name="brokenSiteCategoryOther">Başka bir şey</string>
+    <string name="brokenSiteDescriptionTextInputHint">Diğer ayrıntıları paylaşın (isteğe bağlı)</string>
+
+    <!-- Bookmarks Activity -->
+    <string name="bookmarksMenuTitle">Yer İmleri</string>
+    <string name="bookmarksActivityTitle">Yer İmleri</string>
+    <string name="noBookmarks">Henüz yer işareti eklenmedi</string>
+    <string name="bookmarkOverflowContentDescription" instruction="Placeholder is the title of the bookmark">%1$s yer imi için diğer seçenekler</string>
+    <string name="bookmarkDeleteConfirmationMessage" instruction="Placeholder is the title of the bookmark">&lt;b&gt;%1$s&lt;/b&gt; silindi</string>
+    <string name="exportBookmarksMenu">Dışa Aktar</string>
+    <string name="exportBookmarksEmpty">Yer işaretiniz olmadığından hiçbir şey dışa aktarılmayacak</string>
+    <string name="exportBookmarksError">Yer işaretleri dışa aktarılamadı, bir hata oluştu</string>
+    <string name="exportBookmarksSuccess">Tüm yer işaretleri başarıyla dışa aktarıldı</string>
+    <string name="importBookmarksMenu">İçe Aktar</string>
+    <string name="importBookmarksFileTitle">İçe aktarılacak bir yer işareti dosyası seçin</string>
+    <string name="importBookmarksError">Yer işaretleri içe aktarılamadı, bir hata oluştu</string>
+    <string name="importBookmarksEmpty">Dosyada içe aktarılacak yer işareti yok</string>
+    <string name="importBookmarksSuccess" instruction="Placeholder is a number">%1$d yer işareti başarıyla içe aktarıldı</string>
+    <string name="savedSiteDialogTitleHint">Title</string>
+    <string name="savedSiteDialogUrlHint">URL</string>
+    <string name="savedSiteDialogTitleEdit">Düzenle</string>
+    <string name="bookmarksSectionTitle">Yer İmleri</string>
+    <string name="favoritesSectionTitle">Favoriler</string>
+    <string name="bookmarksEmptyHint">Henüz yer işareti eklenmedi</string>
+    <string name="favoritesEmptyHint">Henüz hiç favori eklenmedi</string>
+
+    <!-- Dialogs -->
+    <string name="dialogConfirmTitle">Onayla</string>
+    <string name="dialogSave">Kaydet</string>
+    <string name="delete">Sil</string>
+    <string name="edit">Düzenle</string>
+    <string name="remove">Kaldır</string>
+    <string name="removeAll">Tümünü Kaldır</string>
+
+    <!-- Widget -->
+    <string name="searchWidgetTextHint">DuckDuckGo\'da Ara</string>
+
+    <!-- Favorites widget -->
+    <string name="addFavoriteMenuTitleHighlighted">👋 Favori Ekle</string>
+    <string name="widgetConfigurationTitleText">Tema Seç</string>
+    <string name="widgetConfigurationSystemThemeOption">Sistem Varsayılanı</string>
+    <string name="widgetConfigurationLightThemeOption">Açık</string>
+    <string name="widgetConfigurationDarkThemeOption">Karanlık</string>
+    <string name="widgetConfigurationAddWidgetOption">Widget ekle</string>
+    <string name="searchWidgetEmtpyFavoritesHint">Henüz hiç favori eklenmedi</string>
+    <string name="searchWidgetEmtpyFavoritesCta">Favori Ekle</string>
+    <string name="daxFavoritesOnboardingCtaText"><![CDATA[En sevdiğiniz siteleri anında ziyaret edin!<br/><br/>Sevdiğiniz bir siteye gidin. Ardından \" ⠇\" simgesine dokunun ve Favorilere Ekle\'yi seçin.]]></string>
+    <string name="daxFavoritesOnboardingCtaContentDescription">En sevdiğiniz siteleri anında ziyaret edin! Sevdiğiniz bir siteye gidin. Ardından tarayıcıdaki menü simgesine dokunun ve Favori Ekle\'yi seçin.</string>
+    <string name="widgetConfigurationActivityTitle">Widget Yapılandırması</string>
+    <string name="favoritesWidgetLabel">Favoriler</string>
+    <string name="searchWidgetLabel">Arama yap</string>
+
+    <!-- Home Screen Shortcuts -->
+    <string name="addToHome">Ana ekrana ekle</string>
+    <string name="shortcutAddedText" instruction="Placeholder is the name of a website">Başarılı! %1$s ana ekranınıza eklendi.</string>
+
+    <!-- User Survey -->
+    <string name="surveyCtaTitle">Uygulamayı geliştirmemize yardımcı olun!</string>
+    <string name="surveyCtaDescription">Kısa anketimize katılın ve geri bildiriminizi paylaşın.</string>
+    <string name="surveyCtaLaunchButton">Ankete katıl</string>
+    <string name="surveyCtaDismissButton">Hayır Teşekkürler</string>
+    <string name="surveyActivityTitle">Kullanıcı Anketi</string>
+    <string name="surveyTitle">DuckDuckGo Anketi</string>
+    <string name="surveyDismissContentDescription">Anketi kapat</string>
+    <string name="surveyLoadingErrorTitle">Olamaz!</string>
+    <string name="surveyLoadingErrorText">Anketimiz şu anda yüklenemiyor.\nLütfen daha sonra tekrar deneyin.</string>
+
+    <!-- Add widget -->
+    <string name="addWidgetCtaTitle">Arama Widget\'ımızı deneyin!</string>
+    <string name="addWidgetCtaDescription">Hızlı ve kolay erişim için arama widget\'ımızı ana ekranınıza ekleyin.</string>
+    <string name="addWidgetCtaAutoLaunchButton">Widget Ekle</string>
+    <string name="addWidgetCtaInstructionsLaunchButton">Göster</string>
+    <string name="addWidgetCtaDismissButton">Reddet</string>
+    <string name="addWidgetInstructionsActivityTitle">Widget ekle</string>
+    <string name="addWidgetInstruction1Label">1</string>
+    <string name="addWidgetInstruction1">Ana ekranınıza uzun basıp widget\'lar menüsünü açın.</string>
+    <string name="addWidgetInstruction2Label">2</string>
+    <string name="addWidgetInstruction2">DuckDuckGo widget\'ını bulun.</string>
+    <string name="addWidgetInstruction3Label">3</string>
+    <string name="addWidgetInstruction3">Widget\'ı ana ekranınıza sürükleyin.</string>
+    <string name="addWidgetInstructionsButtonGoHome">Ana Ekrana Git</string>
+    <string name="addWidgetInstructionsButtonClose">Kapat</string>
+
+    <!-- App Enjoyment / Rating / Feedback -->
+    <string name="appEnjoymentDialogTitle">DuckDuckGo\'yu sevdiniz mi?</string>
+    <string name="appEnjoymentDialogMessage">Düşüncelerinizi öğrenmek isteriz.</string>
+    <string name="appEnjoymentDialogPositiveButton">Sevdim</string>
+    <string name="appEnjoymentDialogNegativeButton">Üzerinde Çalışılmalı</string>
+
+    <string name="rateAppDialogTitle">Uygulamayı değerlendir</string>
+    <string name="rateAppDialogMessage">Görüşleriniz önemli. Lütfen bir inceleme yazın.</string>
+    <string name="rateAppDialogPositiveButton">Uygulamayı Değerlendir</string>
+    <string name="rateAppDialogNegativeButton" translatable="false">@string/noThanks</string>
+
+    <string name="giveFeedbackDialogTitle">Bunu duyduğumuza üzüldük</string>
+    <string name="giveFeedbackDialogMessage">Uygulamayı sizin için nasıl geliştirebileceğimizi bize bildirin.</string>
+    <string name="giveFeedbackDialogPositiveButton">Geri Bildirim Paylaş</string>
+    <string name="giveFeedbackDialogNegativeButton" translatable="false">@string/noThanks</string>
+
+    <string name="noThanks">Hayır Teşekkürler</string>
+
+    <!-- Notification Channel Names -->
+    <string name="notificationChannelTutorials">Öğreticiler</string>
+
+    <!-- Clear Notification -->
+    <string name="clearNotificationTitle">Veri temizleme manuel olarak ayarlandı</string>
+    <string name="clearNotificationDescription">Her oturumdan sonra tarama verilerini otomatik olarak temizlemek için DuckDuckGo\'yu özelleştirin.</string>
+
+    <!-- Privacy Protection Notification -->
+    <string name="privacyProtectionNotificationDefaultTitle">Gizliliğinizi koruyoruz</string>
+    <string name="privacyProtectionNotificationReportTitle">Gizlilik Raporunuz</string>
+    <string name="privacyProtectionNotificationDefaultDescription">DuckDuckGo uygulamasını kullanmak, izleyicileri engelleyerek ve bağlantıları şifreleyerek verilerinizi korur.</string>
+    <string name="privacyProtectionNotificationUpgadeDescription" instruction="Placeholder is a the number of connections we have protected">DuckDuckGo kullanırken %1$d şifrelenmemiş bağlantıyı güvenli hâle getirerek verilerinizi korudunuz.</string>
+    <string name="privacyProtectionNotificationTrackerDescription" instruction="Placeholder is the numer of trackers blocked">DuckDuckGo kullanırken %1$d izleyiciyi engelleyerek verilerinizi korudunuz.</string>
+    <string name="privacyProtectionNotificationBothDescription" instruction="%1$d is the number of trackers blocked and %2$d is the number of unencrypted connections">DuckDuckGo kullanırken %1$d izleyiciyi engelleyerek ve %2$d şifrelenmemiş bağlantıyı güvenceye alarak verilerinizi korudunuz.</string>
+    <string name="privacyProtectionNotificationLaunchButton">Taramayı Sürdür</string>
+
+    <!-- Authentication -->
+    <string name="authenticationDialogTitle">Oturum aç</string>
+    <string name="authenticationDialogMessage" instruction="Placeholder is the name of a website">%1$s için bir kullanıcı adı ve şifre gerekiyor.</string>
+    <string name="authenticationDialogPositiveButton">Oturum Aç</string>
+    <string name="authenticationDialogNegativeButton">İptal</string>
+    <string name="authenticationDialogUsernameHint">Kullanıcı adı</string>
+    <string name="authenticationDialogPasswordHint">Parola</string>
+
+    <!-- User-facing label for when a user selects text and might want to search for that text -->
+    <string name="systemTextSearchMessage">DuckDuckGo\'da Ara</string>
+
+    <!-- App feedback disambiguation -->
+    <string name="feedbackActivityTitle">Geri Bildirim Paylaş</string>
+    <string name="missingBrowserFeaturesTitleLong">Tarayıcı özellikleri eksik veya sinir bozucu</string>
+    <string name="missingBrowserFeaturesTitleShort">Tarayıcı Özelliği Sorunları</string>
+    <string name="missingBrowserFeaturesSubtitle">Hangi tarama özelliğini ekleyebilir veya geliştirebiliriz?</string>
+    <string name="missingBrowserFeatureSubReasonNavigation">İleri geri gitme ve/veya yenileme</string>
+    <string name="missingBrowserFeatureSubReasonTabManagement">Sekmeler oluşturma ve yönetme</string>
+    <string name="missingBrowserFeatureSubReasonAdPopups">Reklam ve pop-up engelleme</string>
+    <string name="missingBrowserFeatureSubReasonVideos">Videoları izleme</string>
+    <string name="missingBrowserFeatureSubReasonImages">Görüntülerle etkileşim kurma</string>
+    <string name="missingBrowserFeatureSubReasonBookmarks">Yer imleri oluşturma ve yönetme</string>
+    <string name="missingBrowserFeatureSubReasonOther">Bunların hiçbiri</string>
+
+    <string name="websiteNotLoadingTitleLong">Web Sitesi Yükleme Sorunları</string>
+    <string name="websiteNotLoadingTitleShort">Web sitesi yükleme Sorunları</string>
+    <string name="websiteNotLoadingSubtitle">Hangi web sitesi hatalı?</string>
+
+    <string name="searchNotGoodEnoughTitleLong">DuckDuckGo arama özelliği yeterince iyi değil</string>
+    <string name="searchNotGoodEnoughTitleShort">DuckDuckGo Arama Sorunları</string>
+    <string name="searchNotGoodEnoughSubtitle">Hangi arama özelliğini ekleyebilir veya geliştirebiliriz?</string>
+    <string name="searchNotGoodEnoughSubReasonTechnicalSearches">Programlama/teknik arama</string>
+    <string name="searchNotGoodEnoughSubReasonGoogleLayout">Düzen daha çok Google gibi olmalı</string>
+    <string name="searchNotGoodEnoughSubReasonFasterLoadTimes">Daha hızlı yükleme süresi</string>
+    <string name="searchNotGoodEnoughSubReasonSpecificLanguage">Belirli bir dilde veya bölgede arama yapma</string>
+    <string name="searchNotGoodEnoughSubReasonBetterAutocomplete">Daha iyi otomatik tamamlama</string>
+    <string name="searchNotGoodEnoughSubReasonOther">Bunların hiçbiri</string>
+
+    <string name="needMoreCustomizationTitleLong">Uygulamayı özelleştirmek için yeterli seçenek yok</string>
+    <string name="needMoreCustomizationTitleShort">Özelleştirme Sorunları</string>
+    <string name="needMoreCustomizationSubtitle">Hangi özelleştirme seçeneğini ekleyebilir veya geliştirebiliriz?</string>
+    <string name="needMoreCustomizationSubReasonHomeScreenConfiguration">Ana ekran yapılandırması</string>
+    <string name="needMoreCustomizationSubReasonTabDisplay">Sekmelerin görüntülenme şekli</string>
+    <string name="needMoreCustomizationSubReasonAppLooks">Uygulamanın görünüşü</string>
+    <string name="needMoreCustomizationSubReasonWhichDataIsCleared">Hangi veriler temizlenir</string>
+    <string name="needMoreCustomizationSubReasonWhenDataIsCleared">Veriler temizlendiğinde</string>
+    <string name="needMoreCustomizationSubReasonBookmarksDisplay">Yer imlerinin görünüşü</string>
+    <string name="needMoreCustomizationSubReasonOther">Bunların hiçbiri</string>
+
+    <string name="appIsSlowOrBuggyTitleLong">Uygulama yavaş, hatalı veya kilitleniyor</string>
+    <string name="appIsSlowOrBuggyTitleShort">Performans Sorunları</string>
+    <string name="appIsSlowOrBuggySubtitle">Hangi sorunu yaşıyorsunuz?</string>
+    <string name="appIsSlowOrBuggySubReasonSlowResults">Web sayfaları veya arama sonuçları yavaş yükleniyor</string>
+    <string name="appIsSlowOrBuggySubReasonAppCrashesOrFreezes">Uygulama çöküyor veya donuyor</string>
+    <string name="appIsSlowOrBuggySubReasonMediaPlayback">Video veya medya oynatma hataları</string>
+    <string name="appIsSlowOrBuggySubReasonOther">Bunların hiçbiri</string>
+
+    <string name="otherMainReasonTitleLong">Bunların hiçbiri</string>
+    <string name="otherMainReasonTitleShort">Diğer Sorunlar</string>
+
+    <string name="openEndedInputHint">Lütfen mümkün olduğunca spesifik olun</string>
+    <string name="submitFeedback">Gönder</string>
+
+    <string name="tellUsHowToImprove">Lütfen neyi geliştirebileceğimizi bize bildirin.</string>
+    <string name="thanksForTheFeedback">Geri dönüşünüz için teşekkür ederiz!</string>
+    <string name="feedbackNegativeMainReasonPageSubtitle">En çok ne ile ilgili sıkıntı yaşadınız?</string>
+    <string name="feedbackNegativeMainReasonPageTitle">Bunu Duyduğumuza Üzüldük</string>
+    <string name="feedbackShareDetails">Ayrıntıları Paylaşın</string>
+    <string name="sharePositiveFeedbackWithTheTeam">Ekiple paylaşmak istediğiniz ayrıntılar var mı?</string>
+    <string name="whatHaveYouBeenEnjoying">Nelerden hoşlandınız?</string>
+    <string name="awesomeToHear">Bunu Duymak Harika!</string>
+    <string name="shareTheLoveWithARating">Lütfen Play Store\'da değerlendirin.</string>
+    <string name="rateTheApp">Uygulamayı Değerlendir</string>
+    <string name="declineFurtherFeedback">Hayır Teşekkür Ederim</string>
+    <string name="whichBrokenSites">Bu sorunları nerede görüyorsunuz?</string>
+    <string name="whichBrokenSitesHint">Hangi web sitesinde sorunlar var?</string>
+    <string name="feedbackSpecificAsPossible">Lütfen mümkün olduğunca spesifik olun</string>
+    <string name="feedbackInitialDisambiguationTitle">Başlayalım!</string>
+    <string name="feedbackInitialDisambiguationSubtitle">Geri bildirimlerinizi nasıl sınıflandırırsınız?</string>
+    <string name="feedbackInitialDisambiguationHappyButtonContentDescription">Olumlu geri bildirim düğmesi</string>
+    <string name="feedbackInitialDisambiguationSadButtonContentDescription">Olumsuz geri bildirim düğmesi</string>
+    <string name="feedbackIsImportantToUs">İsimsiz geri bildiriminiz bizim için önemlidir.</string>
+
+    <!-- Webview Recovery -->
+    <string name="crashedWebViewErrorMessage">"Web sayfası görüntülenemedi."</string>
+    <string name="crashedWebViewErrorAction">"Tekrar yükle"</string>
+
+    <!-- System Search-->
+    <string name="systemSearchDeviceAppLabel">Bu cihazdan</string>
+    <string name="systemSearchAppNotFound">Uygulama bulunamadı</string>
+    <string name="systemSearchOnboardingText">DuckDuckGo\'yu seçtiğiniz için teşekkürler!\nArama motorumuzu veya uygulamamızı kullanırken tüm aramalarınız güvende.</string>
+    <string name="systemSearchOnboardingFeaturesIntroText">DuckDuckGo uygulaması ayrıca:</string>
+    <string name="systemSearchOnboardingFeatureOneText">Güvenli olmayan izleyicileri engeller.</string>
+    <string name="systemSearchOnboardingFeatureTwoText">Web sitelerinde şifrelemeyi zorunlu kılar.</string>
+    <string name="systemSearchOnboardingFeatureThreeText">Tek dokunuşla verileri temizler.</string>
+    <string name="systemSearchOnboardingButtonMore">Daha fazla göster</string>
+    <string name="systemSearchOnboardingButtonLess">Gizle</string>
+    <string name="systemSearchOnboardingButtonOk">Anladım</string>
+
+    <!-- Dax Dialog -->
+    <string name="daxDialogHideButton">Gizle</string>
+    <string name="daxDialogPhew">Uf!</string>
+    <string name="daxDialogNext">Sonraki</string>
+    <string name="daxDialogHighFive">Çak Bir Beşlik!</string>
+    <string name="daxDialogGotIt">Anladım</string>
+    <string name="hideTipsTitle">Kalan ipuçları gizlensin mi?</string>
+    <string name="hideTipsText">Sadece birkaç tane var ve onları da bilgilendirici hâle getirmeye çalıştık.</string>
+    <string name="hideTipsButton">İpuçlarını Sonsuza Kadar Gizle</string>
+
+    <!-- AppTP Retention Experiment Dax Dialog -->
+    <string name="daxDialogAppTpRetentionText"><![CDATA[Artık web genelinde izleyicileri engelliyorsunuz 🎉<br/><br/>Telefonunuzu kullanmadığınız zamanlarda bile diğer uygulamalarınızda gizlenen izleyicileri de engelleyebilirim.]]></string>
+    <string name="daxDialogAppTpRetentionPrimaryButtonText">Uygulama İzleme Korumasını Etkinleştir</string>
+    <string name="daxDialogAppTpRetentionSecondaryButtonText">Şimdi Değil</string>
+
+    <!-- New Onboarding Experience -->
+    <string name="onboardingWelcomeTitle">"DuckDuckGo'ya Hoş Geldiniz!"</string>
+    <string name="onboardingDaxText"><![CDATA[İnternet biraz ürkütücü olabilir.<br/><br/>Endişelenmeyin! Özel olarak arama yapmak ve sitelere göz atmak düşündüğünüzden daha kolaydır.]]></string>
+    <string name="onboardingLetsDoItButton">Hadi Başlayalım!</string>
+    <string name="daxIntroCtaText"><![CDATA[Şimdi favori sitelerinizden birini ziyaret etmeyi deneyin! <br/><br/>İzleyicileri engelleyeceğim, böylece sizi gözetlemeyecekler. Mümkünse bağlantınızın güvenliğini de yükselteceğim. 🔒]]></string>
+    <string name="daxEndCtaText"><![CDATA[İşte bu kadar!<br/><br/>Unutmayın: İnterneti benimle ne kadar çok gezerseniz rahatsız edici reklamları da o kadar az görürsünüz. 👍]]></string>
+    <string name="daxSerpCtaText">DuckDuckGo aramalarınız anonimdir. Her zaman. 🙌</string>
+    <plurals name="daxTrackersBlockedCtaText">
+        <item quantity="one"><![CDATA[ ve <b>%1$d diğer</b> site sizi burada izlemeye çalışıyordu.<br/><br/>Onları engelledim!<br/><br/>☝️ Yeni bir siteyi ziyaret ettiğinizde sizi kimin izlemeye çalıştığını görmek için URL çubuğunu kontrol edebilirsiniz.]]></item>
+        <item quantity="other"><![CDATA[ ve <b>%1$d diğer</b> site sizi burada izlemeye çalışıyordu.<br/><br/>Onları engelledim!<br/><br/>☝️ Yeni bir siteyi ziyaret ettiğinizde sizi kimin izlemeye çalıştığını görmek için URL çubuğunu kontrol edebilirsiniz.]]></item>
+    </plurals>
+    <plurals name="daxTrackersBlockedCtaZeroText" tools:ignore="ImpliedQuantity">
+        <item quantity="one"><![CDATA[ sizi burada izlemeye çalışıyordu. <br/><br/>Onları engelledim!<br/><br/> ☝️Yeni bir siteyi ziyaret ettiğinizde sizi kimin izlemeye çalıştığını görmek için URL çubuğunu kontrol edebilirsiniz.]]></item>
+        <item quantity="other"><![CDATA[ sizi burada izlemeye çalışıyordu. <br/><br/>Onları engelledim!<br/><br/> ☝️Yeni bir siteyi ziyaret ettiğinizde sizi kimin izlemeye çalıştığını görmek için URL çubuğunu kontrol edebilirsiniz.]]></item>
+    </plurals>
+    <string name="daxNonSerpCtaText"><![CDATA[Siz gezintinize devam ederken sinir bozucu izleyicileri engelleyeceğim. <br/><br/>Hadi, gezinmeye devam edin!]]></string>
+    <string name="daxMainNetworkCtaText" instruction="%1$s is the name of a company, %2$s is the website where the tracking is happening, %3$s is the name of the company showing in %1$s">Dikkat! %2$s üzerindeki etkinliğinizin %1$s tarafından görülmesini önleyemiyorum&lt;br/&gt;&lt;br/&gt;Ama benimle gezinirseniz diğer birçok sitedeki izleyicisini engelleyerek %3$s tarafından sizinle ilgili olarak toplanan bilgilerin miktarını genel anlamda azaltabilirim.</string>
+    <string name="daxMainNetworkOwnedCtaText" instruction="%1$s is the name of a company, %2$s is the website where the tracking is happening, %3$s is the name of the company showing in %1$s">Dikkat! %2$s sitesinin sahibi %1$s olduğundan, onların buradaki etkinliğinizi görmesini engelleyemem.&lt;br/&gt;&lt;br/&gt;Ama benimle gezinirseniz diğer sitelerdeki pek çok izleyicisini engelleyerek sizin hakkınızda %3$s tarafından bilinenleri genel anlamda azaltabilirim.</string>
+
+    <!-- Onboarding DDG Feature Options -->
+    <string name="onboardingFeatureOptionsTitle">Sizi DuckDuckGo\'ya getiren nedir?</string>
+    <string name="onboardingFeatureOptionsContinue">Devam et</string>
+    <string name="onboardingFeatureOptionsSkip">Bu Adımı Atlayın</string>
+    <!-- smartling.character_limit = 28 -->
+    <string name="onboardingFeatureOptionPrivateSearch">Gizli Arama</string>
+    <!-- smartling.character_limit = 28 -->
+    <string name="onboardingFeatureOptionTrackerBlocking">İzleyici engelleme</string>
+    <!-- smartling.character_limit = 28 -->
+    <string name="onboardingFeatureOptionSmallerDigitalFootprint">Daha küçük dijital ayak izi</string>
+    <!-- smartling.character_limit = 28 -->
+    <string name="onboardingFeatureOptionFasterPageLoads">Daha hızlı sayfa yükleme</string>
+    <!-- smartling.character_limit = 28 -->
+    <string name="onboardingFeatureOptionFewerAds">Daha az reklam</string>
+    <!-- smartling.character_limit = 28 -->
+    <string name="onboardingFeatureOptionOneClickDataClearing">Tek tıkla veri temizleme</string>
+
+    <!-- Download Confirmation -->
+    <string name="downloadConfirmationContinue">İndirilenlere Kaydet</string>
+    <string name="downloadConfirmationSaveFileTitle" instruction="Placeholder is the name of a file">Kaydet %1$s</string>
+    <string name="downloadConfirmationKeepBothFilesText">Her ikisini de sakla</string>
+    <string name="downloadConfirmationReplaceOldFileText">Üzerine kaydet</string>
+    <string name="downloadConfirmationOpenFileText">Aç</string>
+    <string name="downloadConfirmationUnableToOpenFileText">Dosya açılamadı</string>
+    <string name="downloadConfirmationUnableToDeleteFileText">Eski dosya silinemedi</string>
+
+    <!-- Change Icon Activity -->
+    <string name="changeIconActivityTitle">Uygulama Simgesi</string>
+    <string name="changeIconCtaLabel">Uygulama Simgesi</string>
+    <string name="changeIconCtaAccept">Uygula</string>
+    <string name="changeIconCtaCancel">Vazgeç</string>
+    <string name="changeIconDialogTitle">Yeni simge uygulansın mı?</string>
+    <string name="changeIconDialogMessage">Uygulama, değişiklikleri uygulamak için kapanabilir. Yeni simgenize hayran olduktan sonra tekrar gelin.</string>
+
+    <!-- New dashboard / menu buttons -->
+    <string name="manageAllowlist">Korumasız Siteler</string>
+    <string name="reportBrokenSite">Hatalı Siteyi Bildirin</string>
+
+    <!-- Dialogs -->
+    <string name="dialogAddTitle">Ekle</string>
+    <string name="dialogEditTitle">Düzenle</string>
+    <string name="dialogSaveAction">Kaydet</string>
+
+    <!-- Allowlist -->
+    <string name="allowlistActivityTitle">Korumasız Siteler</string>
+    <string name="enablePrivacyProtection">Gizlilik Korumasını Etkinleştir</string>
+    <string name="disablePrivacyProtection">Gizlilik Korumasını Devre Dışı Bırak</string>
+    <string name="allowlistEntryOverflowContentDescription" instruction="Placeholder is a website">Korumasız %1$s sitesi için diğer seçenekler</string>
+    <string name="allowlistEntryDeleteConfirmMessage" instruction="Placeholder is a website">&lt;b&gt;%1$s&lt;/b&gt; sitesini korumasız sitelerden kaldırmak istediğinizden emin misiniz?</string>
+    <string name="allowlistExplanation">Bu siteler için Gizlilik Koruması uygulanmayacaktır.</string>
+    <string name="allowlistNoEntries">Gizlilik Koruması tüm siteler için etkin</string>
+    <string name="allowlistDomainHint">www.example.com</string>
+    <string name="allowlistFormatError">Lütfen <b>example.com</b> gibi bir alan adı girip tekrar deneyin</string>
+
+    <!-- Settings -->
+    <string name="settingsPrivacyProtectionAllowlist">Korumasız Siteler</string>
+
+    <!-- Fireproof websites -->
+    <string name="fireproofWebsitesActivityTitle">Korumalı Siteler</string>
+    <string name="settingsFireproofWebsites">Korumalı Siteler</string>
+    <string name="fireproofWebsiteMenuTitleAdd">Bu Siteyi Korumalı Yap</string>
+    <string name="fireproofWebsiteSnackbarConfirmation" instruction="Placeholder is a website">&lt;b&gt;%1$s&lt;/b&gt; artık Korumalı</string>
+    <string name="fireproofWebsiteSnackbarAction">Geri al</string>
+    <string name="fireproofWebsiteDeleteConfirmMessage" instruction="Placeholder is a website">&lt;b&gt;%1$s&lt;/b&gt;\'ı silmek istediğinizden emin misiniz?</string>
+    <string name="fireproofWebsiteFeatureDescription">Web siteleri oturumunuzu açık tutmak için çerezler kullanır. Bir siteyi Korumalı hâle getirdiğinizde çerezler silinmez ve Yangın Düğmesi\'ni kullandıktan sonra bile oturumunuz açık kalır. Korumalı web sitelerinde bulunan üçüncü taraf izleyicileri yine engelleriz.</string>
+    <string name="fireproofWebsiteOverflowContentDescription" instruction="Placeholder is a website">Korumalı web sitesi %1$s için daha fazla seçenek</string>
+    <string name="fireproofWebsiteLoginDialogTitle" instruction="Placeholder is a website">%1$s sitesini Korumalı yapmak ister misiniz?</string>
+    <string name="fireproofWebsiteLoginDialogDescription">Korumalı yaptığınızda, Yangın düğmesini kullanıktan sonra da oturumunuz açık kalır.</string>
+    <string name="fireproofWebsiteLoginDialogPositive">Korumalı yap</string>
+    <string name="fireproofWebsiteLoginDialogNegative">Şimdi değil</string>
+    <string name="fireproofWebsiteItemsSectionTitle">Korumalı Siteler</string>
+    <string name="fireproofWebsiteEmptyListHint">Henüz Korumalı site yok</string>
+    <string name="fireproofWebsiteSettingSelectionTitle">Oturum Açıldığında Web Sitelerini Korumalı Yap</string>
+    <string name="fireproofWebsiteRemoveAllConfirmation">Koruma tüm siteler için kaldırıldı</string>
+    <string name="fireproofWebsiteRemovalConfirmation" instruction="Placeholder is a website">&lt;b&gt;%1$s&lt;/b&gt; için Koruma kaldırıldı</string>
+    <string name="fireproofWebsiteSettingsSelectionDialogAskEveryTime">Her seferinde sor</string>
+    <string name="fireproofWebsiteSettingsSelectionDialogAlways">Her zaman</string>
+    <string name="fireproofWebsiteSettingsSelectionDialogNever">Hiçbir zaman</string>
+    <string name="disableLoginDetectionDialogTitle">Sitelerde oturum açılırken Koruma hatırlatıcısı devre dışı bırakılsın mı?</string>
+    <string name="disableLoginDetectionDialogDescription">Bu tercihi istediğiniz zaman Ayarlar\'dan değiştirebilirsiniz.</string>
+    <string name="disableLoginDetectionDialogPositive">Devre dışı bırak</string>
+    <string name="disableLoginDetectionDialogNegative">Vazgeç</string>
+    <string name="automaticFireproofWebsiteLoginDialogTitle">Oturum açıldığında web siteleri otomatik olarak korumalı yapılsın mı?</string>
+    <string name="automaticFireproofWebsiteLoginDialogDescription">Siteleri korumalı yaptığınızda, Yangın düğmesini kullandıktan sonra da oturumunuz açık kalır. Bunu daha sonra Ayarlar\'dan istediğiniz zaman değiştirebilirsiniz. </string>
+    <string name="automaticFireproofWebsiteLoginDialogFirstOption">Her Zaman Korumalı Yap</string>
+    <string name="automaticFireproofWebsiteLoginDialogSecondOption">Bu siteyi korumalı yap</string>
+    <string name="automaticFireproofWebsiteLoginDialogThirdOption">Şimdi değil</string>
+
+
+    <!-- Fire Animation settings -->
+    <string name="settingsFireAnimation">Yangın Düğmesi Animasyonu</string>
+    <string name="settingsHeroFireAnimation">Ateş</string>
+    <string name="settingsHeroWaterAnimation">Girdap</string>
+    <string name="settingsHeroAbstractAnimation">Hava</string>
+    <string name="settingsNoneAnimation">Yok</string>
+    <string name="settingsSelectFireAnimationDialog">Yangın Düğmesi animasyonu</string>
+    <string name="settingsSelectFireAnimationDialogSave">Kaydet</string>
+
+    <!-- Dos Attack error-->
+    <string name="dosErrorMessage">Bağlantı iptal edildi. Bu web sitesi cihazınıza zarar verebilir.</string>
+
+    <!-- Precise Location -->
+    <string name="preciseLocationSystemDialogTitle">DuckDuckGo Gizlilik Tarayıcısı için cihaz konumu etkinleştirilsin mi?</string>
+    <string name="preciseLocationSystemDialogSubtitle" instruction="%1$s and %2$s are both the name of the website requesting the location">%1$s cihazınızın konumunu öğrenmek istiyor. %2$s tarafından izin istenebilmesi için ilk olarak uygulamanın cihazınızın konumunu göndermesine izin vermeniz gerekir.</string>
+    <string name="preciseLocationSystemDialogAllow">Etkinleştir</string>
+    <string name="preciseLocationSystemDialogDeny">Belki Sonra</string>
+    <string name="preciseLocationSystemDialogNeverAllow">Bu Site için Bir Daha Sorma</string>
+    <string name="preciseLocationSiteDialogTitle" instruction="Placeholder is the name of a website">%1$s için konuma erişim izni verilsin mi?</string>
+    <string name="preciseLocationDDGDialogSubtitle">Anonim konumunuzu sadece size daha yakın, daha alakalı sonuçlar sunmak için kullanırız. Bu tercihi daha sonra dilediğiniz zaman değiştirebilirsiniz.</string>
+    <string name="preciseLocationSiteDialogSubtitle">Sitelere verdiğiniz konuma erişim izinlerini Ayarlar bölümünden yönetebilirsiniz.</string>
+    <string name="preciseLocationSiteDialogAllowAlways">Her zaman</string>
+    <string name="preciseLocationSiteDialogAllowOnce">Yalnızca Bu Oturum için</string>
+    <string name="preciseLocationSiteDialogDenyAlways">Her Zaman Reddet</string>
+    <string name="preciseLocationSiteDialogDenyOnce">Bu Oturum için Reddet</string>
+    <string name="preciseLocationFeatureDescription">Ziyaret ettiğiniz siteler cihazınızın konumunu öğrenmek isteyebilir. Ancak siz açıkça izin vermediğiniz takdirde konumunuza erişemezler. DuckDuckGo, konumunuzu yalnızca yerel arama sonuçları sunmak için anonim olarak kullanır.</string>
+    <string name="preciseLocationToggleText">Siteler Konumumu Sorabilir</string>
+    <string name="preciseLocationEmptyListHint">Hiçbir web sitesine konuma erişim izni verilmedi</string>
+    <string name="preciseLocationNoSystemPermission">Web sitelerine verdiğiniz konuma erişim izinlerini yönetmek üzere Android Ayarları\'ndan bu uygulama için konumu etkinleştirin.</string>
+    <string name="preciseLocationActivityTitle">Konum</string>
+    <string name="preciseLocationDeleteConfirmMessage" instruction="Placeholder is the name of a website">&lt;b&gt;%1$s&lt;/b&gt;\'ı silmek istediğinizden emin misiniz?</string>
+    <string name="preciseLocationDeleteContentDescription" instruction="Placeholder is the domain of a website">%1$s alanında konum izinleri için daha fazla seçenek</string>
+    <string name="preciseLocationAllowedSitesSectionTitle">Verildi</string>
+    <string name="preciseLocationDeniedSitesSectionTitle">Reddedildi</string>
+    <string name="preciseLocationSnackbarMessage" instruction="Placeholder is the name of a website">%1$s için daha önce konumunuza erişim izni vermiştiniz.</string>
+
+    <!--Fire button education-->
+    <string name="daxClearDataCtaText">Kişisel veriler tarayıcınızda birikebilir. İğrenç. Bunların hepsini yakmak için Yangın Düğmesi\'ni kullanın. Hemen deneyin! 👇</string>
+
+    <!--  Global Privacy Control-->
+    <string name="globalPrivacyControlActivityTitle">Küresel Gizlilik Kontrolü (GPC)</string>
+    <string name="globalPrivacyControlDescription"><![CDATA[DuckDuckGo birçok izleyiciyi otomatik olarak engeller. Küresel Gizlilik Kontrolü (GPC) ile, katılımcı web sitelerinden kişisel verilerinizin satışını veya diğer şirketlerle paylaşımını kısıtlamalarını da isteyebilirsiniz. <u><a href=\"\">Daha Fazla Bilgi</a><u/>]]></string>
+    <string name="globalPrivacyControlSetting">Küresel Gizlilik Kontrolü (GPC)</string>
+    <string name="globalPrivacyControlToggle">Küresel Gizlilik Kontrolü (GPC)</string>
+    <string name="disabled">Devre Dışı</string>
+    <string name="enabled">Etkin</string>
+
+    <!-- Opening app links -->
+    <string name="settingTitleOpenLinksInAssociatedApps">Bağlantıları İlişkili Uygulamalarda Aç</string>
+    <string name="settingSubtitleOpenLinksInAssociatedApps">Bağlantıların yüklenmiş olan diğer uygulamalarda otomatik olarak açılmasını önlemek için devre dışı bırakın.</string>
+    <string name="appLinkDialogTitle">Başka bir uygulamada açılsın mı?</string>
+    <string name="appLinkSnackBarAction">Uygulamada aç</string>
+    <string name="appLinkMultipleSnackBarAction">Uygulamayı seç</string>
+    <string name="appLinkSnackBarMessage" instruction="Placeholder is the name of an app">Bu bağlantıyı %1$s uygulamasında açabilirsiniz.</string>
+    <string name="appLinkMultipleSnackBarMessage">Bu bağlantıyı diğer uygulamalarda açabilirsiniz.</string>
+    <string name="appLinkIntentChooserTitle">Şununla aç:</string>
+    <string name="appLinkMenuItemTitle">Uygulamada Aç</string>
+
+    <!-- Email Autofill -->
+    <string name="aliasToClipboardMessage">Yeni adres panoya kopyalandı</string>
+    <string name="newEmailAliasMenuTitle">Duck Address Oluştur</string>
+
+    <!-- Autofill -->
+    <string name="autofillSnackbarAction" instruction="Label for a button that lets the user view the details for a login credential">Görüntüle</string>
+    <string name="autofillLoginSavedSnackbarMessage">Giriş kaydedildi</string>
+    <string name="autofillLoginUpdatedSnackbarMessage">Giriş güncellendi</string>
+    <string name="autofillDisableAutofillPromptTitle">Giriş bilgilerini kaydetmeye devam etmek istiyor musunuz?</string>
+    <string name="autofillDisableAutofillPromptMessage">Bunu dilediğiniz zaman Ayarlar\'dan devre dışı bırakabilirsiniz.</string>
+    <string name="autofillDisableAutofillPromptPositiveButton">Kaydetmeye Devam Et</string>
+    <string name="autofillDisableAutofillPromptNegativeButton">Devre dışı bırak</string>
+
+    <!-- Waitlist Notification -->
+    <string name="waitlistNotificationDialogDescription">Sıra size geldiğinde size bir bildirim göndermemizi ister misiniz?</string>
+    <string name="waitlistNotificationDialogNoThanks">Hayır Teşekkürler</string>
+    <string name="waitlistNotificationDialogNotifyMe">BANA BİLDİR</string>
+
+    <!-- Email Protection -->
+    <string name="emailProtectionActivityTitle">E-posta Koruması (Beta)</string>
+    <string name="emailNotSupported">Cihaz desteklenmiyor</string>
+    <string name="emailNotSupportedExplanation">E-posta Koruması, e-posta izleyicilerini devre dışı bırakan özel e-posta adresleri oluşturmanıza olanak tanır. Oluşturduğunuz bu adresleri cihazınızda yerel olarak şifrelememiz ve depolamamız gerekir. Cihazınız şifreli depolama alanını desteklemediğinden E-posta Koruması kullanılamıyor.</string>
+
+    <!-- Bookmark folders -->
+    <string name="bookmarkDialogTitleEdit">Yer İşaretini Düzenle</string>
+    <string name="favoriteDialogTitleEdit">Favoriyi Düzenle</string>
+    <string name="locationLabel">Konum</string>
+    <string name="folderLocationTitle">Konum Seç</string>
+    <string name="addFolder">Klasör Ekle</string>
+    <string name="editFolder">Klasörü Düzenle</string>
+    <string name="bookmarkFolderDeleteDialogTitle" instruction="Dialog title for deleting a folder with bookmarks">"Klasör ve içeriği silinsin mi?"</string>
+    <string name="bookmarkFolderDeleteDialogMessage">"Silmek istediğinizden emin misiniz: "</string>
+    <string name="bookmarkFolderEmpty">Boş</string>
+
+    <plurals name="bookmarkFolderDeleteDialogMessage">
+        <item quantity="one">%1$s%2$s ve %3$d öge?</item>
+        <item quantity="other">%1$s%2$s ve %3$d öge?</item>
+    </plurals>
+
+    <plurals name="bookmarkFolderItems">
+        <item quantity="one">%1$d öge</item>
+        <item quantity="other">%1$d öge</item>
+    </plurals>
+
+    <!-- Accessibility-->
+    <string name="settingsAccessibility">Erişilebilirlik</string>
+    <string name="accessibilityActivityTitle">Erişilebilirlik</string>
+    <string name="accessibilityFontSizeTitle">Metin Boyutu</string>
+    <string name="accessibilityFontSizeHint">Bu yazıyı rahatça okuyabilene kadar kaydırıcıyı sürükleyin. DuckDuckGo\'da görüntülediğiniz web siteleri bu boyuta ayarlanır.</string>
+    <string name="accessibilityForceZoomTitle">Manuel sayfa yakınlaştırmasını gerektir</string>
+    <string name="accessibilityForceZoomSubtitle">Bunu engelleyecek olan sitelerde bile sıkıştırıp yakınlaştırın</string>
+    <string name="accessibilityTextSizeOverrideTitle">Metin boyutunu yönet</string>
+    <string name="accessibilityTextSizeOverrideSubtitle">DuckDuckGo\'da görüntülediğiniz web sitelerindeki metinler aşağıdaki ayar ile eşleşecek şekilde ayarlanır</string>
+
+    <!-- Privacy Policy -->
+    <string name="settingsPrivacyPolicyDuckduckgo">Gizlilik Politikası</string>
+
+    <!-- Home Screen Widget -->
+    <string name="homeScreenWidgetAdded" instruction="Placeholder is the name of the widget">%1$s widget ana ekrana eklendi</string>
+    <string name="settingsAddHomeScreenWidget">Ana Ekran Widget\'ı</string>
+
+    <!-- MacOs Settings -->
+    <string name="macos_settings_description">Mac için uygulamamızla internette gezinirken gizliliğinizi koruyun</string>
+    <string name="macos_settings_title">DuckDuckGo Mac Uygulaması</string>
+
+    <!-- Downloads -->
+    <string name="downloadsMenuItem">İndirilenler</string>
+    <string name="downloadsActivityTitle">İndirilenler</string>
+    <string name="downloadsActivityNoItemsDescription">Henüz indirilen dosya yok</string>
+    <string name="downloadsShareTitle">Paylaş…</string>
+    <string name="downloadsDownloadFinishedActionName">Aç</string>
+    <string name="downloadsCannotOpenFileErrorMessage">Dosya açılamıyor. Uyumlu uygulama arayın.</string>
+    <string name="downloadsFileNotFoundErrorMessage">Dosya artık mevcut değil</string>
+    <string name="downloadsItemMenuShare">Paylaş</string>
+    <string name="downloadsItemMenuDelete">Sil</string>
+    <string name="downloadsItemMenuCancel">İptal</string>
+    <string name="downloadsActivityMenuDeleteAll">Tümünü Sil</string>
+    <string name="downloadsFileDeletedMessage" instruction="Placeholder is the name of the file deleted">%1$s silindi</string>
+    <string name="downloadsAllFilesDeletedMessage">Tüm dosyalar silindi</string>
+    <string name="downloadsMoreOptionsContentDescription" instruction="Placeholder is the name of a file">%1$s için daha fazla seçenek</string>
+    <string name="downloadsUndoActionName">Geri al</string>
+    <string name="downloadsStateInProgress">Devam ediyor…</string>
+
+    <!-- App Tracking Protection -->
+    <string name="atp_SettingsTitle">Uygulama İzleme Koruması</string>
+    <string name="atp_SettingsDeviceShieldNeverEnabled">Cihazınızdaki uygulama izleyicileri engelleyin</string>
+    <string name="atp_SettingsDeviceShieldEnabled">Etkin</string>
+    <string name="atp_SettingsDeviceShieldDisabled">Devre Dışı</string>
+
+    <!-- Autoconsent -->
+    <!-- smartling.character_limit = 82 -->
+    <string name="autoconsentDialogTitle"><![CDATA[<b>Çerez açılır pencerelerini yönetmemi ister misiniz?</b>]]></string>
+    <!-- smartling.character_limit = 160 -->
+    <string name="autoconsentDialogDescription">Mevcut en gizli ayarları seçmeyi ve bu gibi açılır pencereleri gizlemeyi deneyebilirim.</string>
+    <!-- smartling.character_limit = 42 -->
+    <string name="autoconsentPrimaryCta">Açılır Pencereleri Benim Yerime Yönet</string>
+    <!-- smartling.character_limit = 42 -->
+    <string name="autoconsentSecondaryCta">Hayır, Kendim Yöneteceğim</string>
+
+    <string name="autoconsentSetting">Çerez Açılır Pencerelerini Yönetin</string>
+    <string name="autoconsentCosmeticNoticeAnimationText">Açılır Pencere Gizli</string>
+    <string name="autoconsentManagedNoticeAnimationText">Yönetilen Çerezler</string>
+
+    <!-- Site Permissions Settings -->
+    <string name="settingsSitePermissions">Site İzinleri</string>
+    <string name="sitePermissionsSettingsDescription">Ziyaret ettiğiniz siteler cihazınızın konumuna, kamerasına veya mikrofonuna erişim isteyebilir. Siz açıkça izin vermediğiniz sürece bunlara erişemezler.</string>
+    <string name="sitePermissionsSettingsEnablePermissionTitle">Tüm sitelerin şunları istemesine izin ver:</string>
+    <string name="sitePermissionsSettingsLocation">Konum</string>
+    <string name="sitePermissionsSettingsCamera">Kamera</string>
+    <string name="sitePermissionsSettingsMicrophone">Mikrofon</string>
+    <string name="sitePermissionsSettingsAllowedSitesTitle">Siteleri Yönet</string>
+    <string name="sitePermissionsSettingsEmptyText">Henüz site yok</string>
+    <string name="sitePermissionsRemoveAllWebsitesSnackbarText">Tüm Siteler İçin İzinler Kaldırıldı</string>
+    <string name="permissionPerWebsiteText" instruction="Placeholder is the name of a website">\"%1$s\" için izinler </string>
+    <string name="permissionsPerWebsiteAskSetting">Sor</string>
+    <string name="permissionsPerWebsiteDenySetting">Reddet</string>
+    <string name="permissionsPerWebsiteAllowSetting">İzin ver</string>
+    <string name="permissionsPerWebsiteAskDisabledSetting">Tüm siteler için \"Sor\" devre dışı bırakıldı</string>
+    <string name="permissionsPerWebsiteSelectorDialogTitle" instruction="%1$s is the name of a permissions and %2$s is the name of a website, i.e. Camera permission for example.com">%2$s için %1$s izni</string>
+
+    <!-- Notify Me View on Downloads -->
+    <string name="downloadsNotifyMeTitle">İndirmeler hazır olduğunda bildirim alın</string>
+    <string name="downloadsNotifyMeSubtitle">İndirmeler tamamlandığında bir bildirim alın.</string>
+
+    <!-- Windows Settings -->
+    <string name="windows_settings_title">DuckDuckGo Windows Uygulaması</string>
+    <string name="windows_settings_description">Windows uygulamamızla gizliliğinizi koruyarak gezinin</string>
+    <string name="windows_settings_description_ready">İndirme mevcut</string>
+    <string name="windows_settings_description_list">Listedesiniz!</string>
+
+    <!-- Full screen message-->
+    <string name="fullScreenMessage">Tam ekrandan çıkmak için yukarıdan aşağı sürükleyin ve geri düğmesine dokunun</string>
+
+    <!-- Tab Switcher 'Close All Tabs' confirmation prompt -->
+    <string name="closeAppTabsConfirmationDialogTitle" instruction="Dialog title for deleting all open tabs">Tüm sekmeler kapatılsın mı?</string>
+    <string name="closeAppTabsConfirmationDialogDescription">Tüm sekmeleri kapatmak istediğinizden emin misiniz?</string>
+    <string name="closeAppTabsConfirmationDialogCancel">Vazgeç</string>
+    <string name="closeAppTabsConfirmationDialogClose">Kapat</string>
+</resources>
