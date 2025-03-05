@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ~ Copyright (c) 2022 DuckDuckGo
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<!-- smartling.entity_escaping = false -->
+<!-- smartling.instruction_attributes = instruction -->
+<resources>
+    <string name="managementDisabledModeCta"><b>Määritä Asetuksissa</b></string>
+
+    <string name="saveLoginDialogButtonSave">Tallenna salasana</string>
+    <string name="saveLoginMissingUsernameDialogButtonSave">Tallenna salasana</string>
+    <string name="saveLoginDialogNotNow">Älä tallenna</string>
+    <string name="saveLoginDialogTitle">Haluatko, että DuckDuckGo tallentaa salasanasi?</string>
+    <string name="saveLoginDialogMoreOptionsButtonLabel">Lisää vaihtoehtoja</string>
+
+    <string name="useSavedLoginDialogTitle">Käytetäänkö tallennettua salasanaa?</string>
+    <string name="useSavedLoginDialogMissingUsernameButtonText" instruction="Placeholder is the name of a website">Sivuston %1$s salasana</string>
+    <string name="useSavedLoginDialogMissingUsernameMissingDomainButtonText">Sivuston salasana</string>
+    <string name="useSavedLoginDialogGroupThisWebsite">Tältä sivustolta</string>
+    <string name="useSavedLoginDialogFromDomainLabel" instruction="Placeholder is the URL of a website">Sivustolta %1$s</string>
+
+    <string name="updateLoginDialogButtonUpdatePassword">Päivitä salasana</string>
+    <string name="updateLoginDialogButtonNotNow">Älä tallenna</string>
+
+    <string name="updateLoginDialogTitleUpdateUsername">Päivitetäänkö käyttäjätunnus?</string>
+    <string name="updateLoginDialogButtonUpdateUsername">Päivitä käyttäjätunnus</string>
+
+    <string name="updateLoginDialogTitleLine" instruction="Placeholder is the user&apos;s username for this site">Päivitä käyttäjän \n%1$s salasana?</string>
+    <string name="updateLoginUpdatePasswordExplanation">DuckDuckGo päivittää tämän tallennetun salasanan laitteellesi.</string>
+
+    <string name="autofillDialogCloseButtonContentDescription">Sulje automaattisen täytön valintaikkuna</string>
+
+    <string name="credentialManagementEditUsernameHint">Käyttäjätunnus</string>
+    <string name="credentialManagementEditPasswordHint">Salasana</string>
+    <string name="credentialManagementEditWebsiteHint">Sivuston URL-osoite</string>
+    <string name="credentialManagementEditNotesHint">Huomautukset</string>
+    <string name="credentialManagementEditButtonDelete">Poista</string>
+    <string name="credentialManagementEditButtonSaveChanges">Tallenna muutokset</string>
+    <string name="credentialManagementEditButtonCopyUsername">Kopioi käyttäjätunnus</string>
+    <string name="credentialManagementEditButtonCopyPassword">Kopioi salasana</string>
+
+    <string name="credentialManagementViewMenuEdit">Muokkaa</string>
+    <string name="credentialManagementViewMenuDelete">Poista</string>
+
+    <string name="credentialManagementSuggestionsLabel">Ehdotettu</string>
+
+    <string name="autofillManagementSearchClearDescription">Tyhjennä hakusyöte</string>
+    <string name="autofillManagementNoSearchResults" instruction="Placeholder is the query the user has searched for. e.g., No results for &apos;kittens&apos;">Ei tuloksia haulla \'%1$s\'</string>
+
+    <string name="autofillDeleteLoginDialogCancel">Peruuta</string>
+    <string name="autofillDeleteLoginDialogDelete">Poista</string>
+
+
+    <string name="autofillManagementUsernameCopied">Käyttäjätunnus kopioitu</string>
+    <string name="autofillManagementPasswordCopied">Salasana kopioitu</string>
+
+    <string name="autofill_password_generation_offer_title">Käytetäänkö DuckDuckGon vahvaa salasanaa?</string>
+    <string name="autofill_password_generation_offer_accept">Käytä vahvaa salasanaa</string>
+    <string name="autofill_password_generation_offer_decline">Luo oma</string>
+
+    <string name="deviceNotSupportedTitle">Laitetta ei tueta</string>
+
+    <string name="autofillManagementUndoDeletion">Kumoa</string>
+
+    <string name="credentialManagementLinkButtonContentDescription" instruction="Accessibility text for a button that will show next to a text field containing a website address; it will launch the website when tapped">Avaa verkkosivusto</string>
+
+    <string name="credentialManagementDuckAddressLabel" translatable="false">Duck Address</string>
+
+    <string name="credentialManagementDeactivateDuckAddressDialogTitle" instruction="&apos;Duck Address&apos; is the feature name, and should not be translated. We are confirming with the user that they are about to deactivate their private &apos;Duck Address&apos;">Deaktivoi yksityinen Duck Address?</string>
+    <string name="credentialManagementDeactivateDuckAddressDialogMessage" instruction="Placeholder is an email address">Osoitteeseen %1$s lähetettyjä sähköposteja ei enää välitetä saapuneet-kansioosi.</string>
+    <string name="credentialManagementDeactivateDuckAddressPositiveButton" instruction="This is the text shown on a button. When pressed, it will deactivate their email address, meaning emails sent there will no longer be forwarded to their inbox">Deaktivoi</string>
+    <string name="credentialManagementActivateDuckAddressDialogTitle" instruction="&apos;Duck Address&apos; is the feature name, and should not be translated. We are confirming with the user that they are about to reactivate their private &apos;Duck Address&apos;">Aktivoi yksityinen Duck Address uudelleen?</string>
+    <string name="credentialManagementActivateDuckAddressDialogMessage" instruction="Placeholder is an email address">Osoitteeseen %1$s lähetetyt sähköpostit välitetään taas saapuneet-kansioosi.</string>
+    <string name="credentialManagementActivateDuckAddressPositiveButton" instruction="This is the text shown on a button. When pressed, it will reactivate their email address, meaning emails sent there will again be forwarded to their inbox">Aktivoi uudelleen</string>
+
+    <string name="credentialManagementDuckAddressActivatedLabel" instruction="This indicates that the &apos;status&apos; of their private &apos;Duck Address&apos; is active">Aktiivinen</string>
+    <string name="credentialManagementDuckAddressActivatingLabel" instruction="This is text shown briefly while changing the status of their &apos;Duck Address&apos;, going from deactivated to active">Aktivoidaan…</string>
+
+    <string name="credentialManagementDuckAddressDeactivatedLabel" instruction="This indicates that the &apos;status&apos; of their private &apos;Duck Address&apos; is deactivated">Deaktivoitu</string>
+    <string name="credentialManagementDuckAddressDeactivatingLabel" instruction="This is text shown briefly while changing the status of their &apos;Duck Address&apos;, going from active to deactivated">Deaktivoidaan…</string>
+
+    <string name="credentialManagementDuckAddressManagementTemporarilyUnavailable" instruction="Error message shown when unable to manage this &apos;Duck Address&apos; right now">Tämän osoitteen hallinta ei ole tilapäisesti käytettävissä.</string>
+
+    <string name="credentialManagementEnableEmailProtectionPrompt" instruction="&apos;Duck Addresses&apos; is the feature name, and should not be translated."><annotation type="enable_duck_address">Ota käyttöön Email Protection</annotation> hallitaksesi Duck Address -osoitetta tällä laitteessa.</string>
+
+    <string name="autofill_email_protection_choose_email_dialog_title">Valitse sähköpostiosoite</string>
+    <string name="autofillTooltipUseYourAliasDescription">Estä sähköpostin seurantaohjelmat</string>
+    <string name="autofillTooltipGenerateAddress" instruction="&apos;Duck Address&apos; is the feature name, and should not be translated.">Luo yksityinen Duck Address</string>
+    <string name="autofillTooltipGenerateAddressDescription" instruction="&apos;hide address&apos; refers to using an alias so your real email address is not used">Estä sähköpostin seurantaohjelmat ja piilota osoite</string>
+
+    <string name="autofillDisableAutofillPromptMessage">Voit poistaa sen käytöstä milloin vain asetuksissa.</string>
+    <string name="autofillDisableAutofillPromptPositiveButton">Jatka tallentamista</string>
+    <string name="autofillDisableAutofillPromptNegativeButton">Poista käytöstä</string>
+
+    <string name="autofillEmailProtectionInContextSignUpDialogTitle">Piilota sähköpostisi ja\nEstä seurantaohjelmat</string>
+    <string name="autofillEmailProtectionInContextSignUpDialogFeatureName">Sähköpostisuojaus</string>
+    <string name="autofillEmailProtectionInContextSignUpDialogExplanation">Luo yksilöllinen, satunnainen osoite, joka lisäksi poistaa piilotetut seurantaohjelmat ja välittää sähköpostin omaan postilaatikkoosi.</string>
+    <string name="autofillEmailProtectionInContextSignUpDialogProtectEmailButtonText">Suojaa sähköpostini</string>
+    <string name="autofillEmailProtectionInContextSignUpDialogDoNotShowAgainButtonText">Älä näytä enää</string>
+    <string name="autofillEmailProtectionInContextSignUpConfirmExitDialogTitle">Jos poistut nyt, Duck Address -osoitettasi ei tallenneta</string>
+    <string name="autofillEmailProtectionInContextSignUpConfirmExitDialogPositiveButton">Jatka asennusta</string>
+    <string name="autofillEmailProtectionInContextSignUpConfirmExitDialogNegativeButton">Poistu asennuksesta</string>
+
+    <string name="autofillManagementScreenTitle">Salasanat</string>
+    <string name="credentialManagementNoLoginsSavedTitle">Salasanoja ei ole vielä tallennettu</string>
+    <string name="credentialManagementAutofillToggleLabel">Tallenna ja täytä salasanat automaattisesti</string>
+    <string name="credentialManagementAutofillToggleSubtitle">Salasanat tallennetaan laitteellesi turvallisesti</string>
+    <string name="saveLoginDialogSubtitle">Salasanat tallennetaan laitteellesi turvallisesti.</string>
+    <string name="autofillManagementAddLogin">Lisää salasana</string>
+    <string name="credentialManagementEditLoginTitleHint">Otsikko</string>
+    <string name="autofillDeleteLoginDialogTitle">Haluatko varmasti poistaa tämän salasanan?</string>
+    <string name="autofillManagementDeletedConfirmation">Salasana poistettu</string>
+    <string name="credentialManagementEditLastUpdated" instruction="Placeholder is a date">Viimeksi päivitetty %1$s</string>
+    <string name="autofillDisableAutofillPromptTitle">Haluatko jatkaa salasanojen tallentamista?</string>
+    <string name="deviceNotSupportedSubtitle">Jotta salasanat voidaan tallentaa turvallisesti, meidän on salattava ja tallennettava ne laitteellesi. Koska laitteesi ei tue salattua tallennusta, salasanojen tallentaminen ja automaattinen täyttäminen ei ole mahdollista.</string>
+    <string name="autofill_password_generation_offer_message">Salasanat tallennetaan laitteellesi turvallisesti.</string>
+    <string name="autofillManagementSearchLogins">Etsi salasanoja</string>
+    <string name="biometric_prompt_title">Salasanat lukittu</string>
+    <string name="autofill_auth_text_for_access">Avaa laitteen lukitus päästäksesi salasanoihin</string>
+    <string name="managementDisabledModeTitle">Suojaa laitteesi salasanojen tallentamiseksi</string>
+    <string name="managementDisabledModeSubtitle">Salasanojen suojaamiseen tarvitaan laitteen lukituskuvio, PIN-koodi tai biometriset tiedot.</string>
+    <string name="credentialManagementEditTitle">Muokkaa salasanaa</string>
+
+    <string name="credentials_limit_warning"><b>Synkronointi keskeytetty</b>\nKirjautumisten enimmäismäärä ylitetty. Poista jotain jatkaaksesi synkronointia.\n\n<annotation type="manage_logins">Hallitse kirjautumisia</annotation></string>
+    <string name="credentials_limit_warning_notif"><b>Salasanojen synkronointi on keskeytetty</b>\nOlet ylittänyt salasanojen synkronointirajan. Yritä poistaa joitakin salasanoja. Salasanojasi ei varmuuskopioida ennen kuin tämä ongelma on ratkaistu.</string>
+
+    <string name="saveLoginDialogNeverForThisSite">Älä kysy enää tällä sivustolla</string>
+    <string name="credentialManagementInstructionNeverForThisSite">Jos nollaat poissuljetut sivustot, sinua pyydetään tallentamaan salasanasi, kun seuraavan kerran kirjaudut sisään jollekin näistä sivustoista.</string>
+    <string name="credentialManagementClearNeverForThisSiteList">Nollaa poissuljetut sivustot</string>
+    <string name="credentialManagementClearNeverForThisSiteDialogTitle">Nollataanko poissuljetut sivustot?</string>
+    <string name="credentialManagementClearNeverForThisSiteDialogPositiveButton">Nollaa</string>
+    <string name="credentialManagementClearNeverForThisSiteDialogNegativeButton">Peruuta</string>
+
+    <string name="credentialManagementDeleteAllPasswordsMenu">Poista kaikki salasanat</string>
+    <plurals name="credentialManagementDeleteAllPasswordsConfirmationTitle" instruction="Placeholder is a number representing how many passwords will be deleted">
+        <item quantity="one">Haluatko varmasti poistaa %1$d salasanan?</item>
+        <item quantity="other">Haluatko varmasti poistaa %1$d salasanaa?</item>
+    </plurals>
+
+    <string name="credentialManagementDeletePasswordConfirmationMessage">Salasanasi poistetaan kaikista synkronoiduista laitteista. Varmista, että pääset yhä käyttämään tiliäsi.</string>
+    <string name="credentialManagementDeleteAllPasswordsConfirmationMessage">Salasanasi poistetaan kaikista synkronoiduista laitteista. Varmista, että pääset yhä käyttämään tilejäsi.</string>
+
+    <plurals name="credentialManagementDeleteAllPasswordsSnackbarConfirmation" instruction="Placeholder is a number representing how many passwords were deleted">
+        <item quantity="one">%1$d salasana poistettu</item>
+        <item quantity="other">%1$d salasanaa poistettu</item>
+    </plurals>
+
+    <string name="autofill_auth_text_for_delete_all">Vahvista, että haluat poistaa kaikki salasanat.</string>
+    <string name="autofill_title_text_for_delete_all">Poista kaikki salasanat</string>
+
+</resources>
