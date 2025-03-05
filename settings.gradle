@@ -1,0 +1,9 @@
+plugins {
+    id("de.fayard.refreshVersions") version "0.10.1"
+}
+
+include ':di'
+include ':app'
+include ':statistics'
+include ':common'
+include ':common-ui'
