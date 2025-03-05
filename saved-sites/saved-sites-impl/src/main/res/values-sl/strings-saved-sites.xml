@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ~ Copyright (c) 2023 DuckDuckGo
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<!-- smartling.entity_escaping = false -->
+<!-- smartling.instruction_attributes = instruction -->
+<resources>
+    <!-- Sync settings screen -->
+    <string name="sync_enable_option_favorites_title">Delite priljubljene</string>
+    <string name="sync_enable_option_favorites_subtitle">Uporabite iste priljubljene v vseh napravah. Če želite ločiti priljubljene strani za mobilne naprave in namizne računalnike, pustite izklopljeno.</string>
+    <string name="saved_site_limit_warning"><b>Sinhronizacija je začasno zaustavljena</b>\nDosegli ste največje število zaznamkov. Izbrišite jih nekaj, če želite nadaljevati sinhronizacijo.\n\n<annotation type="manage_bookmarks">Upravljanje zaznamkov</annotation></string>
+    <string name="saved_site_limit_warning_notif"><b>Sinhronizacija zaznamkov je začasno zaustavljena</b>\nDosegli ste največje število zaznamkov. Izbrišite nekaj zaznamkov, da nadaljujete sinhronizacijo.</string>
+    <string name="saved_site_invalid_warning"><b>Sinhronizacija je začasno zaustavljena</b>\nNekateri zaznamki so napačno oblikovani ali predolgi in niso bili sinhronizirani.\n\n<annotation type="manage_bookmarks">Upravljanje zaznamkov</annotation></string>
+    <string name="saved_site_invalid_warning_notif"><b>Sinhronizacija zaznamkov je začasno zaustavljena</b>\nNekateri zaznamki so napačno oblikovani ali predolgi in niso bili sinhronizirani.</string>
+    <plurals name="saved_site_invalid_items_warning" instruction="%1$ represents a site name or url, %2$d is the number of other invalid sites">
+        <item quantity="one">Vašega zaznamka za %1$s ni mogoče sinhronizirati, ker eno od polj presega omejitev števila znakov.</item>
+        <item quantity="two">Vaših zaznamkov za %1$s in za %2$d drugi spletni mesti ni mogoče sinhronizirati, ker nekatera njihova polja presegajo omejitev števila znakov.</item>
+        <item quantity="few">Vaših zaznamkov za %1$s in za %2$d druga spletna mesta ni mogoče sinhronizirati, ker nekatera njihova polja presegajo omejitev števila znakov.</item>
+        <item quantity="other">Vaših zaznamkov za %1$s in za %2$d drugih spletnih mest ni mogoče sinhronizirati, ker nekatera njihova polja presegajo omejitev števila znakov.</item>
+    </plurals>
+    <string name="saved_site_invalid_items_warning_link"><annotation type="manage_bookmarks">Upravljanje zaznamkov</annotation></string>
+</resources>
