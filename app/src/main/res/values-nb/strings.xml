@@ -1,0 +1,759 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ~ Copyright (c) 2022 DuckDuckGo
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<!-- smartling.entity_escaping = false -->
+<!-- smartling.instruction_attributes = instruction -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="appName" translatable="false">DuckDuckGo</string>
+    <string name="appDescription" translatable="false">DuckDuckGo</string>
+    <string name="duckDuckGoLogoDescription">DuckDuckGo-logo</string>
+    <string name="duckDuckGoPrivacySimplified">Personvern gjort enkelt</string>
+    <string name="yes">Ja</string>
+    <string name="no">Nei</string>
+    <string name="open">Åpne</string>
+    <string name="cancel">Avbryt</string>
+    <string name="search">Søk</string>
+
+    <!-- Onboarding Activity -->
+    <string name="onboardingDefaultBrowserDescription">Åpne innstillinger for å søke og surfe med DuckDuckGo hver gang.</string>
+    <string name="onboardingDefaultBrowserTitle">Gjør DuckDuckGo til ditt standardvalg</string>
+
+    <!-- Default Browser -->
+    <string name="cannotLaunchDefaultAppSettings">Kan ikke åpne innstillinger for standardapp</string>
+    <string name="settingsDefaultBrowserEnabled">Gjør til standardnettleser</string>
+    <string name="defaultBrowserMaybeLater">Kanskje senere</string>
+    <string name="defaultBrowserLetsDoIt">Gjør til standardnettleser</string>
+    <string name="defaultBrowserDescriptionNoDefault">Åpne lenker med ro i sinnet, hver gang.</string>
+    <string name="defaultBrowserInstructions">Velg DuckDuckGo og trykk på <font color="#678fff">Alltid</font>.</string>
+
+    <!-- Browser Activity -->
+    <string name="browserPopupMenu">Nettlesermeny</string>
+    <string name="refresh">Oppdater</string>
+    <string name="back">Tilbake</string>
+    <string name="forward">Frem</string>
+
+    <string name="omnibarInputHint">Søk eller skriv URL</string>
+    <string name="clearButtonContentDescription">Tøm søkefeltet</string>
+    <string name="no_compatible_third_party_app_installed">Ingen kompatibel app installert</string>
+    <string name="addBookmarkMenuTitle">Legg til bokmerke</string>
+    <string name="editBookmarkMenuTitle">Rediger bokmerke</string>
+    <string name="addFavoriteMenuTitle">Legg til favoritt</string>
+    <string name="removeFavoriteMenuTitle">Fjern favoritt</string>
+    <string name="favoriteAddedMessage">Favoritt lagt til</string>
+    <string name="bookmarkAddedMessage">Bokmerke lagt til</string>
+    <string name="requestDesktopSiteMenuTitle">Skrivebordversjon</string>
+    <string name="fireproofWebsiteMenuTitleRemove">Fjern brannsikring</string>
+    <string name="requestMobileSiteMenuTitle">Mobilversjon</string>
+    <string name="downloadsMenuTitle">Nedlastinger</string>
+    <string name="printMenuTitle">Skriv ut siden</string>
+    <string name="favoriteDeleteConfirmationMessage">Favoritt er fjernet</string>
+    <string name="fireproofDeleteConfirmationMessage">Brannsikring fjernet</string>
+    <string name="privacyProtectionEnabledConfirmationMessage" instruction="Placeholder is a website">Personvern aktivert for %1$s</string>
+    <string name="privacyProtectionDisabledConfirmationMessage" instruction="Placeholder is a website">Personvern deaktivert for %1$s</string>
+    <string name="undoSnackbarAction">Angre</string>
+
+    <!-- Downloading files -->
+    <string name="downloadImage">Last ned bilde</string>
+    <string name="permissionRequiredToDownload">Nedlasting krever lagringstillatelse</string>
+
+    <!-- Sharing options -->
+    <string name="options">Alternativer</string>
+    <string name="shareLink">Del lenke</string>
+    <string name="shareMenuTitle">Del</string>
+    <string name="copyUrl">Kopier lenke</string>
+
+    <!-- Find in page -->
+    <string name="findInPageMenuTitle">Finn på side</string>
+    <string name="nextSearchTermDescription">Finn neste</string>
+    <string name="previousSearchTermDescription">Finn forrige</string>
+    <string name="closeFindInPageButtonDescription">Lukk finn-på-side-visning</string>
+    <string name="findInPageHint">Finn på side</string>
+    <string name="findInPageMatches" translatable="false">%1$d/%2$d</string>
+
+    <!-- AutoComplete Suggestions -->
+    <string name="editQueryBeforeSubmitting">Rediger spørringen før du søker</string>
+    <string name="settingsAutocompleteEnabled">Vis forslag fra autofullføring</string>
+
+    <!-- Opening external apps -->
+    <string name="openExternalApp">Åpne ekstern app</string>
+    <string name="launchingExternalApp">Åpne i en annen app</string>
+    <string name="confirmOpenExternalApp">Ønsker du å forlate DuckDuckGo for å vise dette innholdet?</string>
+    <string name="unableToOpenLink">Kan ikke åpne denne typen lenke</string>
+
+    <!-- Tabs -->
+    <string name="homeTab" translatable="false">DuckDuckGo</string>
+    <string name="tabActivityTitle">Faner</string>
+    <string name="tabsMenuItem">Faner</string>
+    <string name="newTabMenuItem">Ny fane</string>
+    <string name="openInNewTab">Åpne i ny fane</string>
+    <string name="openInNewBackgroundTab">Åpne i bakgrunnsfane</string>
+    <string name="openImageInNewTab">Åpne bilde i bakgrunnsfane</string>
+    <string name="faviconContentDescription">Favorittikon</string>
+    <string name="closeContentDescription">Lukk</string>
+    <string name="closeAllTabsMenuItem">Lukk alle faner</string>
+    <string name="closeTab">Lukk fane</string>
+    <string name="tabClosed">Fane lukket</string>
+    <string name="tabClosedUndo">Angre</string>
+    <string name="downloadsMenuItemTitle">Nedlastinger</string>
+
+    <!-- Fire -->
+    <string name="fireMenu">Slett data</string>
+    <string name="fireClearAll">Lukk alle faner og slett data</string>
+    <string name="fireCancel">Avbryt</string>
+    <string name="fireDataCleared">Data slettet</string>
+
+    <!-- Settings Activity -->
+    <string name="settingsActivityTitle">Innstillinger</string>
+    <string name="settingsMenuItemTitle">Innstillinger</string>
+    <string name="settingsHeadingPrivacy">Personvern</string>
+    <string name="settingsHeadingAppearance">Utseende</string>
+    <string name="settingsHeadingCustomize">Tilpass</string>
+    <string name="settingsHeadingAbout">Om</string>
+    <string name="settingsAboutDuckduckgo">Om DuckDuckGo</string>
+    <string name="settingsVersion">Versjon</string>
+    <string name="leaveFeedback">Del tilbakemelding</string>
+    <string name="settingsEmailProtectionTitle">E-postbeskyttelse</string>
+    <string name="settingsEmailProtectionSubtitle">Blokker e-postsporere og skjul adressen din</string>
+    <string name="settingsHeadingMore">Mer fra DuckDuckGo</string>
+    <string name="settingsLightTheme">Lyst</string>
+    <string name="settingsTheme">Utseende</string>
+    <string name="settingsDarkTheme">Mørk</string>
+    <string name="settingsSystemTheme">Systemstandard</string>
+    <string name="settingsThemeDialogSave">Bruk tema</string>
+    <string name="settingsTitleAppLinks">Åpne lenker i apper</string>
+    <string name="settingsTitleAppLinksDialog">Åpne lenker i apper</string>
+    <string name="settingsAppLinksAskEveryTime">Spør hver gang</string>
+    <string name="settingsAppLinksAlways">Alltid</string>
+    <string name="settingsAppLinksNever">Aldri</string>
+    <string name="settingsTitleNotifications">Varsler</string>
+    <string name="settingsSubtitleNotificationsDisabled">Deaktivert</string>
+    <string name="settingsSubtitleNotificationsEnabled">Aktivert</string>
+    <string name="settingsDefaultBrowserTitle">Standardnettleser</string>
+    <string name="settingsDefaultBrowserSetDescription">DuckDuckGo er standardnettleseren din</string>
+    <string name="settingsDefaultBrowserNotSetDescription">Gjør DuckDuckGo til standardnettleser</string>
+    <string name="settingsPrivateSearchTitle">Privat søk</string>
+    <string name="settingsPrivateSearchDescription">Aktivert som standard</string>
+    <string name="settingsWebTrackingProtectionTitle">Beskyttelse mot nettsporing</string>
+    <string name="settingsWebTrackingProtectionDescription">Aktivert som standard</string>
+    <string name="settingsHeadingSettings">Innstillinger</string>
+    <string name="settingsPermissionsSetting">Tillatelser</string>
+    <string name="settingsAutofillLoginsSetting">Fyll inn pålogginger automatisk</string>
+    <string name="settingsSyncSetting">Synkr.</string>
+    <string name="settingsFireButton">Fire Button</string>
+
+    <!-- Private Search -->
+    <string name="privateSearchActivityTitle">Privat søk</string>
+    <string name="privateSearchTitle">Private Search er aktivert</string>
+    <string name="privateSearchDescription">DuckDuckGo Private Search er standardsøkemotoren din, så du kan søke på nettet uten å bli sporet.</string>
+    <string name="privateSearchHeadingSearchSettings">Søkeinnstillinger</string>
+    <string name="privateSearchAutocompleteToggle">Vis forslag fra autofullføring</string>
+    <string name="privateSearchMoreSearchSettingsPrimaryText">Flere søkeinnstillinger</string>
+    <string name="privateSearchMoreSearchSettingsSecondaryText">Tilpass søkespråk, region med mer</string>
+    <string name="privateSearchMoreSearchSettingsTitle">Flere søkeinnstillinger</string>
+
+    <!-- Web Tracking Protection -->
+    <string name="webTrackingProtectionActivityTitle">Beskyttelse mot nettsporing</string>
+    <string name="webTrackingProtectionLearnMoreTitle">Beskyttelse mot nettsporing</string>
+    <string name="webTrackingProtectionTitle">Nettsporingsbeskyttelse er aktivert</string>
+    <string name="webTrackingProtectionDescription"><![CDATA[DuckDuckGo sporer deg aldri, og vi er opptatt av å beskytte personvernet ditt så godt som mulig. Vi vedlikeholder og utvikler kontinuerlig beskyttelseslag for å holde tritt med nye sporingsmetoder og tilbyr mange beskyttelsestiltak som andre nettlesere ikke har som standard. <u><a href=\"\">Finn ut mer</a><u/>]]></string>
+
+    <!-- Cookie Pop-Up Protection -->
+    <string name="cookiePopupProtectionTitle">Beskyttelse mot popup-vinduer om informasjonskapsler</string>
+    <string name="cookiePopupProtectionDescription">Fjern disse popup-vinduene og minimer informasjonskapsler</string>
+    <string name="cookiePopupProtectionEnabled">Aktivert</string>
+
+    <!-- Fire Button -->
+    <string name="fireButtonActivityTitle">Fire Button</string>
+
+    <!-- Permissions -->
+    <string name="permissionsActivityTitle">Tillatelser</string>
+
+    <!-- Appearance -->
+    <string name="appearanceActivityTitle">Utseende</string>
+
+    <!-- Settings - Automatically clearing data -->
+    <string name="settingsAutomaticallyClearingDialogSave">Lagre</string>
+
+    <string name="settingsAutomaticallyClearWhat">Tøm automatisk …</string>
+    <string name="settingsAutomaticallyClearWhatDialogTitle">Tøm automatisk …</string>
+    <string name="settingsAutomaticallyClearWhatOptionNone">Ingen</string>
+    <string name="settingsAutomaticallyClearWhatOptionTabs">Faner</string>
+    <string name="settingsAutomaticallyClearWhatOptionTabsAndData">Faner og data</string>
+
+    <string name="settingsAutomaticallyClearWhen">Slett …</string>
+    <string name="settingsAutomaticallyClearWhenDialogTitle">Slett …</string>
+    <string name="settingsAutomaticallyClearWhenAppExitOnly">kun når appen lukkes</string>
+    <string name="settingsAutomaticallyClearWhenAppExit5Seconds">når appen lukkes eller har vært inaktiv i 5 sekunder</string>
+    <string name="settingsAutomaticallyClearWhenAppExit5Minutes">når appen lukkes eller har vært inaktiv i 5 minutter</string>
+    <string name="settingsAutomaticallyClearWhenAppExit15Minutes">når appen lukkes eller har vært inaktiv i 15 minutter</string>
+    <string name="settingsAutomaticallyClearWhenAppExit30Minutes">når appen lukkes eller har vært inaktiv i 30 minutter</string>
+    <string name="settingsAutomaticallyClearWhenAppExit60Minutes">når appen lukkes eller har vært inaktiv i 1 time</string>
+
+    <!-- About Activity -->
+    <string name="aboutActivityTitle">Om DuckDuckGo</string>
+    <string name="aboutDescription">
+        Hos DuckDuckGo setter vi den nye standarden for tillit på nett.\n\nDuckDuckGo privatnettleser gir deg verktøyene du trenger for å beskytte personvernet ditt mens du søker og surfer på nettet, inkludert blokkering av sporingsanordninger, smartere kryptering, samt DuckDuckGo privat søk.\n\nInternett burde ikke føles ekkelt å bruke, og det å få privatlivet du fortjener på nett bør være like enkelt som det er å lukke persiennene.</string>
+    <string name="aboutMoreLink">Mer på duckduckgo.com/about</string>
+    <string name="no_suggestions">Ingen forslag</string>
+
+    <!-- Broken Site Activity -->
+    <string name="brokenSiteReportBrokenSiteMenuItem">Rapporter nettstedfeil</string>
+    <string name="brokenSiteHeading">Rapporter nettstedfeil</string>
+    <string name="brokenSiteSubmitted">Takk! Tilbakemeldingen er sendt.</string>
+    <string name="brokenSitesCategoriesTitle">Beskriv hva som skjedde</string>
+    <string name="brokenSitesCategoriesHint">Beskriv hva som skjedde</string>
+    <string name="brokenSiteSubmitButton">Send rapport</string>
+    <string name="brokenSiteDescription">Når du sender inn en anonym rapport om nettstedfeil, hjelper det oss med å feilsøke disse problemene og forbedre appen.</string>
+
+    <string name="brokenSiteCategoryImages">Bildene ble ikke lastet inn</string>
+    <string name="brokenSiteCategoryPaywall">Nettstedet ba meg om å deaktivere</string>
+    <string name="brokenSiteCategoryComments">Kommentarene ble ikke lastet inn</string>
+    <string name="brokenSiteCategoryVideos">Video ble ikke avspilt</string>
+    <string name="brokenSiteCategoryLinks">Linker eller knapper fungerer ikke</string>
+    <string name="brokenSiteCategoryContent">Innhold mangler</string>
+    <string name="brokenSiteCategoryLogin">Jeg kan ikke logge inn</string>
+    <string name="brokenSiteCategoryUnsupported">Nettleseren er inkompatibel</string>
+    <string name="brokenSiteCategoryOther">Noe annet</string>
+    <string name="brokenSiteDescriptionTextInputHint">Del mer informasjon (valgfritt)</string>
+
+    <!-- Bookmarks Activity -->
+    <string name="bookmarksMenuTitle">Bokmerker</string>
+    <string name="bookmarksActivityTitle">Bokmerker</string>
+    <string name="noBookmarks">Ingen bokmerker lagt til ennå</string>
+    <string name="bookmarkOverflowContentDescription" instruction="Placeholder is the title of the bookmark">Flere alternativer for bokmerket %1$s</string>
+    <string name="bookmarkDeleteConfirmationMessage" instruction="Placeholder is the title of the bookmark">Slettet &lt;b&gt;%1$s&lt;/b&gt;</string>
+    <string name="exportBookmarksMenu">Eksporter</string>
+    <string name="exportBookmarksEmpty">Du har ingen bokmerker, ingenting blir eksportert</string>
+    <string name="exportBookmarksError">Vi kunne ikke eksportere noen av bokmerkene, noe gikk galt</string>
+    <string name="exportBookmarksSuccess">Alle bokmerkene ble eksportert</string>
+    <string name="importBookmarksMenu">Importer</string>
+    <string name="importBookmarksFileTitle">Velg en bokmerkefil du vil importere</string>
+    <string name="importBookmarksError">Vi kunne ikke importere noen av bokmerkene, noe gikk galt</string>
+    <string name="importBookmarksEmpty">Filen har ingen bokmerker å importere</string>
+    <string name="importBookmarksSuccess" instruction="Placeholder is a number">%1$d bokmerker ble importert</string>
+    <string name="savedSiteDialogTitleHint">Tittel</string>
+    <string name="savedSiteDialogUrlHint">URL</string>
+    <string name="savedSiteDialogTitleEdit">Rediger</string>
+    <string name="bookmarksSectionTitle">Bokmerker</string>
+    <string name="favoritesSectionTitle">Favoritter</string>
+    <string name="bookmarksEmptyHint">Ingen bokmerker lagt til ennå</string>
+    <string name="favoritesEmptyHint">Ingen favoritter ennå</string>
+
+    <!-- Dialogs -->
+    <string name="dialogConfirmTitle">Bekreft</string>
+    <string name="dialogSave">Lagre</string>
+    <string name="delete">Slett</string>
+    <string name="edit">Rediger</string>
+    <string name="remove">Fjern</string>
+    <string name="removeAll">Fjern alle</string>
+
+    <!-- Widget -->
+    <string name="searchWidgetTextHint">Søk med DuckDuckGo</string>
+
+    <!-- Favorites widget -->
+    <string name="addFavoriteMenuTitleHighlighted">👋 Legg til i favoritter</string>
+    <string name="widgetConfigurationTitleText">Velg tema</string>
+    <string name="widgetConfigurationSystemThemeOption">Systemstandard</string>
+    <string name="widgetConfigurationLightThemeOption">Lyst</string>
+    <string name="widgetConfigurationDarkThemeOption">Mørk</string>
+    <string name="widgetConfigurationAddWidgetOption">Legg til widget</string>
+    <string name="searchWidgetEmtpyFavoritesHint">Ingen favoritter ennå</string>
+    <string name="searchWidgetEmtpyFavoritesCta">Legg til favoritt</string>
+    <string name="daxFavoritesOnboardingCtaText"><![CDATA[Gå til favorittsidene dine på et blunk!<br/><br/>Gå til et nettsted du liker. Så trykker du på « ⠇»-ikonet og velger Legg til i favoritter.]]></string>
+    <string name="daxFavoritesOnboardingCtaContentDescription">Gå til favorittsidene dine på et blunk! Gå til et nettsted du liker. Så trykker du på nettleserens menyikon og velger Legg til i favoritter.</string>
+    <string name="widgetConfigurationActivityTitle">Widget-konfigurasjon</string>
+    <string name="favoritesWidgetLabel">Favoritter</string>
+    <string name="searchWidgetLabel">Søk</string>
+
+    <!-- Home Screen Shortcuts -->
+    <string name="addToHome">Legg til på startskjermen</string>
+    <string name="shortcutAddedText" instruction="Placeholder is the name of a website">%1$s er lagt til på startskjermen.</string>
+
+    <!-- User Survey -->
+    <string name="surveyCtaTitle">Hjelp oss med å forbedre appen!</string>
+    <string name="surveyCtaDescription">Ta vår korte spørreundersøkelse og del tilbakemeldingen din.</string>
+    <string name="surveyCtaLaunchButton">Delta i spørreundersøkelsen</string>
+    <string name="surveyCtaDismissButton">Nei takk</string>
+    <string name="surveyActivityTitle">Spørreundersøkelse</string>
+    <string name="surveyTitle">DuckDuckGo-undersøkelse</string>
+    <string name="surveyDismissContentDescription">Avvis spørreundersøkelsen</string>
+    <string name="surveyLoadingErrorTitle">Å nei!</string>
+    <string name="surveyLoadingErrorText">Spørreundersøkelsen vår laster ikke for øyeblikket.\nPrøv igjen senere.</string>
+
+    <!-- Add widget -->
+    <string name="addWidgetCtaTitle">Prøv søke-widgeten vår!</string>
+    <string name="addWidgetCtaDescription">Legg søke-widgeten vår til på startskjermen for rask og enkel tilgang.</string>
+    <string name="addWidgetCtaAutoLaunchButton">Legg til widget</string>
+    <string name="addWidgetCtaInstructionsLaunchButton">Vis meg</string>
+    <string name="addWidgetCtaDismissButton">Avvis</string>
+    <string name="addWidgetInstructionsActivityTitle">Legg til widget</string>
+    <string name="addWidgetInstruction1Label">1</string>
+    <string name="addWidgetInstruction1">Trykk lenge på startskjermen og åpne deretter widget-menyen.</string>
+    <string name="addWidgetInstruction2Label">2</string>
+    <string name="addWidgetInstruction2">Finn DuckDuckGo-widgeten.</string>
+    <string name="addWidgetInstruction3Label">3</string>
+    <string name="addWidgetInstruction3">Dra widgeten til startskjermen.</string>
+    <string name="addWidgetInstructionsButtonGoHome">Gå til startskjermen</string>
+    <string name="addWidgetInstructionsButtonClose">Lukk</string>
+
+    <!-- App Enjoyment / Rating / Feedback -->
+    <string name="appEnjoymentDialogTitle">Liker du DuckDuckGo?</string>
+    <string name="appEnjoymentDialogMessage">Vi vil gjerne høre hva du mener.</string>
+    <string name="appEnjoymentDialogPositiveButton">Jeg liker dette</string>
+    <string name="appEnjoymentDialogNegativeButton">Det trengs forbedringer</string>
+
+    <string name="rateAppDialogTitle">Vurder appen</string>
+    <string name="rateAppDialogMessage">Tilbakemeldingen din er viktig. Legg igjen en vurdering, det blir vi glade for!</string>
+    <string name="rateAppDialogPositiveButton">Vurder app</string>
+    <string name="rateAppDialogNegativeButton" translatable="false">@string/noThanks</string>
+
+    <string name="giveFeedbackDialogTitle">Det var leit å høre</string>
+    <string name="giveFeedbackDialogMessage">Fortell oss hvordan vi kan forbedre appen.</string>
+    <string name="giveFeedbackDialogPositiveButton">Del tilbakemelding</string>
+    <string name="giveFeedbackDialogNegativeButton" translatable="false">@string/noThanks</string>
+
+    <string name="noThanks">Nei takk</string>
+
+    <!-- Notification Channel Names -->
+    <string name="notificationChannelTutorials">Veiledninger</string>
+
+    <!-- Clear Notification -->
+    <string name="clearNotificationTitle">Sletting av data satt til manuell</string>
+    <string name="clearNotificationDescription">Tilpass DuckDuckGo for å slette netthistorikken etter hver økt.</string>
+
+    <!-- Privacy Protection Notification -->
+    <string name="privacyProtectionNotificationDefaultTitle">Vi beskytter personvernet ditt</string>
+    <string name="privacyProtectionNotificationReportTitle">Din personvernrapport</string>
+    <string name="privacyProtectionNotificationDefaultDescription">Når du bruker DuckDuckGo-appen, beskytter den dataene dine ved å blokkere sporing og kryptere tilkoblinger.</string>
+    <string name="privacyProtectionNotificationUpgadeDescription" instruction="Placeholder is a the number of connections we have protected">Du beskyttet dataene dine ved å sikre %1$d ukrypterte tilkoblinger mens du brukte DuckDuckGo.</string>
+    <string name="privacyProtectionNotificationTrackerDescription" instruction="Placeholder is the numer of trackers blocked">Du beskyttet dataene dine ved å blokkere %1$d sporinger mens du brukte DuckDuckGo.</string>
+    <string name="privacyProtectionNotificationBothDescription" instruction="%1$d is the number of trackers blocked and %2$d is the number of unencrypted connections">Du beskyttet dataene dine ved å blokkere %1$d sporinger og sikre %2$d ukrypterte tilkoblinger mens du brukte DuckDuckGo.</string>
+    <string name="privacyProtectionNotificationLaunchButton">Fortsett å bruke nettleseren</string>
+
+    <!-- Authentication -->
+    <string name="authenticationDialogTitle">Logg inn</string>
+    <string name="authenticationDialogMessage" instruction="Placeholder is the name of a website">%1$s krever brukernavn og passord.</string>
+    <string name="authenticationDialogPositiveButton">Logg inn</string>
+    <string name="authenticationDialogNegativeButton">Avbryt</string>
+    <string name="authenticationDialogUsernameHint">Brukernavn</string>
+    <string name="authenticationDialogPasswordHint">Passord</string>
+
+    <!-- User-facing label for when a user selects text and might want to search for that text -->
+    <string name="systemTextSearchMessage">Søk med DuckDuckGo</string>
+
+    <!-- App feedback disambiguation -->
+    <string name="feedbackActivityTitle">Del tilbakemelding</string>
+    <string name="missingBrowserFeaturesTitleLong">Nettleserfunksjoner mangler eller fungerer dårlig</string>
+    <string name="missingBrowserFeaturesTitleShort">Problemer med nettleserfunksjoner</string>
+    <string name="missingBrowserFeaturesSubtitle">Hvilken nettleserfunksjon kan vi legge til eller forbedre?</string>
+    <string name="missingBrowserFeatureSubReasonNavigation">Gå frem, tilbake og/eller oppdater</string>
+    <string name="missingBrowserFeatureSubReasonTabManagement">Opprette og håndtere faner</string>
+    <string name="missingBrowserFeatureSubReasonAdPopups">Blokkering av reklame og popups</string>
+    <string name="missingBrowserFeatureSubReasonVideos">Se videoer</string>
+    <string name="missingBrowserFeatureSubReasonImages">Bruk av bilder</string>
+    <string name="missingBrowserFeatureSubReasonBookmarks">Opprette og håndtere bokmerker</string>
+    <string name="missingBrowserFeatureSubReasonOther">Ingen av disse</string>
+
+    <string name="websiteNotLoadingTitleLong">Problemer med innlasting av nettsteder</string>
+    <string name="websiteNotLoadingTitleShort">Problemer med innlasting av nettsteder</string>
+    <string name="websiteNotLoadingSubtitle">Hvilket nettsted fungerer ikke?</string>
+
+    <string name="searchNotGoodEnoughTitleLong">DuckDuckGo-søket er ikke bra nok</string>
+    <string name="searchNotGoodEnoughTitleShort">DuckDuckGo-søkeproblemer</string>
+    <string name="searchNotGoodEnoughSubtitle">Hvilken søkefunksjon kan vi legge til eller forbedre?</string>
+    <string name="searchNotGoodEnoughSubReasonTechnicalSearches">Programmerings- og tekniske søk</string>
+    <string name="searchNotGoodEnoughSubReasonGoogleLayout">Layout burde ligne mer på Google</string>
+    <string name="searchNotGoodEnoughSubReasonFasterLoadTimes">Raskere innlasting</string>
+    <string name="searchNotGoodEnoughSubReasonSpecificLanguage">Søk på et bestemt språk eller i en bestemt region</string>
+    <string name="searchNotGoodEnoughSubReasonBetterAutocomplete">Bedre autofullføring</string>
+    <string name="searchNotGoodEnoughSubReasonOther">Ingen av disse</string>
+
+    <string name="needMoreCustomizationTitleLong">Det finnes ikke nok tilpasningsvalg i appen</string>
+    <string name="needMoreCustomizationTitleShort">Tilpasningsproblemer</string>
+    <string name="needMoreCustomizationSubtitle">Hvilket tilpasningsvalg kan vi legge til eller forbedre?</string>
+    <string name="needMoreCustomizationSubReasonHomeScreenConfiguration">Konfigurasjon av startskjermen</string>
+    <string name="needMoreCustomizationSubReasonTabDisplay">Hvordan faner vises</string>
+    <string name="needMoreCustomizationSubReasonAppLooks">Hvordan appen ser ut</string>
+    <string name="needMoreCustomizationSubReasonWhichDataIsCleared">Hvilke data som slettes</string>
+    <string name="needMoreCustomizationSubReasonWhenDataIsCleared">Når data slettes</string>
+    <string name="needMoreCustomizationSubReasonBookmarksDisplay">Hvordan bokmerker vises</string>
+    <string name="needMoreCustomizationSubReasonOther">Ingen av disse</string>
+
+    <string name="appIsSlowOrBuggyTitleLong">Appen er treg, full av feil eller krasjer</string>
+    <string name="appIsSlowOrBuggyTitleShort">Ytelsesproblemer</string>
+    <string name="appIsSlowOrBuggySubtitle">Hvilket problem opplever du?</string>
+    <string name="appIsSlowOrBuggySubReasonSlowResults">Nettsider og søkeresultater lastes inn sakte</string>
+    <string name="appIsSlowOrBuggySubReasonAppCrashesOrFreezes">Appen krasjer eller fryser</string>
+    <string name="appIsSlowOrBuggySubReasonMediaPlayback">Problemer med avspilling av video og medier</string>
+    <string name="appIsSlowOrBuggySubReasonOther">Ingen av disse</string>
+
+    <string name="otherMainReasonTitleLong">Ingen av disse</string>
+    <string name="otherMainReasonTitleShort">Andre problemer</string>
+
+    <string name="openEndedInputHint">Vær så spesifikk som mulig</string>
+    <string name="submitFeedback">Send</string>
+
+    <string name="tellUsHowToImprove">Fortell oss hva vi kan forbedre.</string>
+    <string name="thanksForTheFeedback">Takk for tilbakemeldingen!</string>
+    <string name="feedbackNegativeMainReasonPageSubtitle">Hva er det som er mest frustrerende?</string>
+    <string name="feedbackNegativeMainReasonPageTitle">Det var leit å høre</string>
+    <string name="feedbackShareDetails">Del detaljer</string>
+    <string name="sharePositiveFeedbackWithTheTeam">Har du noe mer du ønsker å dele med teamet?</string>
+    <string name="whatHaveYouBeenEnjoying">Hva liker du?</string>
+    <string name="awesomeToHear">Flott å høre!</string>
+    <string name="shareTheLoveWithARating">Vurder oss i Play-butikken – det blir vi glade for!</string>
+    <string name="rateTheApp">Vurder app</string>
+    <string name="declineFurtherFeedback">Nei takk, jeg er ferdig</string>
+    <string name="whichBrokenSites">Når opplever du disse problemene?</string>
+    <string name="whichBrokenSitesHint">Hvilket nettsted har problemer?</string>
+    <string name="feedbackSpecificAsPossible">Vær så spesifikk som mulig</string>
+    <string name="feedbackInitialDisambiguationTitle">Vi setter i gang!</string>
+    <string name="feedbackInitialDisambiguationSubtitle">Hvordan vil du kategorisere tilbakemeldingen din?</string>
+    <string name="feedbackInitialDisambiguationHappyButtonContentDescription">Knapp for positiv tilbakemelding</string>
+    <string name="feedbackInitialDisambiguationSadButtonContentDescription">Knapp for negativ tilbakemelding</string>
+    <string name="feedbackIsImportantToUs">Den anonyme tilbakemeldingen din er viktig for oss.</string>
+
+    <!-- Webview Recovery -->
+    <string name="crashedWebViewErrorMessage">"Nettstedet kunne ikke vises."</string>
+    <string name="crashedWebViewErrorAction">"Last inn på nytt"</string>
+
+    <!-- System Search-->
+    <string name="systemSearchDeviceAppLabel">Fra denne enheten</string>
+    <string name="systemSearchAppNotFound">Programmet ble ikke funnet</string>
+    <string name="systemSearchOnboardingText">Takk for at du valgte DuckDuckGo!\nNår du bruker vårt søk eller app, er søkene dine beskyttet.</string>
+    <string name="systemSearchOnboardingFeaturesIntroText">DuckDuckGo-appen kan også:</string>
+    <string name="systemSearchOnboardingFeatureOneText">Blokkerer utrygge sporere.</string>
+    <string name="systemSearchOnboardingFeatureTwoText">Tvinger kryptering av nettsteder.</string>
+    <string name="systemSearchOnboardingFeatureThreeText">Sletter data med ett trykk.</string>
+    <string name="systemSearchOnboardingButtonMore">Vis mer</string>
+    <string name="systemSearchOnboardingButtonLess">Skjul</string>
+    <string name="systemSearchOnboardingButtonOk">Den er grei</string>
+
+    <!-- Dax Dialog -->
+    <string name="daxDialogHideButton">Skjul</string>
+    <string name="daxDialogPhew">Puh!</string>
+    <string name="daxDialogNext">Neste</string>
+    <string name="daxDialogHighFive">High Five!</string>
+    <string name="daxDialogGotIt">Den er grei</string>
+    <string name="hideTipsTitle">Skjul gjenværende tips?</string>
+    <string name="hideTipsText">Det er bare noen få, og vi prøvde å gjøre dem informative.</string>
+    <string name="hideTipsButton">Skjul tips for alltid</string>
+
+    <!-- AppTP Retention Experiment Dax Dialog -->
+    <string name="daxDialogAppTpRetentionText"><![CDATA[Du blokkerer nå sporere på nettet 🎉<br/><br/>Jeg kan også blokkere sporere som er skjult i andre apper, selv når du ikke bruker telefonen.]]></string>
+    <string name="daxDialogAppTpRetentionPrimaryButtonText">Aktiver App Tracking Protection</string>
+    <string name="daxDialogAppTpRetentionSecondaryButtonText">Ikke nå</string>
+
+    <!-- New Onboarding Experience -->
+    <string name="onboardingWelcomeTitle">"Velkommen til DuckDuckGo!"</string>
+    <string name="onboardingDaxText"><![CDATA[Internettet kan være ganske skummelt.<br/><br/>Men ikke vær redd! Det er enklere enn du tror å søke og surfe privat.]]></string>
+    <string name="onboardingLetsDoItButton">Sett i gang!</string>
+    <string name="daxIntroCtaText"><![CDATA[Deretter kan du besøke et av favorittnettstedene dine!\n\nJeg blokkerer sporingsforsøk slik at de ikke kan spionere på deg. Hvis det er mulig, oppgraderer jeg også sikkerheten på forbindelsen din. 🔒]]></string>
+    <string name="daxEndCtaText"><![CDATA[Dette går bra!<br/><br/>Husk: Hver gang du surfer med meg, klippes vingene av en ekkel annonse. 👍]]></string>
+    <string name="daxSerpCtaText">DuckDuckGo-søkene dine er anonyme. Alltid. 🙌</string>
+    <plurals name="daxTrackersBlockedCtaText">
+        <item quantity="one"><![CDATA[ og <b>%1$d annen</b> prøvde å spore deg her. <br/><br/>Jeg blokkerte dem!<br/><br/> ☝️Du kan sjekke adresselinjen for å se hvem som prøver å spore deg når du besøker et nytt nettsted.️]]></item>
+        <item quantity="other"><![CDATA[ og <b>%1$d andre</b> prøvde å spore deg her. <br/><br/>Jeg blokkerte dem!<br/><br/> ☝️Du kan sjekke adresselinjen for å se hvem som prøver å spore deg når du besøker et nytt nettsted.️]]></item>
+    </plurals>
+    <plurals name="daxTrackersBlockedCtaZeroText">
+        <item quantity="one"><![CDATA[ prøvde å spore deg her. <br/><br/>Jeg blokkerte dem!<br/><br/> ☝️Du kan sjekke adresselinjen for å se hvem som prøver å spore deg når du besøker et nytt nettsted.️]]></item>
+        <item quantity="other"><![CDATA[ prøvde å spore deg her. <br/><br/>Jeg blokkerte dem!<br/><br/> ☝️Du kan sjekke adresselinjen for å se hvem som prøver å spore deg når du besøker et nytt nettsted.️]]></item>
+    </plurals>
+    <string name="daxNonSerpCtaText"><![CDATA[Jeg blokkerer irriterende sporere mens du trykker og blar.\n\nDu kan bare fortsette å surfe!]]></string>
+    <string name="daxMainNetworkCtaText" instruction="%1$s is the name of a company, %2$s is the website where the tracking is happening, %3$s is the name of the company showing in %1$s">Pass opp! Jeg klarer ikke å forhindre at %1$s ser aktiviteten din på %2$s &lt;br/&gt;&lt;br/&gt;Men surf med meg, så kan jeg redusere informasjonen %3$s får om deg. Det gjør jeg ved å blokkere vedkommendes sporingsanordninger på mange andre nettsteder.</string>
+    <string name="daxMainNetworkOwnedCtaText" instruction="%1$s is the name of a company, %2$s is the website where the tracking is happening, %3$s is the name of the company showing in %1$s">Pass opp! Siden %1$s eier %2$s, kan jeg ikke forhindre at de ser aktiviteten din her.&lt;br/&gt;&lt;br/&gt;Men surf med meg, så kan jeg redusere informasjonen %3$s får om deg. Det gjør jeg ved å blokkere vedkommendes sporingsanordninger på mange andre nettsteder.</string>
+
+    <!-- Onboarding DDG Feature Options -->
+    <string name="onboardingFeatureOptionsTitle">Hva ledet deg til DuckDuckGo?</string>
+    <string name="onboardingFeatureOptionsContinue">Fortsett</string>
+    <string name="onboardingFeatureOptionsSkip">Hopp over dette trinnet</string>
+    <!-- smartling.character_limit = 28 -->
+    <string name="onboardingFeatureOptionPrivateSearch">Private search</string>
+    <!-- smartling.character_limit = 28 -->
+    <string name="onboardingFeatureOptionTrackerBlocking">Sporingsblokkering</string>
+    <!-- smartling.character_limit = 28 -->
+    <string name="onboardingFeatureOptionSmallerDigitalFootprint">Mindre digitalt fotavtrykk</string>
+    <!-- smartling.character_limit = 28 -->
+    <string name="onboardingFeatureOptionFasterPageLoads">Raskere sidelasting</string>
+    <!-- smartling.character_limit = 28 -->
+    <string name="onboardingFeatureOptionFewerAds">Færre annonser</string>
+    <!-- smartling.character_limit = 28 -->
+    <string name="onboardingFeatureOptionOneClickDataClearing">Datafjerning med ett klikk</string>
+
+    <!-- Download Confirmation -->
+    <string name="downloadConfirmationContinue">Lagre til nedlastinger</string>
+    <string name="downloadConfirmationSaveFileTitle" instruction="Placeholder is the name of a file">Lagre %1$s</string>
+    <string name="downloadConfirmationKeepBothFilesText">Behold begge</string>
+    <string name="downloadConfirmationReplaceOldFileText">Erstatt</string>
+    <string name="downloadConfirmationOpenFileText">Åpne</string>
+    <string name="downloadConfirmationUnableToOpenFileText">Kunne ikke åpne filen</string>
+    <string name="downloadConfirmationUnableToDeleteFileText">Kunne ikke slette gammel fil</string>
+
+    <!-- Change Icon Activity -->
+    <string name="changeIconActivityTitle">Appikon</string>
+    <string name="changeIconCtaLabel">Appikon</string>
+    <string name="changeIconCtaAccept">Bruk</string>
+    <string name="changeIconCtaCancel">Avbryt</string>
+    <string name="changeIconDialogTitle">Bruke nytt ikon?</string>
+    <string name="changeIconDialogMessage">Det kan hende at appen lukkes for at endringene skal tre i kraft. Kom tilbake etter at du har beundret det kjekke, nye ikonet ditt.</string>
+
+    <!-- New dashboard / menu buttons -->
+    <string name="manageWhitelist">Ubeskyttede nettsteder</string>
+    <string name="reportBrokenSite">Rapporter nettstedfeil</string>
+
+    <!-- Dialogs -->
+    <string name="dialogAddTitle">Legg til</string>
+    <string name="dialogEditTitle">Rediger</string>
+    <string name="dialogSaveAction">Lagre</string>
+
+    <!-- Whitelist -->
+    <string name="whitelistActivityTitle">Ubeskyttede nettsteder</string>
+    <string name="enablePrivacyProtection">Aktiver personvernbeskyttelse</string>
+    <string name="disablePrivacyProtection">Deaktiver personvernbeskyttelse</string>
+    <string name="whitelistEntryOverflowContentDescription" instruction="Placeholder is a website">Flere alternativer for det ubeskyttede nettstedet %1$s</string>
+    <string name="whitelistEntryDeleteConfirmMessage" instruction="Placeholder is a website">Er du sikker på at du vil fjerne &lt;b&gt;%1$s&lt;/b&gt; fra ubeskyttede nettsteder?</string>
+    <string name="whitelistExplanation">Disse nettstedene blir ikke dekket av personvernbeskyttelse.</string>
+    <string name="whitelistNoEntries">Personvernbeskyttelse aktivert for alle nettsteder</string>
+    <string name="whitelistDomainHint">www.example.com</string>
+    <string name="whitelistFormatError">Oppgi et domene som <b>eksempel.no</b> og prøv på nytt</string>
+
+    <!-- Settings -->
+    <string name="settingsPrivacyProtectionWhitelist">Ubeskyttede nettsteder</string>
+
+    <!-- Fireproof websites -->
+    <string name="fireproofWebsitesActivityTitle">Brannsikre nettsteder</string>
+    <string name="settingsFireproofWebsites">Brannsikre nettsteder</string>
+    <string name="fireproofWebsiteMenuTitleAdd">Brannsikre denne siden</string>
+    <string name="fireproofWebsiteSnackbarConfirmation" instruction="Placeholder is a website">&lt;b&gt;%1$s&lt;/b&gt; er nå brannsikkert</string>
+    <string name="fireproofWebsiteSnackbarAction">Angre</string>
+    <string name="fireproofWebsiteDeleteConfirmMessage" instruction="Placeholder is a website">Er du sikker på at du vil slette &lt;b&gt;%1$s&lt;/b&gt;?</string>
+    <string name="fireproofWebsiteFeatureDescription">Nettsteder anvender informasjonskapsler for å holde deg innlogget. Når du gjør en side brannsikker, vil ikke informasjonskapslene slettes og du holder deg innlogget, selv etter å ha brukt brannknappen. Vi blokkerer fortsatt tredjeparters sporingsanordninger som blir funnet på brannsikre nettsteder.</string>
+    <string name="fireproofWebsiteOverflowContentDescription" instruction="Placeholder is a website">Flere alternativer for brannsikkert nettsted %1$s</string>
+    <string name="fireproofWebsiteLoginDialogTitle" instruction="Placeholder is a website">Ønsker du å brannsikre %1$s?</string>
+    <string name="fireproofWebsiteLoginDialogDescription">Hvis du brannsikrer dette nettstedet, vil du fortsatt være innlogget etter å ha brukt brannknappen.</string>
+    <string name="fireproofWebsiteLoginDialogPositive">Brannsikre</string>
+    <string name="fireproofWebsiteLoginDialogNegative">Ikke nå</string>
+    <string name="fireproofWebsiteItemsSectionTitle">Brannsikre nettsteder</string>
+    <string name="fireproofWebsiteEmptyListHint">Ingen brannsikre nettsteder ennå</string>
+    <string name="fireproofWebsiteSettingSelectionTitle">Brannsikre nettsteder ved pålogging</string>
+    <string name="fireproofWebsiteRemoveAllConfirmation">Brannsikring fjernet fra alle nettsteder</string>
+    <string name="fireproofWebsiteRemovalConfirmation" instruction="Placeholder is a website">Brannsikring fjernet for &lt;b&gt;%1$s&lt;/b&gt;</string>
+    <string name="fireproofWebsiteSettingsSelectionDialogAskEveryTime">Spør hver gang</string>
+    <string name="fireproofWebsiteSettingsSelectionDialogAlways">Alltid</string>
+    <string name="fireproofWebsiteSettingsSelectionDialogNever">Aldri</string>
+    <string name="disableLoginDetectionDialogTitle">Vil du deaktivere påminnelser om brannsikring når du logger inn på nettsteder?</string>
+    <string name="disableLoginDetectionDialogDescription">Du kan når som helst endre dette under Innstillinger.</string>
+    <string name="disableLoginDetectionDialogPositive">Slå av</string>
+    <string name="disableLoginDetectionDialogNegative">Avbryt</string>
+    <string name="automaticFireproofWebsiteLoginDialogTitle">Vil du brannsikre nettsteder automatisk ved pålogging?</string>
+    <string name="automaticFireproofWebsiteLoginDialogDescription">Med brannsikrede nettsteder er du fortsatt pålogget etter å ha brukt brannknappen. Du kan når som helst endre dette senere i innstillingene. </string>
+    <string name="automaticFireproofWebsiteLoginDialogFirstOption">Alltid brannsikre</string>
+    <string name="automaticFireproofWebsiteLoginDialogSecondOption">Brannsikre denne siden</string>
+    <string name="automaticFireproofWebsiteLoginDialogThirdOption">Ikke nå</string>
+
+
+    <!-- Fire Animation settings -->
+    <string name="settingsFireAnimation">Animasjon for brannknappen</string>
+    <string name="settingsHeroFireAnimation">Inferno</string>
+    <string name="settingsHeroWaterAnimation">Malstrøm</string>
+    <string name="settingsHeroAbstractAnimation">Luftstrøm</string>
+    <string name="settingsNoneAnimation">Ingen</string>
+    <string name="settingsSelectFireAnimationDialog">Animasjon for brannknappen</string>
+    <string name="settingsSelectFireAnimationDialogSave">Lagre</string>
+
+    <!-- Dos Attack error-->
+    <string name="dosErrorMessage">Tilkobling avbrutt. Dette nettstedet kan skade enheten din.</string>
+
+    <!-- Precise Location -->
+    <string name="preciseLocationSystemDialogTitle">Vil du aktivere posisjonstjenester for DuckDuckGo privatnettleser?</string>
+    <string name="preciseLocationSystemDialogSubtitle" instruction="%1$s and %2$s are both the name of the website requesting the location">%1$s ber om tillatelse til å se posisjonen til enheten din. Først må du gi appen tillatelse til å sende enhetens posisjon, deretter kan %2$s be om tillatelse.</string>
+    <string name="preciseLocationSystemDialogAllow">Aktiver</string>
+    <string name="preciseLocationSystemDialogDeny">Kanskje senere</string>
+    <string name="preciseLocationSystemDialogNeverAllow">Ikke spør igjen for dette nettstedet</string>
+    <string name="preciseLocationSiteDialogTitle" instruction="Placeholder is the name of a website">Vil du gi %1$s tillatelse til å se posisjonen din?</string>
+    <string name="preciseLocationDDGDialogSubtitle">Vi bruker den anonyme posisjonen kun til å levere bedre resultater, i nærheten av deg. Du kan ombestemme deg senere.</string>
+    <string name="preciseLocationSiteDialogSubtitle">Du kan administrere posisjonstillatelser du har gitt til enkeltsider under Innstillinger.</string>
+    <string name="preciseLocationSiteDialogAllowAlways">Alltid</string>
+    <string name="preciseLocationSiteDialogAllowOnce">Kun for denne økten</string>
+    <string name="preciseLocationSiteDialogDenyAlways">Aldri tillat</string>
+    <string name="preciseLocationSiteDialogDenyOnce">Ikke tillat for denne økten</string>
+    <string name="preciseLocationFeatureDescription">Nettstedene du besøker kan be om å få tilgang til posisjonen til enheten din. De får ikke tilgang før du eksplisitt gir dem tillatelse. DuckDuckGo bruker kun posisjoner anonymt for å kunne gi deg lokale søkeresultater.</string>
+    <string name="preciseLocationToggleText">Nettsteder kan be om posisjonen min</string>
+    <string name="preciseLocationEmptyListHint">Ingen nettsider har fått tilgang til posisjon</string>
+    <string name="preciseLocationNoSystemPermission">Du må gi denne appen tilgang til posisjon for å administrere posisjonstilgangene du har gitt til enkeltsider.</string>
+    <string name="preciseLocationActivityTitle">Posisjon</string>
+    <string name="preciseLocationDeleteConfirmMessage" instruction="Placeholder is the name of a website">Er du sikker på at du vil slette &lt;b&gt;%1$s&lt;/b&gt;?</string>
+    <string name="preciseLocationDeleteContentDescription" instruction="Placeholder is the domain of a website">Flere alternativer for posisjonstillateleser i domenet %1$s</string>
+    <string name="preciseLocationAllowedSitesSectionTitle">Tillatelse gitt</string>
+    <string name="preciseLocationDeniedSitesSectionTitle">Tillatelse avslått</string>
+    <string name="preciseLocationSnackbarMessage" instruction="Placeholder is the name of a website">Du har tidligere gitt %1$s tillatelse til å se enhetens posisjon.</string>
+
+    <!--Fire button education-->
+    <string name="daxClearDataCtaText">Det kan samles opp personopplysninger i nettleseren din. Fysj. Bruk brannknappen til å sette fyr på alt sammen. Prøv det nå! 👇</string>
+
+    <!--  Global Privacy Control-->
+    <string name="globalPrivacyControlActivityTitle">Global Privacy Control (GPC)</string>
+    <string name="globalPrivacyControlDescription"><![CDATA[DuckDuckGo blokkerer mange sporere automatisk. Med Global Privacy Control (GPC) kan du også be deltakende nettsteder om å begrense salg eller deling av dine personopplysninger med andre selskaper. <u><a href=\"\">Finn ut mer</a><u/>]]></string>
+    <string name="globalPrivacyControlSetting">Global Privacy Control (GPC)</string>
+    <string name="globalPrivacyControlToggle">Global Privacy Control (GPC)</string>
+    <string name="disabled">Deaktivert</string>
+    <string name="enabled">Aktivert</string>
+
+    <!-- Opening app links -->
+    <string name="settingTitleOpenLinksInAssociatedApps">Åpne lenker i tilknyttede apper</string>
+    <string name="settingSubtitleOpenLinksInAssociatedApps">Deaktiver for å forhindre at lenker automatisk åpnes i andre installerte apper.</string>
+    <string name="appLinkDialogTitle">Åpne i en annen app?</string>
+    <string name="appLinkSnackBarAction">Åpne i app</string>
+    <string name="appLinkMultipleSnackBarAction">Velg app</string>
+    <string name="appLinkSnackBarMessage" instruction="Placeholder is the name of an app">Du kan åpne denne lenken i %1$s.</string>
+    <string name="appLinkMultipleSnackBarMessage">Du kan åpne denne lenken i andre apper.</string>
+    <string name="appLinkIntentChooserTitle">Åpne med</string>
+    <string name="appLinkMenuItemTitle">Åpne i appen</string>
+
+    <!-- Email Autofill -->
+    <string name="aliasToClipboardMessage">Ny adresse kopiert til utklippstavlen</string>
+    <string name="autofillTooltipUseYourAlias" instruction="Placeholder is an alias previously saved by the user">Bruk %1$s</string>
+    <string name="autofillTooltipUseYourAliasDescription">Blokkerer e-postsporere</string>
+    <string name="autofillTooltipGenerateAddress">Generer privat Duck Address</string>
+    <string name="autofillTooltipGenerateAddressDescription">Blokkerer e-postsporere og skjuler adressen din</string>
+    <string name="newEmailAliasMenuTitle">Generer Duck-adresse</string>
+
+    <!-- Autofill -->
+    <string name="autofillSnackbarAction" instruction="Label for a button that lets the user view the details for a login credential">Vis</string>
+    <string name="autofillLoginSavedSnackbarMessage">Pålogging lagret</string>
+    <string name="autofillLoginUpdatedSnackbarMessage">Pålogging oppdatert</string>
+    <string name="autofillDisableAutofillPromptTitle">Vil du fortsette å lagre pålogginger?</string>
+    <string name="autofillDisableAutofillPromptMessage">Du kan deaktivere dette når som helst i innstillingene.</string>
+    <string name="autofillDisableAutofillPromptPositiveButton">Fortsett å lagre</string>
+    <string name="autofillDisableAutofillPromptNegativeButton">Slå av</string>
+
+    <!-- Waitlist Notification -->
+    <string name="waitlistNotificationDialogDescription">Skal vi sende et varsel til deg når det er din tur?</string>
+    <string name="waitlistNotificationDialogNoThanks">Nei takk</string>
+    <string name="waitlistNotificationDialogNotifyMe">VARSLE MEG</string>
+
+    <!-- Email Protection -->
+    <string name="emailProtectionActivityTitle">E-postbeskyttelse (Beta)</string>
+    <string name="emailNotSupported">Enheten støttes ikke</string>
+    <string name="emailNotSupportedExplanation">Med e-postbeskyttelse kan du opprette private e-postadresser som fjerner e-postsporere. Vi må kryptere og lagre disse adressene du oppretter, lokalt på enheten din. Fordi enheten din ikke støtter kryptert lagring, er e-postbeskyttelse utilgjengelig.</string>
+
+    <!-- Bookmark folders -->
+    <string name="bookmarkDialogTitleEdit">Rediger bokmerke</string>
+    <string name="favoriteDialogTitleEdit">Rediger favoritt</string>
+    <string name="locationLabel">Posisjon</string>
+    <string name="folderLocationTitle">Velg sted</string>
+    <string name="addFolder">Legg til mappe</string>
+    <string name="editFolder">Rediger mappe</string>
+    <string name="bookmarkFolderDeleteDialogTitle" instruction="Dialog title for deleting a folder with bookmarks">"Vil du slette mappen og innholdet?"</string>
+    <string name="bookmarkFolderDeleteDialogMessage">"Er du sikker på at du vil slette "</string>
+    <string name="bookmarkFolderEmpty">Tom</string>
+
+    <plurals name="bookmarkFolderDeleteDialogMessage">
+        <item quantity="one">%1$s%2$s og %3$d element?</item>
+        <item quantity="other">%1$s%2$s og %3$d elementer?</item>
+    </plurals>
+
+    <plurals name="bookmarkFolderItems">
+        <item quantity="one">%1$d element</item>
+        <item quantity="other">%1$d elementer</item>
+    </plurals>
+
+    <!-- Accessibility-->
+    <string name="settingsAccessibility">Tilgjengelighet</string>
+    <string name="accessibilityActivityTitle">Tilgjengelighet</string>
+    <string name="accessibilityFontSizeTitle">Tekststørrelse</string>
+    <string name="accessibilityFontSizeHint">Dra glidebryteren til du kan lese dette uten anstrengelse. Nettsteder du ser på i DuckDuckGo, tilpasser seg dette.</string>
+    <string name="accessibilityForceZoomTitle">Fremtving manuell side-zoom</string>
+    <string name="accessibilityForceZoomSubtitle">Knip og zoom på alle nettsteder, også de som ellers forhindrer det</string>
+    <string name="accessibilityTextSizeOverrideTitle">Juster tekststørrelse</string>
+    <string name="accessibilityTextSizeOverrideSubtitle">Tekst på nettsteder du ser på i DuckDuckGo, justeres til innstillingen nedenfor</string>
+
+    <!-- Privacy Policy -->
+    <string name="settingsPrivacyPolicyDuckduckgo">Personvernerklæring</string>
+
+    <!-- Home Screen Widget -->
+    <string name="homeScreenWidgetAdded" instruction="Placeholder is the name of the widget">%1$s widget er lagt til på startskjermen</string>
+    <string name="settingsAddHomeScreenWidget">Startskjerm-widget</string>
+
+    <!-- MacOs Settings -->
+    <string name="macos_settings_description">Surf privat med vår app for Mac</string>
+    <string name="macos_settings_title">DuckDuckGo Mac-app</string>
+
+    <!-- Downloads -->
+    <string name="downloadsMenuItem">Nedlastinger</string>
+    <string name="downloadsActivityTitle">Nedlastinger</string>
+    <string name="downloadsActivityNoItemsDescription">Ingen filer er lastet ned ennå</string>
+    <string name="downloadsShareTitle">Del med …</string>
+    <string name="downloadsDownloadFinishedActionName">Åpne</string>
+    <string name="downloadsCannotOpenFileErrorMessage">Kan ikke åpne filen. Se etter kompatibel app.</string>
+    <string name="downloadsFileNotFoundErrorMessage">Filen eksisterer ikke lenger</string>
+    <string name="downloadsItemMenuShare">Del</string>
+    <string name="downloadsItemMenuDelete">Slett</string>
+    <string name="downloadsItemMenuCancel">Avbryt</string>
+    <string name="downloadsActivityMenuDeleteAll">Slett alt</string>
+    <string name="downloadsFileDeletedMessage" instruction="Placeholder is the name of the file deleted">Slettet %1$s</string>
+    <string name="downloadsAllFilesDeletedMessage">Alle filer er slettet</string>
+    <string name="downloadsMoreOptionsContentDescription" instruction="Placeholder is the name of a file">Flere alternativer for %1$s</string>
+    <string name="downloadsUndoActionName">Angre</string>
+    <string name="downloadsStateInProgress">Pågår…</string>
+
+    <!-- App Tracking Protection -->
+    <string name="atp_SettingsTitle">Beskyttelse mot appsporing</string>
+    <string name="atp_SettingsDeviceShieldNeverEnabled">Blokker appsporere på enheten din</string>
+    <string name="atp_SettingsDeviceShieldEnabled">Aktivert</string>
+    <string name="atp_SettingsDeviceShieldDisabled">Deaktivert</string>
+
+    <!-- Autoconsent -->
+    <!-- smartling.character_limit = 82 -->
+    <string name="autoconsentDialogTitle"><![CDATA[<b>Vil du at jeg skal håndtere popup-vinduer om informasjonskapsler?</b>]]></string>
+    <!-- smartling.character_limit = 160 -->
+    <string name="autoconsentDialogDescription">Jeg kan prøve å velge de mest private innstillingene og skjule popup-vinduer som disse.</string>
+    <!-- smartling.character_limit = 42 -->
+    <string name="autoconsentPrimaryCta">Håndter popup-vinduer for meg</string>
+    <!-- smartling.character_limit = 42 -->
+    <string name="autoconsentSecondaryCta">Nei, jeg tar meg av dem selv</string>
+
+    <string name="autoconsentSetting">Administrer popup-vinduer om informasjonskapsler</string>
+    <string name="autoconsentCosmeticNoticeAnimationText">Popup-vindu skjult</string>
+    <string name="autoconsentManagedNoticeAnimationText">Informasjonskapsler administrert</string>
+
+    <!-- Site Permissions Settings -->
+    <string name="settingsSitePermissions">Nettstedstillatelser</string>
+    <string name="sitePermissionsSettingsDescription">Nettsteder du besøker, kan be om tilgang til enhetens plassering, kamera eller mikrofon. De får ikke tilgang til disse med mindre du uttrykkelig gir dem tillatelse.</string>
+    <string name="sitePermissionsSettingsEnablePermissionTitle">Tillat alle nettsteder å be om:</string>
+    <string name="sitePermissionsSettingsLocation">Posisjon</string>
+    <string name="sitePermissionsSettingsCamera">Kamera</string>
+    <string name="sitePermissionsSettingsMicrophone">Mikrofon</string>
+    <string name="sitePermissionsSettingsAllowedSitesTitle">Administrer nettsteder</string>
+    <string name="sitePermissionsSettingsEmptyText">Ingen nettsteder ennå</string>
+    <string name="sitePermissionsRemoveAllWebsitesSnackbarText">Tillatelser fjernet for alle nettsteder</string>
+    <string name="permissionPerWebsiteText" instruction="Placeholder is the name of a website">Tillatelser for «%1$s» </string>
+    <string name="permissionsPerWebsiteAskSetting">Spør</string>
+    <string name="permissionsPerWebsiteDenySetting">Avvis</string>
+    <string name="permissionsPerWebsiteAllowSetting">Tillat</string>
+    <string name="permissionsPerWebsiteAskDisabledSetting">«Spør» er deaktivert for alle nettsteder</string>
+    <string name="permissionsPerWebsiteSelectorDialogTitle" instruction="%1$s is the name of a permissions and %2$s is the name of a website, i.e. Camera permission for example.com">%1$stillatelse for %2$s</string>
+
+    <!-- Notify Me View on Downloads -->
+    <string name="downloadsNotifyMeTitle">Finn ut når nedlastinger er klare</string>
+    <string name="downloadsNotifyMeSubtitle">Få et varsel når nedlastinger er fullført.</string>
+
+    <!-- Windows Settings -->
+    <string name="windows_settings_title">DuckDuckGo Windows-app</string>
+    <string name="windows_settings_description">Surf privat med vår app for Windows</string>
+    <string name="windows_settings_description_ready">Nedlasting tilgjengelig</string>
+    <string name="windows_settings_description_list">Du er satt på listen!</string>
+</resources>
