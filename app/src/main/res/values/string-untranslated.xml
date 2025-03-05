@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2019 DuckDuckGo
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <!-- Download Manager problems -->
+    <string name="downloadManagerDisabled">Download Manager is disabled</string>
+    <string name="downloadManagerIncompatible">Download Manager not available on this device</string>
+    <string name="enable">Enable</string>
+
+    <!-- Notifications Drip Experiment -->
+    <string name="dripA1Title">How anonymous is DuckDuckGo?</string>
+    <string name="dripA2Title">Tired of being tracked online? We can help.</string>
+    <string name="dripA1Description">Learn why DuckDuckGo is better than Incognito.</string>
+    <string name="dripA2Description">Learn how DuckDuckGo keeps you private.</string>
+    <string name="dripB1Title">Customize your app icon</string>
+    <string name="dripB2Title">Instantly clear tabs &amp; browsing data</string>
+    <string name="dripB1Description">Visit settings to choose a different icon theme.</string>
+    <string name="dripB2Description">Simply tap the Fire Button by the address bar.</string>
+    <string name="dripAButtonText">Show Me</string>
+    <string name="dripBButtonText">Try It Out</string>
+
+    <!-- Fireproof websites -->
+    <string name="fireproofWebsiteLoginDialogTitle">Would you like to Fireproof %s?</string>
+    <string name="fireproofWebsiteLoginDialogDescription">Fireproofing this site will keep you signed in after using the Fire Button.</string>
+    <string name="fireproofWebsiteLoginDialogPositive">Fireproof</string>
+    <string name="fireproofWebsiteLoginDialogNegative">Not now</string>
+    <string name="fireproofWebsiteItemsSectionTitle">Websites</string>
+    <string name="fireproofWebsiteToogleText">Ask When Signing In</string>
+    <!-- !! String changed translate and replace !! -->
+    <string name="fireproofWebsiteFeatureDescription">Websites rely on cookies to keep you signed in. When you Fireproof a site, cookies won\'t be erased and you\'ll stay signed in, even after using the Fire Button. We still block third-party trackers found on Fireproof websites.</string>
+
+    <!-- Use Our App Flow -->
+    <string name="useOurAppDialogText">Did you know the Facebook app can make requests for data even when you\'re not using it?&lt;br/&gt;&lt;br/&gt;Replace the app with a home screen shortcut that opens Facebook in DuckDuckGo. Then delete the Facebook app.</string>
+    <string name="useOurAppDialogButtonText">Add Facebook Shortcut</string>
+    <string name="useOurAppDialogCancelButtonText">Not Now</string>
+    <string name="useOurAppNotificationTitle">Worried about Facebook tracking you?</string>
+    <string name="useOurAppNotificationDescription">Here\'s a simple way to reduce its reach.</string>
+    <string name="useOurAppShortcutAddedText">Success! %s has been added to your home screen.</string>
+    <string name="useOurAppDeletionDialogText">Checking your feed in DuckDuckGo is a great alternative to using the Facebook app!&lt;br/&gt;&lt;br/&gt;But if the Facebook app is on your phone, it can make requests for data even when you\'re not using it.&lt;br/&gt;&lt;br/&gt;Prevent this by deleting it now!</string>
+
+</resources>
