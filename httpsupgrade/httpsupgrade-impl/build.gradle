@@ -1,0 +1,89 @@
+/*
+ * Copyright (c) 2023 DuckDuckGo
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+plugins {
+    alias(libs.plugins.android.library)
+    alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.anvil)
+}
+
+apply from: "$rootProject.projectDir/gradle/android-library.gradle"
+
+dependencies {
+    anvil project(':anvil-compiler')
+    implementation project(':anvil-annotations')
+    implementation project(':app-build-config-api')
+    implementation project(':library-loader-api')
+    implementation project(':privacy-config-api')
+    implementation project(':feature-toggles-api')
+    implementation project(':common-utils')
+    implementation project(':di')
+    implementation project(':statistics')
+    implementation project(':httpsupgrade-api')
+    implementation project(':httpsupgrade-store')
+
+    implementation libs.androidx.room.runtime
+    implementation libs.dagger2
+    implementation libs.square.logcat
+    implementation libs.rxJava2
+    implementation libs.kotlin.coroutines.core
+    implementation libs.retrofit
+    implementation libs.retrofit.converter.moshi
+
+   // Testing dependencies
+    testImplementation project(':common-test')
+    testImplementation libs.junit4
+    androidTestUtil libs.androidx.test.orchestrator
+    androidTestImplementation libs.androidx.test.runner
+    androidTestImplementation libs.mockito.android
+    androidTestImplementation libs.mockito.kotlin
+    androidTestImplementation libs.androidx.test.ext.junit
+
+    // WorkManager
+    implementation libs.androidx.workManager.ktx
+    testImplementation libs.androidx.workManager.testing
+
+    coreLibraryDesugaring libs.android.desugarJDKLibs
+}
+
+android {
+    ndkVersion '21.4.7075529'
+    namespace 'com.duckduckgo.httpsupgrade.impl'
+    anvil {
+        generateDaggerFactories = true // default is false
+    }
+    externalNativeBuild {
+        cmake {
+            path "CMakeLists.txt"
+        }
+    }
+    testOptions {
+        unitTests {
+            includeAndroidResources = true
+        }
+    }
+    compileOptions {
+        coreLibraryDesugaringEnabled = true
+    }
+}
+
+fulladleModuleConfig {
+    maxTestShards.set(1)
+}
+
+tasks.register('androidTestsBuild') {
+    dependsOn 'assembleDebugAndroidTest'
+}

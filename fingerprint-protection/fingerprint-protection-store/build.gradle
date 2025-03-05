@@ -1,0 +1,66 @@
+/*
+ * Copyright (c) 2022 DuckDuckGo
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+plugins {
+    alias(libs.plugins.android.library)
+    alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.ksp)
+}
+
+apply from: "$rootProject.projectDir/gradle/android-library.gradle"
+
+android {
+    namespace 'com.duckduckgo.fingerprintprotection.store'
+    compileOptions {
+        coreLibraryDesugaringEnabled = true
+    }
+}
+
+dependencies {
+    implementation project(path: ':common-utils')
+    implementation project(path: ':fingerprint-protection-api')
+    implementation libs.androidx.core.ktx
+
+    implementation libs.kotlin.coroutines.core
+    testImplementation(libs.kotlin.coroutines.test) {
+        // https://github.com/Kotlin/kotlinx.coroutines/issues/2023
+        // conflicts with mockito due to direct inclusion of byte buddy
+        exclude group: "org.jetbrains.kotlinx", module: "kotlinx-coroutines-debug"
+    }
+
+    implementation libs.timber
+
+    // Room
+    implementation libs.androidx.room.runtime
+    implementation libs.androidx.room.rxJava2
+    implementation libs.androidx.room.ktx
+    ksp libs.androidx.room.compiler
+    testImplementation libs.androidx.room.testing
+
+    implementation libs.retrofit.converter.moshi
+    implementation libs.okhttp
+
+    // Testing dependencies
+    testImplementation libs.mockito.kotlin
+    testImplementation libs.junit4
+    testImplementation libs.androidx.test.ext.junit
+    testImplementation libs.androidx.arch.core.testing
+    testImplementation libs.turbine
+    testImplementation libs.robolectric
+    testImplementation project(path: ':common-test')
+
+    coreLibraryDesugaring libs.android.desugarJDKLibs
+}

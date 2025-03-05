@@ -1,0 +1,102 @@
+/*
+ * Copyright (c) 2021 DuckDuckGo
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+plugins {
+    alias(libs.plugins.android.library)
+    alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.anvil)
+}
+
+apply from: "$rootProject.projectDir/gradle/android-library.gradle"
+
+android {
+    lintOptions {
+        baseline file("lint-baseline.xml")
+    }
+}
+
+dependencies {
+    anvil project(path: ':anvil-compiler')
+    implementation project(path: ':anvil-annotations')
+    implementation project(path: ':di')
+    implementation project(path: ':common-utils')
+    implementation project(path: ':common-ui')
+    implementation project(path: ':remote-messaging-api')
+    implementation project(path: ':remote-messaging-store')
+    implementation project(path: ':browser-api')
+    implementation project(path: ':app-build-config-api')
+    implementation project(path: ':statistics')
+    implementation project(path: ':navigation-api')
+    implementation project(path: ':new-tab-page-api')
+    implementation project(path: ':app-tracking-api')
+    implementation project(path: ':data-store-api')
+    implementation project(path: ':survey-api')
+
+    implementation libs.kotlin.coroutines.core
+    androidTestImplementation (libs.kotlin.coroutines.test) {
+        // https://github.com/Kotlin/kotlinx.coroutines/issues/2023
+        // conflicts with mockito due to direct inclusion of byte buddy
+        exclude group: "org.jetbrains.kotlinx", module: "kotlinx-coroutines-debug"
+    }
+
+    implementation libs.timber
+    implementation libs.androidx.workManager.ktx
+    implementation libs.retrofit
+    implementation libs.retrofit.converter.moshi
+    implementation libs.moshi
+    implementation libs.moshi.kotlin
+    implementation libs.moshi.adapters
+    implementation libs.dagger2
+    implementation libs.androidx.room.ktx
+    implementation libs.androidx.core.ktx
+
+    // ViewModel
+    implementation libs.androidx.lifecycle.runtime
+    implementation libs.androidx.lifecycle.viewModel.ktx
+
+    testImplementation project(path: ':common-test')
+    testImplementation libs.junit4
+    testImplementation libs.mockito.kotlin
+    testImplementation libs.turbine
+    testImplementation libs.androidx.arch.core.testing
+    testImplementation libs.androidx.core.ktx
+    testImplementation libs.androidx.test.ext.junit
+    testImplementation libs.androidx.test.runner
+    testImplementation libs.robolectric
+    testImplementation libs.turbine
+    testImplementation (libs.kotlin.coroutines.test) {
+        // https://github.com/Kotlin/kotlinx.coroutines/issues/2023
+        // conflicts with mockito due to direct inclusion of byte buddy
+        exclude group: "org.jetbrains.kotlinx", module: "kotlinx-coroutines-debug"
+    }
+
+    coreLibraryDesugaring libs.android.desugarJDKLibs
+}
+
+android {
+    anvil {
+        generateDaggerFactories = true // default is false
+    }
+    testOptions {
+        unitTests {
+            includeAndroidResources = true
+        }
+    }
+    namespace 'com.duckduckgo.remote.messaging.impl'
+    compileOptions {
+        coreLibraryDesugaringEnabled = true
+    }
+}

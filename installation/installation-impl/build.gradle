@@ -1,0 +1,62 @@
+/*
+ * Copyright (c) 2022 DuckDuckGo
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+
+plugins {
+    alias(libs.plugins.android.library)
+    alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.anvil)
+}
+
+apply from: "$rootProject.projectDir/gradle/android-library.gradle"
+
+dependencies {
+    anvil project(path: ':anvil-compiler')
+    implementation project(path: ':anvil-annotations')
+    implementation project(path: ':app-build-config-api')
+    implementation project(path: ':di')
+    implementation project(path: ':common-utils')
+    implementation project(path: ':statistics')
+    implementation libs.androidx.core.ktx
+    implementation libs.kotlin.coroutines.core
+    implementation libs.dagger2
+    implementation libs.timber
+    implementation libs.androidx.lifecycle.runtime
+    implementation libs.androidx.lifecycle.common.java8
+
+    testImplementation libs.junit4
+    testImplementation libs.androidx.test.ext.junit
+    testImplementation libs.mockito.kotlin
+    testImplementation libs.robolectric
+    testImplementation project(path: ':common-test')
+
+    coreLibraryDesugaring libs.android.desugarJDKLibs
+}
+
+android {
+    anvil {
+        generateDaggerFactories = true // default is false
+    }
+    testOptions {
+        unitTests {
+            includeAndroidResources = true
+        }
+    }
+    compileOptions {
+        coreLibraryDesugaringEnabled = true
+    }
+    namespace 'com.duckduckgo.installation.impl'
+}

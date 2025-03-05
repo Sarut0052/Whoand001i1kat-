@@ -1,0 +1,83 @@
+/*
+ * Copyright (c) 2021 DuckDuckGo
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+plugins {
+    alias(libs.plugins.android.library)
+    alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.anvil)
+    alias(libs.plugins.ksp)
+}
+
+apply from: "$rootProject.projectDir/gradle/android-library.gradle"
+
+dependencies {
+    anvil project(':anvil-compiler')
+    implementation project(':anvil-annotations')
+
+    implementation project(':di')
+    implementation project(':common-utils')
+    implementation project(':browser-api')
+    implementation project(':feature-toggles-api')
+    implementation project(':privacy-config-api')
+    implementation project(':app-build-config-api')
+    implementation project(':user-agent-api')
+    implementation project(':statistics')
+    implementation project(':user-agent-store')
+
+    implementation libs.androidx.room.ktx
+    implementation libs.androidx.appCompat
+    implementation libs.material
+    implementation libs.androidx.constraintLayout
+    implementation libs.timber
+    implementation libs.dagger2
+    implementation libs.androidx.core.ktx
+    implementation libs.androidx.webkit
+    implementation libs.retrofit.converter.moshi
+    implementation libs.moshi.kotlin
+
+    // Room
+    implementation libs.androidx.room.runtime
+    implementation libs.androidx.room.ktx
+    testImplementation libs.androidx.room.testing
+    ksp libs.androidx.room.compiler
+
+    // Testing dependencies
+    testImplementation project(':feature-toggles-test')
+    testImplementation project(':common-test')
+    testImplementation project(':app-build-config-api')
+    testImplementation project(':privacy-config-api')
+    testImplementation libs.mockito.kotlin
+    testImplementation libs.robolectric
+    testImplementation libs.androidx.test.ext.junit
+    testImplementation libs.retrofit.converter.moshi
+    testImplementation libs.junit4
+    testImplementation libs.androidx.arch.core.testing
+    androidTestImplementation libs.androidx.arch.core.testing
+
+    coreLibraryDesugaring libs.android.desugarJDKLibs
+}
+
+anvil {
+    generateDaggerFactories = true // default is false
+}
+
+
+android {
+    namespace 'com.duckduckgo.user.agent.impl'
+    compileOptions {
+        coreLibraryDesugaringEnabled = true
+    }
+}

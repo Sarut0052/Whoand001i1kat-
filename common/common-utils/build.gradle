@@ -1,0 +1,78 @@
+/*
+ * Copyright (c) 2021 DuckDuckGo
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+plugins {
+    alias(libs.plugins.android.library)
+    alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.ksp)
+    alias(libs.plugins.anvil)
+}
+
+apply from: "$rootProject.projectDir/gradle/android-library.gradle"
+
+android {
+    lintOptions {
+        baseline file("lint-baseline.xml")
+    }
+    testOptions {
+        unitTests {
+            includeAndroidResources = true
+        }
+    }
+    namespace 'com.duckduckgo.common.utils'
+    compileOptions {
+        coreLibraryDesugaringEnabled = true
+    }
+}
+
+dependencies {
+    anvil project(path: ':anvil-compiler')
+    implementation project(path: ':anvil-annotations')
+    implementation project(path: ':di')
+
+    implementation libs.kotlin.coroutines.core
+    implementation libs.kotlin.coroutines.android
+
+    implementation libs.androidx.workManager.ktx
+    implementation libs.androidx.lifecycle.viewModel.ktx
+    implementation libs.androidx.appCompat
+
+    implementation libs.androidx.webkit
+
+    // Android KTX
+    implementation libs.androidx.core.ktx
+
+    implementation libs.dagger2
+
+    implementation libs.timber
+
+    implementation libs.okhttp
+    implementation libs.retrofit
+
+    // Room
+    implementation libs.androidx.room.runtime
+    implementation libs.androidx.room.rxJava2
+    ksp libs.androidx.room.compiler
+
+    // Testing dependencies
+    testImplementation libs.junit4
+    testImplementation libs.androidx.test.ext.junit
+    testImplementation libs.androidx.test.runner
+    testImplementation libs.robolectric
+    testImplementation project(path: ':common-test')
+
+    coreLibraryDesugaring libs.android.desugarJDKLibs
+}

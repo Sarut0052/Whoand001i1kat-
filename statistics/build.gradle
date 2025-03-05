@@ -1,0 +1,94 @@
+/*
+ * Copyright (c) 2021 DuckDuckGo
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+plugins {
+    alias(libs.plugins.android.library)
+    alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.ksp)
+    alias(libs.plugins.anvil)
+}
+
+apply from: "$rootProject.projectDir/gradle/android-library.gradle"
+
+dependencies {
+    anvil project(path: ':anvil-compiler')
+
+    implementation project(path: ':anvil-annotations')
+
+    implementation project(path: ':common-utils')
+    implementation project(path: ':di')
+    implementation project(path: ':app-build-config-api')
+    implementation project(path: ':browser-api')
+    implementation project(path: ':autofill-api')
+    implementation project(path: ':experiments-api')
+    implementation project(path: ':privacy-config-api')
+
+    implementation libs.kotlin.coroutines.core
+    implementation libs.kotlin.coroutines.android
+
+    implementation libs.rxJava2
+    implementation libs.rxJava2.android
+
+    implementation libs.retrofit
+    implementation libs.retrofit.converter.moshi
+    implementation libs.retrofit.adapter.rxJava2
+    implementation libs.retrofit.converter.scalars
+
+    implementation libs.dagger2
+
+    // Room
+    implementation libs.androidx.room.ktx
+    ksp libs.androidx.room.compiler
+
+    // WorkManager
+    implementation libs.androidx.workManager.ktx
+    androidTestImplementation libs.androidx.workManager.testing
+    implementation libs.androidx.workManager.rxJava2
+
+    implementation libs.timber
+    
+    implementation libs.androidx.core.ktx
+
+    testImplementation libs.junit4
+    testImplementation libs.mockito.kotlin
+    testImplementation project(path: ':common-test')
+    testImplementation libs.turbine
+    testImplementation libs.robolectric
+    testImplementation(libs.kotlin.coroutines.test) {
+        // https://github.com/Kotlin/kotlinx.coroutines/issues/2023
+        // conflicts with mockito due to direct inclusion of byte buddy
+        exclude group: "org.jetbrains.kotlinx", module: "kotlinx-coroutines-debug"
+    }
+    testImplementation libs.androidx.test.ext.junit
+    testImplementation libs.androidx.arch.core.testing
+    testImplementation libs.androidx.room.testing
+    testImplementation libs.androidx.room.rxJava2
+
+    androidTestImplementation libs.androidx.test.runner
+    androidTestImplementation libs.androidx.test.rules
+
+    coreLibraryDesugaring libs.android.desugarJDKLibs
+}
+
+android {
+    anvil {
+        generateDaggerFactories = true // default is false
+    }
+    namespace 'com.duckduckgo.app.statistics'
+    compileOptions {
+        coreLibraryDesugaringEnabled = true
+    }
+}
