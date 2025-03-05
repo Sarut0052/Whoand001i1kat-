@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ~ Copyright (c) 2022 DuckDuckGo
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<!-- smartling.entity_escaping = false -->
+<!-- smartling.instruction_attributes = instruction -->
+<resources>
+    <string name="autofillManagementScreenTitle">Inloggningar</string>
+
+    <string name="managementDisabledModeCta"><b>Konfigurera i Inställningar</b></string>
+    <string name="managementDisabledModeSubtitle">För att skydda dina inloggningar krävs ett enhetslåsmönster, en PIN-kod eller biometri.</string>
+    <string name="managementDisabledModeTitle">Säkra din enhet för att spara inloggningar</string>
+
+    <string name="saveLoginDialogButtonSave">Spara inloggning</string>
+    <string name="saveLoginMissingUsernameDialogButtonSave">Spara lösenord</string>
+    <string name="saveLoginDialogNotNow">Inte nu</string>
+    <string name="saveLoginDialogSubtitle">Inloggningar lagras säkert på din enhet, och kan hanteras genom menyn Inloggningar i inställningarna.</string>
+    <string name="saveLoginDialogTitle">Vill du att DuckDuckGo ska spara din inloggning?</string>
+    <string name="saveLoginDialogMoreOptionsButtonLabel">Fler alternativ</string>
+
+    <string name="useSavedLoginDialogTitle">Använd sparad inloggning?</string>
+    <string name="useSavedLoginDialogMissingUsernameButtonText" instruction="Placeholder is the name of a website">Lösenord för %1$s</string>
+    <string name="useSavedLoginDialogMissingUsernameMissingDomainButtonText">Lösenord för webbplatsen</string>
+    <string name="useSavedLoginDialogGroupThisWebsite">Från den här webbplatsen</string>
+    <string name="useSavedLoginDialogFromDomainLabel" instruction="Placeholder is the URL of a website">Från %1$s</string>
+
+    <string name="updateLoginDialogButtonUpdatePassword">Uppdatera lösenord</string>
+    <string name="updateLoginDialogButtonNotNow">Inte nu</string>
+
+    <string name="updateLoginDialogTitleUpdateUsername">Uppdatera användarnamn?</string>
+    <string name="updateLoginDialogButtonUpdateUsername">Uppdatera användarnamn</string>
+
+    <string name="updateLoginDialogTitleLine" instruction="Placeholder is the user&apos;s username for this site">Uppdatera lösenordet för \n%1$s?</string>
+    <string name="updateLoginUpdatePasswordExplanation">DuckDuckGo uppdaterar den här lagrade inloggningen på din enhet.</string>
+
+    <string name="autofillDialogCloseButtonContentDescription">Stäng dialogrutan för automatisk ifyllning</string>
+
+    <string name="credentialManagementEditLoginTitleHint">Inloggningens titel</string>
+    <string name="credentialManagementEditUsernameHint">Användarnamn</string>
+    <string name="credentialManagementEditPasswordHint">Lösenord</string>
+    <string name="credentialManagementEditTitle">Redigera inloggning</string>
+    <string name="credentialManagementEditWebsiteHint">Webbplats-URL</string>
+    <string name="credentialManagementEditNotesHint">Anteckningar</string>
+    <string name="credentialManagementEditButtonDelete">Ta bort</string>
+    <string name="credentialManagementEditButtonSaveChanges">Spara ändringar</string>
+    <string name="credentialManagementEditButtonCopyUsername">Kopiera användarnamn</string>
+    <string name="credentialManagementEditButtonCopyPassword">Kopiera lösenord</string>
+    <string name="credentialManagementEditLastUpdated" instruction="Placeholder is a date">Inloggningen uppdaterades senast %1$s</string>
+
+    <string name="credentialManagementAutofillToggleLabel">Spara och fyll i inloggningar automatiskt</string>
+    <string name="credentialManagementViewMenuEdit">Redigera</string>
+    <string name="credentialManagementViewMenuDelete">Ta bort</string>
+
+    <string name="credentialManagementSuggestionsLabel">Förslag</string>
+    <string name="credentialManagementNoLoginsSavedTitle">Inga inloggningar sparade ännu</string>
+    <string name="credentialManagementNoLoginsSavedSubtitle">Inloggningar lagras säkert på din enhet.</string>
+
+    <string name="autofillManagementAddLogin">Lägg till inloggning</string>
+    <string name="autofillManagementSearchLogins">Sök inloggningar</string>
+    <string name="autofillManagementSearchClearDescription">Rensa sökfältet</string>
+    <string name="autofillManagementNoSearchResults" instruction="Placeholder is the query the user has searched for. e.g., No results for &apos;kittens&apos;">Inga resultat för ”%1$s”</string>
+
+    <string name="autofillDeleteLoginDialogCancel">Avbryt</string>
+    <string name="autofillDeleteLoginDialogDelete">Ta bort</string>
+    <string name="autofillDeleteLoginDialogTitle">Är du säker på att du vill radera inloggningen?</string>
+
+    <string name="autofillManagementUsernameCopied">Användarnamn kopierat</string>
+    <string name="autofillManagementPasswordCopied">Lösenord kopierat</string>
+
+    <string name="autofill_password_generation_offer_title">Använd genererat lösenord från DuckDuckGo?</string>
+    <string name="autofill_password_generation_offer_message">Lösenordet sparas i Inloggningar.</string>
+    <string name="autofill_password_generation_offer_accept">Använd genererat lösenord</string>
+    <string name="autofill_password_generation_offer_decline">Skapa mitt eget</string>
+
+    <string name="deviceNotSupportedTitle">Enheten stöds inte</string>
+    <string name="deviceNotSupportedSubtitle">Vi måste kryptera och lagra dina inloggningar för att spara dem på ett säkert sätt på din enhet. Eftersom enheten inte har stöd för krypterad lagring är funktionen Inloggningar inte tillgänglig.</string>
+
+    <string name="autofillManagementDeletedConfirmation">Inloggning raderad</string>
+    <string name="autofillManagementUndoDeletion">Återställ</string>
+
+</resources>
