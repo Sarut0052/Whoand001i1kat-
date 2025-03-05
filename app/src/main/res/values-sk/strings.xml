@@ -1,0 +1,455 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <string name="duckDuckGoLogoDescription">Logo DuckDuckGo</string>
+    <string name="duckDuckGoPrivacySimplified">Súkromie jednoducho.</string>
+    <string name="yes">Áno</string>
+    <string name="no">žiadny</string>
+    <string name="search">Vyhľadávať</string>
+
+    <!-- Onboarding Activity -->
+    <string name="onboardingDefaultBrowserDescription">Na automatické vyhľadávanie a prehliadanie s DuckDuckGo navštívte Nastavenia.</string>
+    <string name="onboardingDefaultBrowserTitle">Nastav DuckDuckGo ako svoju predvolenú aplikáciu</string>
+
+    <!-- Default Browser -->
+    <string name="cannotLaunchDefaultAppSettings">Nedá sa spustiť obrazovka predvolených nastavení aplikácie</string>
+    <string name="settingsDefaultBrowserEnabled">Nastaviť ako predvolený prehliadač</string>
+    <string name="defaultBrowserMaybeLater">Možno neskôr</string>
+    <string name="defaultBrowserLetsDoIt">Poďme na to!</string>
+    <string name="defaultBrowserDescriptionNoDefault">Vždy otvor odkazy s pokojom mysle.</string>
+    <string name="defaultBrowserInstructions">Zvoľ DuckDuckGo a ťukni <font color="#678fff">vždy</font>.</string>
+
+    <!-- Browser Activity -->
+    <string name="browserPopupMenu">Ponuka prehliadača</string>
+    <string name="refresh">Obnoviť</string>
+    <string name="back">Späť</string>
+    <string name="forward">Ďalej</string>
+
+    <string name="omnibarInputHint">Vyhľadať alebo zadať webovú adresu</string>
+    <string name="clearButtonContentDescription">Vymazať hľadaný výraz</string>
+    <string name="no_compatible_third_party_app_installed">Žiadna kompatibilná aplikácia nie je nainštalovaná</string>
+    <string name="addBookmarkMenuTitle">Pridať záložku</string>
+    <string name="requestDesktopSiteMenuTitle">Stránka pre stolové počítače</string>
+
+    <!-- Downloading files -->
+    <string name="downloadImage">Stiahnuť obrázok</string>
+    <string name="permissionRequiredToDownload">Stiahnutie vyžaduje povolenie ukladacieho priestoru</string>
+    <string name="downloadComplete">Sťahovanie je dokončené.</string>
+    <string name="downloadFailed">Sťahovanie zlyhalo</string>
+    <string name="downloadInProgress">Prebieha sťahovanie</string>
+
+    <!-- Sharing options -->
+    <string name="options">Možnosti</string>
+    <string name="shareLink">Zdieľať odkaz</string>
+    <string name="shareMenuTitle">Zdieľať…</string>
+    <string name="copyUrl">Kopírovať adresu odkazu</string>
+
+    <!-- Find in page -->
+    <string name="findInPageMenuTitle">Hľadať na stránke</string>
+    <string name="nextSearchTermDescription">Hľadať ďalšie</string>
+    <string name="previousSearchTermDescription">Hľadať predchádzajúce</string>
+    <string name="closeFindInPageButtonDescription">Zavrieť vyhľadávanie v zobrazení stránky</string>
+    <string name="findInPageHint">Hľadať na stránke</string>
+
+    <!-- AutoComplete Suggestions -->
+    <string name="editQueryBeforeSubmitting">Upraviť otázku pred vyhľadávaním</string>
+    <string name="settingsAutocompleteEnabled">Zobraziť návrhy automatického dopĺňania</string>
+
+    <!-- Opening external apps -->
+    <string name="openExternalApp">Otvoriť externú aplikáciu</string>
+    <string name="launchingExternalApp">Otvoriť v inej aplikácii</string>
+    <string name="confirmOpenExternalApp">Chcete zavrieť DuckDuckGo a zobraziť tento obsah?</string>
+    <string name="unableToOpenLink">Nepodarilo sa otvoriť tento typ odkazu</string>
+
+    <!-- Tabs -->
+    <string name="tabActivityTitle">Karty</string>
+    <string name="tabsMenuItem">Karty</string>
+    <string name="newTabMenuItem">Nová karta</string>
+    <string name="openInNewTab">Otvoriť v novej karte</string>
+    <string name="openInNewBackgroundTab">Otvoriť v karte na pozadí</string>
+    <string name="openImageInNewTab">Otvoriť obrázok v karte na pozadí</string>
+    <string name="faviconContentDescription">Favicon</string>
+    <string name="closeContentDescription">Zatvoriť</string>
+    <string name="closeAllTabsMenuItem">Zatvoriť všetky karty</string>
+    <string name="closeTab">Zatvoriť karta</string>
+
+    <!-- Privacy Dashboard Activities -->
+    <string name="privacyProtectionToggle">Ochrana súkromia stránky</string>
+    <string name="privacyProtectionEnabled">OCHRANA STRÁNKY ZAPNUTÁ</string>
+    <string name="privacyProtectionDisabled">OCHRANA STRÁNKY ZAKÁZANÁ</string>
+    <string name="privacyDashboardActivityTitle">Ovládací panel ochrany súkromia</string>
+    <string name="privacyProtectionUpgraded" tools:ignore="TypographyQuotes">ZDOKONALENÉ Z &lt;img src="%d" /&gt; NA &lt;img src="%d" /&gt;</string>
+    <string name="privacyGradeContentDescription">Stupeň ochrany súkromia</string>
+
+    <string name="httpsGood">Šifrované pripojenie</string>
+    <string name="httpsMixed">Zmiešané šifrované pripojenie</string>
+    <string name="httpsBad">Nezašifrované pripojenie</string>
+
+    <string name="networksActivityTitle">Siete sledovacích zariadení</string>
+    <string name="networksContentDescription">Siete sledovacích zariadení</string>
+    <string name="networksOverview">Siete sledovacích zariadení zhrnú vašu webovú históriu do vášho dátového profilu. Veľké siete sledovacích zariadení sú nebezpečnejšie, pretože sa na vás môžu zamerať a sledovať vás na viacerých internetových stránkach.</string>
+
+    <plurals name="trackersFound">
+        <item quantity="one">Nájdené %s sledovacie zariadenie</item>
+        <item quantity="few">Nájdených %s sledovacích zariadení</item>
+        <item quantity="other">Nájdených %s sledovacích zariadení</item>
+    </plurals>
+
+    <plurals name="trackerBlocked">
+        <item quantity="one">%s zablokované sledovacie zariadenie</item>
+        <item quantity="few">%s zablokovaných sledovacích zariadení</item>
+        <item quantity="other">%s zablokovaných sledovacích zariadení</item>
+    </plurals>
+
+    <plurals name="majorNetworksFound">
+        <item quantity="one">%s nájdená veľká sieť sledovacích zariadení</item>
+        <item quantity="few">%s nájdených veľkých sietí sledovacích zariadení</item>
+        <item quantity="other">%s nájdených veľkých sietí sledovacích zariadení</item>
+    </plurals>
+
+    <plurals name="majorNetworksBlocked">
+        <item quantity="one">%s zablokovaná veľká sieť sledovacích zariadení</item>
+        <item quantity="few">%s zablokovaných veľkých sietí sledovacích zariadení</item>
+        <item quantity="other">%s zablokovaných veľkých sietí sledovacích zariadení</item>
+    </plurals>
+
+    <string name="scorecardActivityTitle">Stupeň ochrany súkromia</string>
+    <string name="scorecardSiteIsMemberOfMajorNetwork">Webová stránka je veľkou monitorovacou sieťou</string>
+    <string name="scorecardPrivacyGrade">Stupeň ochrany súkromia</string>
+    <string name="scorecardEnhancedGrade">Posilnený stupeň</string>
+
+    <string name="privacyTermsActivityTitle">Spôsoby ochrany súkromia</string>
+    <string name="practicesGood">Osvedčené spôsoby ochrany súkromia</string>
+    <string name="practicesMixed">Zmiešané spôsoby ochrany súkromia"</string>
+    <string name="practicesBad">"Nedostatočné spôsoby ochrany súkromia"</string>
+    <string name="practicesUnknown">Neznáme spôsoby ochrany súkromia</string>
+    <string name="practicesOverview">Spôsoby ochrany súkromia naznačujú mieru ochrany osobných údajov, ktoré zdieľate s webovými stránkami.</string>
+    <string name="practicesTosdrLink">Spôsoby ochrany súkromia sú výsledkom <b><u>ToS;DR</u></b></string>
+    <string name="practicesIconContentGood">Ikona osvedčených postupov</string>
+    <string name="practicesIconContentBad">Ikona nedostatočných postupov</string>
+
+    <string name="networkTrackerSummaryHeader">SLEDOVACIE SIETE S NAJVÄČŠÍMI PRIESTUPKAMI</string>
+    <string name="networkTrackerSummaryNotReady">Naďalej zhromažďujeme údaje s cieľom zistiť, koľko sledovacích zariadení sme zablokovali.</string>
+
+    <!-- Fire -->
+    <string name="fireMenu">Vymazať údaje</string>
+    <string name="fireClearAll">Vymazať všetky karty a údaje</string>
+    <string name="fireCancel">Zrušiť</string>
+    <string name="fireDataCleared">Údaje boli vymazané</string>
+
+    <!-- Settings Activity -->
+    <string name="settingsActivityTitle">Nastavenia</string>
+    <string name="settingsMenuItemTitle">Nastavenia</string>
+    <string name="settingsHeadingGeneral">Všeobecné</string>
+    <string name="settingsHeadingOther">Iné</string>
+    <string name="settingsHeadingPrivacy">Súkromie</string>
+    <string name="settingsLightTheme">Svetlý motív</string>
+    <string name="settingsAboutDuckduckgo">Informácie o DuckDuckGo</string>
+    <string name="settingsVersion">Verzia</string>
+    <string name="leaveFeedback">Poslať spätnú väzbu</string>
+
+    <!-- Settings - Automatically clearing data -->
+    <string name="settingsAutomaticallyClearingDialogSave">Uložiť</string>
+
+    <string name="settingsAutomaticallyClearWhat">Automaticky vymazať…</string>
+    <string name="settingsAutomaticallyClearWhatOptionNone">Žiadne</string>
+    <string name="settingsAutomaticallyClearWhatOptionTabs">Karty</string>
+    <string name="settingsAutomaticallyClearWhatOptionTabsAndData">Karty a údaje</string>
+
+    <string name="settingsAutomaticallyClearWhen">Vymazať dňa…</string>
+    <string name="settingsAutomaticallyClearWhenAppExitOnly">Iba ukončiť aplikáciu</string>
+    <string name="settingsAutomaticallyClearWhenAppExit5Seconds">Ukončiť 5 sekúnd neaktívnu aplikáciu</string>
+    <string name="settingsAutomaticallyClearWhenAppExit5Minutes">Ukončiť 5 minút neaktívnu aplikáciu</string>
+    <string name="settingsAutomaticallyClearWhenAppExit15Minutes">Ukončiť 15 minút neaktívnu aplikáciu</string>
+    <string name="settingsAutomaticallyClearWhenAppExit30Minutes">Ukončiť 30 minút neaktívnu aplikáciu</string>
+    <string name="settingsAutomaticallyClearWhenAppExit60Minutes">Ukončiť 60 minút neaktívnu aplikáciu</string>
+
+    <!-- About Activity -->
+    <string name="aboutActivityTitle">O nás</string>
+    <string name="aboutDescription">
+        V DuckDuckGo nastavujeme nový štandard dôvery online.\n\ DuckDuckGo, prehliadač s dôrazom na súkromie, ponúka všetky dôležité základné prvky ochrany súkromia na ochranu pri vyhľadávaní a prehliadaní webu, vrátane blokovania sledovacích zariadení, inteligentnejšieho šifrovania a súkromného vyhľadávania DuckDuckGo.\n\ Pri používaní internetu by sme predsa nemali mať zlý pocit a dopriať si zaslúžené online súkromie by nemalo byť o nič ťažšie ako jednoduché zatiahnutie rolety.</string>
+    <string name="aboutMoreLink">Viac informácií na stránke duckduckgo.com/about</string>
+    <string name="no_suggestions">Žiadne návrhy</string>
+
+    <!-- Broken Site Activity -->
+    <string name="brokenSiteReportBrokenSiteMenuItem">Nahlásiť nefunkčný web</string>
+    <string name="brokenSiteHeading">Nahláste nefunkčný web</string>
+    <string name="brokenSiteSubmitted">Ďakujeme! Spätná väzba bola odoslaná</string>
+    <string name="brokenSitesCategoriesTitle">Popíšte, čo sa stalo:</string>
+    <string name="brokenSitesCategoriesHint">Popíšte, čo sa stalo</string>
+    <string name="brokenSiteSubmitButton">Odoslať správu</string>
+    <string name="brokenSiteDescription">Odoslaním anonymného hlásenia o nefunkčnom webe nám pomôžete tieto problémy odstrániť a vylepšiť aplikáciu.</string>
+
+    <string name="brokenSiteCategoryImages">Obrázky sa nepodarilo načítať</string>
+    <string name="brokenSiteCategoryPaywall">Táto stránka ma požiadala o deaktiváciu</string>
+    <string name="brokenSiteCategoryComments">Komentáre nepodarilo načítať</string>
+    <string name="brokenSiteCategoryVideos">Video sa neprehráva</string>
+    <string name="brokenSiteCategoryLinks">Odkazy alebo tlačidlá nefungujú</string>
+    <string name="brokenSiteCategoryContent">Chýba obsah</string>
+    <string name="brokenSiteCategoryLogin">Nemôžem sa prihlásiť</string>
+    <string name="brokenSiteCategoryUnsupported">Prehliadač je nekompatibilný</string>
+    <string name="brokenSiteCategoryOther">Niečo iné</string>
+
+    <!-- Bookmarks Activity -->
+    <string name="bookmarksMenuTitle">Záložky</string>
+    <string name="bookmarksActivityTitle">Záložky</string>
+    <string name="bookmarkDeleteConfirmMessage">Naozaj chcete odstrániť záložku &lt;b&gt;%s&lt;/b&gt;?</string>
+    <string name="dialogConfirmTitle">Potvrdiť</string>
+    <string name="bookmarkAddedFeedback">Záložka je pridaná</string>
+    <string name="bookmarkTitleHint">Názov záložky</string>
+    <string name="bookmarkUrlHint">Webová adresa záložky</string>
+    <string name="dialogSave">Uložiť</string>
+    <string name="bookmarkTitleEdit">Upraviť záložku</string>
+    <string name="noBookmarks">Zatiaľ neboli pridané žiadne záložky</string>
+    <string name="bookmarkOverflowContentDescription">Viac možností pre záložku %s</string>
+    <string name="delete">Vymazať</string>
+    <string name="edit">Upraviť</string>
+    <string name="bookmarkEdited">Záložka pridaná</string>
+
+    <!-- Widget -->
+    <string name="searchWidgetTextHint">Vyhľadať v DuckDuckGo</string>
+
+    <!-- Home Screen Shortcuts -->
+    <string name="addToHome">Pridať do časti Domov</string>
+
+    <!-- User Survey -->
+    <string name="surveyCtaTitle">Pomôžte nám zdokonaliť aplikáciu!</string>
+    <string name="surveyCtaDescription">Vyplnením krátkeho anonymného prieskumu nám poskytnite spätnú väzbu.</string>
+    <string name="surveyCtaLaunchButton">Zúčastniť sa prieskumu</string>
+    <string name="surveyCtaDismissButton">Nie, ďakujem</string>
+    <string name="surveyActivityTitle">Používateľský prieskum</string>
+    <string name="surveyTitle">PRIESKUM DUCKDUCKGO</string>
+    <string name="surveyDismissContentDescription">Zavrieť prieskum</string>
+    <string name="surveyLoadingErrorTitle">Ale nie!</string>
+    <string name="surveyLoadingErrorText">Prieskum sa momentálne nenačítava.\nSkúste to znova neskôr.</string>
+
+    <!-- Add widget -->
+    <string name="addWidgetCtaTitle">Vyskúšajte našu miniaplikáciu Vyhľadávanie.</string>
+    <string name="addWidgetCtaDescription">Na rýchly a jednoduchý prístup si pridajte miniaplikáciu vyhľadávania na domovskú obrazovku.</string>
+    <string name="addWidgetCtaAutoLaunchButton">Pridať miniaplikáciu</string>
+    <string name="addWidgetCtaInstructionsLaunchButton">Zobraziť</string>
+    <string name="addWidgetCtaDismissButton">Odmietnuť</string>
+    <string name="addWidgetInstructionsActivityTitle">Pridať miniaplikáciu</string>
+    <string name="addWidgetInstruction1Label">1.</string>
+    <string name="addWidgetInstruction1">Dlho stlačte domovskú obrazovku a otvorte ponuku miniaplikácií</string>
+    <string name="addWidgetInstruction2Label">2.</string>
+    <string name="addWidgetInstruction2">Vyhľadajte miniaplikáciu DuckDuckGo</string>
+    <string name="addWidgetInstruction3Label">3.</string>
+    <string name="addWidgetInstruction3">Presuňte miniaplikáciu na domovskú obrazovku</string>
+    <string name="addWidgetInstructionsButtonGoHome">Prejdite na domovskú obrazovku</string>
+    <string name="addWidgetInstructionsButtonClose">Zatvoriť</string>
+
+    <!-- App Enjoyment / Rating / Feedback -->
+    <string name="appEnjoymentDialogTitle">Ste spokojní s DuckDuckGo?</string>
+    <string name="appEnjoymentDialogMessage">Radi by sme spoznali váš názor</string>
+    <string name="appEnjoymentDialogPositiveButton">Páči sa mi</string>
+    <string name="appEnjoymentDialogNegativeButton">Potrebuje vylepšiť</string>
+
+    <string name="rateAppDialogTitle">Ohodnotiť aplikáciu</string>
+    <string name="rateAppDialogMessage">Vaša spätná väzba je dôležitá. Podeľte sa o svoju spokojnosť v recenzii.</string>
+    <string name="rateAppDialogPositiveButton">Hodnotiť aplikáciu</string>
+
+    <string name="giveFeedbackDialogTitle">Mrzí nás to</string>
+    <string name="giveFeedbackDialogMessage">Dajte nám vedieť, ako by sme mohli aplikáciu zdokonaliť</string>
+    <string name="giveFeedbackDialogPositiveButton">Odoslať spätnú väzbu</string>
+
+    <string name="noThanks">Nie, ďakujem</string>
+
+    <!-- Notification Channel Names -->
+    <string name="notificationChannelFileDownloading">Sťahovanie súboru</string>
+    <string name="notificationChannelFileDownloaded">Súbor je stiahnutý</string>
+    <string name="notificationChannelTutorials">Návody</string>
+
+    <!-- Clear Notification -->
+    <string name="clearNotificationTitle">Nastavené na manuálne vymazanie údajov</string>
+    <string name="clearNotificationDescription">Automatické vymazanie údajov prehliadania s DuckDuckGo po každej relácii.</string>
+
+    <!-- Privacy Protection Notification -->
+    <string name="privacyProtectionNotificationDefaultTitle">Chránime vaše súkromie</string>
+    <string name="privacyProtectionNotificationReportTitle">Správa o ochrane vášho súkromia</string>
+    <string name="privacyProtectionNotificationDefaultDescription">Používanie aplikácie DuckDuckGo chráni údaje blokovaním sledovacích zariadení a šifrovaním pripojení.</string>
+    <string name="privacyProtectionNotificationUpgadeDescription">Počas používania DuckDuckGo ste si údaje chránili zabezpečením %d nešifrovaných pripojení.</string>
+    <string name="privacyProtectionNotificationTrackerDescription">Počas používania DuckDuckGo ste si údaje chránili zablokovaním %d sledovacích zariadení.</string>
+    <string name="privacyProtectionNotificationBothDescription">Počas používania DuckDuckGo ste si údaje chránili zablokovaním %d sledovacích zariadení a zabezpečením %d nešifrovaných pripojení.</string>
+    <string name="privacyProtectionNotificationLaunchButton">Pokračovať v prehliadaní</string>
+
+    <!-- Authentication -->
+    <string name="authenticationDialogTitle">Prihlásiť sa</string>
+    <string name="authenticationDialogMessage">%s vyžaduje používateľské meno a heslo.</string>
+    <string name="authenticationDialogPositiveButton">Prihlásiť sa</string>
+    <string name="authenticationDialogNegativeButton">Zrušiť</string>
+    <string name="authenticationDialogUsernameHint">Používateľské meno</string>
+    <string name="authenticationDialogPasswordHint">Heslo</string>
+
+    <!-- User-facing label for when a user selects text and might want to search for that text -->
+    <string name="systemTextSearchMessage">Vyhľadať v DuckDuckGo</string>
+
+    <!-- App feedback disambiguation -->
+    <string name="feedbackActivityTitle">Podeľte sa o spätnú väzbu</string>
+    <string name="missingBrowserFeaturesTitleLong">Funkcie prehliadača chýbajú alebo sú mätúce</string>
+    <string name="missingBrowserFeaturesTitleShort">Problémy s funkciami prehliadača</string>
+    <string name="missingBrowserFeaturesSubtitle">Ktorú funkciu prehliadania môžeme pridať alebo zdokonaliť?</string>
+    <string name="missingBrowserFeatureSubReasonNavigation">Prejsť ďalej, späť, obnoviť</string>
+    <string name="missingBrowserFeatureSubReasonTabManagement">Tvorba a správa kariet</string>
+    <string name="missingBrowserFeatureSubReasonAdPopups">Blokovanie reklám a automaticky otváraných okien</string>
+    <string name="missingBrowserFeatureSubReasonVideos">Pozeranie videí</string>
+    <string name="missingBrowserFeatureSubReasonImages">Interakcia s obrázkami</string>
+    <string name="missingBrowserFeatureSubReasonBookmarks">Tvorba a správa záložiek</string>
+    <string name="missingBrowserFeatureSubReasonOther">Žiadne z uvedených</string>
+
+    <string name="websiteNotLoadingTitleLong">Webové stránky sa určite nenačítavajú správne</string>
+    <string name="websiteNotLoadingTitleShort">Problémy s načítavaním webových stránok</string>
+    <string name="websiteNotLoadingSubtitle">Ktorá webová stránka je nefunkčná?</string>
+
+    <string name="searchNotGoodEnoughTitleLong">Vyhľadávanie DuckDuckGo nie je dosť dobré</string>
+    <string name="searchNotGoodEnoughTitleShort">Problémy s vyhľadávaním DuckDuckGo</string>
+    <string name="searchNotGoodEnoughSubtitle">Ktorú funkciu vyhľadávania môžeme pridať alebo zdokonaliť?</string>
+    <string name="searchNotGoodEnoughSubReasonTechnicalSearches">Programovanie/technické vyhľadávanie</string>
+    <string name="searchNotGoodEnoughSubReasonGoogleLayout">Rozloženie by sa malo viac podobať na Google</string>
+    <string name="searchNotGoodEnoughSubReasonFasterLoadTimes">Rýchlejšie načítavanie</string>
+    <string name="searchNotGoodEnoughSubReasonSpecificLanguage">Vyhľadávanie v konkrétnom jazyku alebo geografickej oblasti</string>
+    <string name="searchNotGoodEnoughSubReasonBetterAutocomplete">Lepšie automatické dopĺňanie</string>
+    <string name="searchNotGoodEnoughSubReasonOther">Žiadne z uvedených</string>
+
+    <string name="needMoreCustomizationTitleLong">Málo spôsobov, ako si upraviť aplikáciu</string>
+    <string name="needMoreCustomizationTitleShort">Problémy s prispôsobením na mieru</string>
+    <string name="needMoreCustomizationSubtitle">Ktorú možnosť prispôsobenia na mieru môžeme pridať alebo zdokonaliť?</string>
+    <string name="needMoreCustomizationSubReasonHomeScreenConfiguration">Konfigurácia domovskej obrazovky</string>
+    <string name="needMoreCustomizationSubReasonTabDisplay">Zobrazovanie kariet</string>
+    <string name="needMoreCustomizationSubReasonAppLooks">Vzhľad aplikácie</string>
+    <string name="needMoreCustomizationSubReasonWhichDataIsCleared">Ktoré údaje sa vymažú</string>
+    <string name="needMoreCustomizationSubReasonWhenDataIsCleared">Kedy sa údaje vymažú</string>
+    <string name="needMoreCustomizationSubReasonBookmarksDisplay">Zobrazovanie záložiek</string>
+    <string name="needMoreCustomizationSubReasonOther">Žiadne z uvedených</string>
+
+    <string name="appIsSlowOrBuggyTitleLong">Aplikácia je pomalá, chybná alebo zlyháva</string>
+    <string name="appIsSlowOrBuggyTitleShort">Problémy s výkonnosťou</string>
+    <string name="appIsSlowOrBuggySubtitle">Na aký problém ste natrafili?</string>
+    <string name="appIsSlowOrBuggySubReasonSlowResults">Pomalé načítavanie webových stránok alebo výsledkov vyhľadávania</string>
+    <string name="appIsSlowOrBuggySubReasonAppCrashesOrFreezes">Aplikácia zlyháva alebo mrzne</string>
+    <string name="appIsSlowOrBuggySubReasonMediaPlayback">Chyby prehrávania videa alebo médií</string>
+    <string name="appIsSlowOrBuggySubReasonOther">Žiadne z uvedených</string>
+
+    <string name="otherMainReasonTitleLong">Žiadne z uvedených</string>
+    <string name="otherMainReasonTitleShort">Iné problémy</string>
+
+    <string name="openEndedInputHint">Čo môžeme vylepšiť? (nepovinné)</string>
+    <string name="submitFeedback">ODOSLAŤ SPÄTNÚ VÄZBU</string>
+
+    <string name="tellUsHowToImprove">Povedzte nám, čo sa dá zdokonaliť.</string>
+    <string name="thanksForTheFeedback">Ďakujeme za spätnú väzbu!</string>
+    <string name="feedbackNegativeMainReasonPageSubtitle">Čo vás najviac frustrovalo?</string>
+    <string name="feedbackNegativeMainReasonPageTitle">Mrzí nás to.</string>
+    <string name="feedbackShareDetails">Povedzte nám viac detailov</string>
+    <string name="sharePositiveFeedbackWithTheTeam">Chceli by ste tímu povedať podrobnosti?</string>
+    <string name="whatHaveYouBeenEnjoying">Čo sa vám páčilo?</string>
+    <string name="awesomeToHear">Tešíme sa z toho!</string>
+    <string name="shareTheLoveWithARating">Podeľte sa o svoju spokojnosť hodnotením v Obchode Play.</string>
+    <string name="rateTheApp">OHODNOTIŤ APLIKÁCIU</string>
+    <string name="declineFurtherFeedback">NIE, ĎAKUJEM, SKONČIL SOM.</string>
+    <string name="whichBrokenSites">Kde ste si všimli tieto problémy?</string>
+    <string name="whichBrokenSitesHint">Ktorá webová stránka má problémy?</string>
+    <string name="feedbackSpecificAsPossible">Buďte čo najkonkrétnejší</string>
+    <string name="feedbackInitialDisambiguationTitle">Začnime!</string>
+    <string name="feedbackInitialDisambiguationSubtitle">Kam by ste zaradili svoju spätnú väzbu?</string>
+    <string name="feedbackInitialDisambiguationHappyButtonContentDescription">Tlačidlo pozitívnej spätnej väzby</string>
+    <string name="feedbackInitialDisambiguationSadButtonContentDescription">Tlačidlo negatívnej spätnej väzby</string>
+    <string name="feedbackIsImportantToUs">Anonymná spätná väzba je pre nás dôležitá.</string>
+
+    <!-- Webview Recovery -->
+    <string name="crashedWebViewErrorMessage">Webovú stránku nebolo možné zobraziť.</string>
+    <string name="crashedWebViewErrorAction">Znovu načítať</string>
+
+    <!-- System Search -->
+    <string name="systemSearchOmnibarInputHint"><font size="13">Vyhľadať alebo zadať webovú adresu</font></string>
+    <string name="systemSearchDeviceAppLabel">Z tohto zariadenia</string>
+    <string name="systemSearchAppNotFound">Aplikáciu sa nepodarilo nájsť</string>
+    <string name="systemSearchOnboardingText">Ďakujeme, že ste si vybrali aplikáciu DuckDuckGo!\nPri použití nášho vyhľadávača alebo aplikácie je vaše vyhľadávanie chránené.</string>
+    <string name="systemSearchOnboardingFeaturesIntroText">Aplikácia DuckDuckGo tiež:</string>
+    <string name="systemSearchOnboardingFeatureOneText">Blokuje nebezpečné sledovanie</string>
+    <string name="systemSearchOnboardingFeatureTwoText">Vynucuje šifrovanie na webových stránkach</string>
+    <string name="systemSearchOnboardingFeatureThreeText">Odstraňuje údaje jediným kliknutím</string>
+    <string name="systemSearchOnboardingButtonMore">Zobraziť viac</string>
+    <string name="systemSearchOnboardingButtonLess">Skryť</string>
+    <string name="systemSearchOnboardingButtonOk">Mám to</string>
+
+    <!-- Dax Dialog -->
+    <string name="daxDialogHideButton">SKRYŤ</string>
+    <string name="daxDialogPhew">Uf!</string>
+    <string name="daxDialogNext">Ďalšie</string>
+    <string name="daxDialogHighFive">High Five!</string>
+    <string name="daxDialogGotIt">Mám to</string>
+    <string name="hideTipsTitle">Skryť zostávajúce tipy?</string>
+    <string name="hideTipsText">Je ich len niekoľko, snažili sme sa, aby mali informatívny charakter.</string>
+    <string name="hideTipsButton">Navždy skryť tipy</string>
+
+    <!-- New Onboarding Experience -->
+    <string name="onboardingWelcomeTitle">Vitajte v aplikácii DuckDuckGo!</string>
+    <string name="onboardingDaxText">Internet môže byť dosť nevyspytateľný.&lt;br/&gt;&lt;br/&gt;Nemajte žiadne obavy! Súkromné vyhľadávanie a prehliadanie je jednoduchšie, ako si myslíte.</string>
+    <string name="onboardingLetsDoItButton">Poďme na to!</string>
+    <string name="daxIntroCtaText">Nabudúce skúste navštíviť jeden z vašich obľúbených serverov! &lt;br/&gt;&lt;br/&gt;Zablokujeme sledovacie zariadenia, ktoré by vás mohli špehovať. V prípade potreby dokážeme tiež inovovať zabezpečenie vášho pripojenia. &#128274;</string>
+    <string name="daxEndCtaText">Hotovo! &lt;br/&gt;&lt;br/&gt;Pamätajte: zakaždým, keď prehľadávate v našej aplikácii, divnej reklame pristrihávate krídla. &#128077;</string>
+    <string name="daxSerpCtaText">Vaše vyhľadávanie v aplikácii DuckDuckGo je anonymné. Nikdy nebudeme uchovávať vašu históriu vyhľadávania. Nikdy. &#128588;</string>
+    <plurals name="daxTrackersBlockedCtaText">
+        <item quantity="one">&#160;a &lt;b&gt;%d ďalší&lt;/b&gt; sa vás tu pokúsil sledovať. &lt;br/&gt;&lt;br/&gt;Zablokovali sme ich!&lt;br/&gt;&lt;br/&gt; ☝️Skontrolujte si panel s URL adresou a zistite, kto sa vás snaží sledovať pri vašej návšteve novej stránky.️</item>
+        <item quantity="few">&#160;a &lt;b&gt;%d ďalších&lt;/b&gt; sa vás tu pokúsilo sledovať. &lt;br/&gt;&lt;br/&gt;Zablokovali sme ich!&lt;br/&gt;&lt;br/&gt; ☝️Skontrolujte si panel s URL adresou a zistite, kto sa vás snaží sledovať pri vašej návšteve novej stránky.️</item>
+        <item quantity="other">&#160;a &lt;b&gt;%d ďalší&lt;/b&gt; sa vás tu pokúsil sledovať. &lt;br/&gt;&lt;br/&gt;Zablokovali sme ich!&lt;br/&gt;&lt;br/&gt; ☝️Skontrolujte si panel s URL adresou a zistite, kto sa vás snaží sledovať pri vašej návšteve novej stránky.️</item>
+    </plurals>
+    <plurals name="daxTrackersBlockedCtaZeroText">
+        <item quantity="one">&#160;sa vás tu pokúsil sledovať. &lt;br/&gt;&lt;br/&gt;Zablokovali sme ho!&lt;br/&gt;&lt;br/&gt; ☝️Skontrolujte si panel s URL adresou a zistite, kto sa vás snaží sledovať pri vašej návšteve novej stránky.️</item>
+        <item quantity="few">&#160;sa vás tu pokúsilo sledovať. &lt;br/&gt;&lt;br/&gt;Zablokovali sme ho!&lt;br/&gt;&lt;br/&gt; ☝️Skontrolujte si panel s URL adresou a zistite, kto sa vás snaží sledovať pri vašej návšteve novej stránky.️</item>
+        <item quantity="other">&#160;sa vás tu pokúsil sledovať. &lt;br/&gt;&lt;br/&gt;Zablokovali sme ho!&lt;br/&gt;&lt;br/&gt; ☝️Skontrolujte si panel s URL adresou a zistite, kto sa vás snaží sledovať pri vašej návšteve novej stránky.️</item>
+    </plurals>
+    <string name="daxNonSerpCtaText">Počas toho, ako budeš ťukať a posúvať, zablokujem nepríjemné sledovacie zariadenia. &lt;br/&gt;&lt;br/&gt;Neprestávaj - pokračuj v prehľadávaní!</string>
+    <string name="daxMainNetworkOwnedCtaText">Hlavu hore! Vlastníkom %s je %s.Sledovatelia &lt;br/&gt;&lt;br/&gt; %s číhajú na %s najobľúbenejších weboch &#128561;, ale nemaj strach! &lt;br/&gt;&lt;br/&gt;Zablokujem %s, aby niekto pozoroval tvoje aktivity na týchto stránkach.</string>
+    <string name="daxMainNetworkCtaText">Hlavu hore! %s je hlavná sledovacia sieť.&lt;br/&gt;&lt;br/&gt; Ich sledovatelia číhajú na %s najobľúbenejších weboch &#128561;, ale nemaj strach! &lt;br/&gt;&lt;br/&gt;Zablokujem %s, aby niekto pozoroval tvoje aktivity na týchto stránkach.</string>
+
+    <!-- Download Confirmation -->
+    <string name="downloadConfirmationContinue">Ďalej</string>
+    <string name="downloadConfirmationSaveFileTitle">Ušetrite %1$s</string>
+    <string name="downloadConfirmationKeepBothFilesText">Nechať si oboje</string>
+    <string name="downloadConfirmationReplaceOldFileText">Vymeniť</string>
+    <string name="downloadConfirmationOpenFileText">Otvorené</string>
+    <string name="downloadConfirmationUnableToOpenFileText">Súbor sa nepodarilo otvoriť</string>
+    <string name="downloadConfirmationUnableToDeleteFileText">Starý súbor sa nepodarilo odstrániť</string>
+
+    <!-- Change Icon Activity -->
+    <string name="changeIconActivityTitle">Ikona aplikácie</string>
+    <string name="changeIconCtaLabel">Zmeniť ikonu aplikácie</string>
+    <string name="changeIconCtaAccept">Použiť</string>
+    <string name="changeIconCtaCancel">Zrušiť</string>
+    <string name="changeIconDialogTitle">Použiť novú ikonu?</string>
+    <string name="changeIconDialogMessage">Pri použití zmien sa aplikácia môže zavrieť. Po nadšení zo svojej novej peknej ikony sa vráťte späť.</string>
+
+    <!-- New dashboard / menu buttons -->
+    <string name="manageWhitelist">Nezabezpečené webové stránky</string>
+    <string name="reportBrokenSite">Nahlásiť nefunkčnú stránku</string>
+
+    <!-- Dialogs -->
+    <string name="dialogAddTitle">Pridať</string>
+    <string name="dialogEditTitle">Editovať</string>
+
+    <!-- Whitelist -->
+    <string name="whitelisetActivityTitle">Nezabezpečené webové stránky</string>
+    <string name="enablePrivacyProtection">Povoliť ochranu súkromia</string>
+    <string name="disablePrivacyProtection">Vypnúť ochranu súkromia</string>
+    <string name="whitelistEntryOverflowContentDescription">Viac možností pre nezabezpečené webové stránky %s</string>
+    <string name="whitelistEntryDeleteConfirmMessage">Naozaj chcete odstrániť &lt;b&gt;%s&lt;/b&gt; z nezabezpečených webových stránok?</string>
+    <string name="whitelistExplanation">Tieto webové stránky nebudú rozšírené o ochranu súkromia.</string>
+    <string name="whitelistNoEntries">Zatiaľ neexistujú žiadne nezabezpečené webové stránky</string>
+    <string name="whitelistDomainHint">www.example.com</string>
+    <string name="whitelistFormatError">Nepodarilo sa uložiť, zadajte doménu ako <b>example.com</b></string>
+
+    <!-- Settings -->
+    <string name="settingsPrivacyProtectionWhitelist">Nezabezpečené webové stránky</string>
+
+    <!-- Fireproof websites -->
+    <string name="fireproofWebsitesActivityTitle">Zabezpečené webové stránky</string>
+    <string name="settingsFireproofWebsites">Zabezpečené webové stránky</string>
+    <string name="fireproofWebsiteMenuTitleAdd">Zabezpečiť webovú stránku</string>
+    <string name="fireproofWebsiteSnackbarConfirmation">&lt;b&gt;%s&lt;/b&gt; je teraz zabezpečená! Viac informácií nájdete na stránke Nastavenia.</string>
+    <string name="fireproofWebsiteSnackbarAction">Vrátenie späť</string>
+    <string name="fireproofWebsiteDeleteConfirmMessage">Naozaj chcete odstrániť &lt;b&gt;%s&lt;/b&gt;?</string>
+    <string name="fireproofWebsiteEmptyListHint">Zatiaľ nie sú k dispozícii žiadne webové stránky</string>
+    <string name="fireproofWebsiteFeatureDescription">Webové stránky sa spoliehajú na súbory cookie, aby vás mohli prihlásiť. Keď na zabezpečíte web, cookies sa nevymažú a vy budete prihlásení, a to aj po použití tlačidla Fire.</string>
+    <string name="fireproofWebsiteOverflowContentDescription">Ďalšie možnosti pre zabezpečenú webovú stránku %s</string>
+</resources>
