@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ~ Copyright (c) 2022 DuckDuckGo
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<!-- smartling.entity_escaping = false -->
+<!-- smartling.instruction_attributes = instruction -->
+<resources>
+    <string name="autofillManagementScreenTitle">Pieteikšanās dati</string>
+
+    <string name="managementDisabledModeCta"><b>Iestati sadaļā Iestatījumi</b></string>
+    <string name="managementDisabledModeSubtitle">Lai aizsargātu jūsu pieteikšanās datus, ir nepieciešama ierīces bloķēšanas figūra, PIN kods vai biometriskā aizsardzība.</string>
+    <string name="managementDisabledModeTitle">Aizsargājiet savu ierīci, lai saglabātu pieteikšanās datus</string>
+
+    <string name="saveLoginDialogTitle">Saglabāt pieteikšanās datus?</string>
+    <string name="saveLoginMissingUsernameDialogTitle">Saglabāt paroli?</string>
+    <string name="saveLoginDialogButtonSave">Saglabāt pieteikšanās datus</string>
+    <string name="saveLoginMissingUsernameDialogButtonSave">Saglabāt paroli</string>
+    <string name="saveLoginDialogNotNow">Ne tagad</string>
+    <string name="saveLoginDialogOnboardingExplanationSubtitle">Pieteikšanās dati tiek droši saglabāti tikai šajā ierīcē, un tos var pārvaldīt no iestatījumu izvēlnes Pieteikšanās dati.</string>
+    <string name="saveLoginDialogFirstTimeOnboardingExplanationTitle">Vai vēlies, lai DuckDuckGo saglabātu tavus pieteikšanās datus?</string>
+    <string name="saveLoginDialogMoreOptionsButtonLabel">Citas iespējas</string>
+
+    <string name="useSavedLoginDialogTitle">Vai izmantot saglabātos pieteikšanās datus?</string>
+    <string name="useSavedLoginDialogMissingUsernameButtonText" instruction="Placeholder is the name of a website">Pieteikšanās %1$s</string>
+    <string name="useSavedLoginDialogMissingUsernameMissingDomainButtonText">Pieteikšanās vietnei</string>
+    <string name="useSavedLoginDialogGroupThisWebsite">No šīs vietnes</string>
+    <string name="useSavedLoginDialogFromDomainLabel" instruction="Placeholder is the URL of a website">No %1$s</string>
+
+    <string name="updateLoginDialogButtonUpdatePassword">Atjaunināt paroli</string>
+    <string name="updateLoginDialogButtonNotNow">Ne tagad</string>
+
+    <string name="updateLoginDialogTitleUpdateUsername">Atjaunināt lietotājvārdu?</string>
+    <string name="updateLoginDialogButtonUpdateUsername">Atjaunināt lietotājvārdu</string>
+
+    <string name="updateLoginDialogTitleLine" instruction="Placeholder is the user&apos;s username for this site">Atjaunināt paroli lietotājvārdam \n%1$s?</string>
+    <string name="updateLoginUpdatePasswordExplanation">DuckDuckGo atjauninās šos saglabātos pieteikšanās datus tavā ierīcē.</string>
+
+    <string name="autofillDialogCloseButtonContentDescription">Aizvērt automātiskās aizpildes dialoglodziņu</string>
+
+    <string name="credentialManagementEditLoginTitleHint">Pieteikšanās datu nosaukums</string>
+    <string name="credentialManagementEditUsernameHint">Lietotājvārds</string>
+    <string name="credentialManagementEditPasswordHint">Parole</string>
+    <string name="credentialManagementEditTitle">Rediģēt pieteikšanās datus</string>
+    <string name="credentialManagementEditWebsiteHint">Tīmekļa vietnes URL</string>
+    <string name="credentialManagementEditNotesHint">Piezīmes</string>
+    <string name="credentialManagementEditButtonDelete">Dzēst</string>
+    <string name="credentialManagementEditButtonSaveChanges">Saglabāt izmaiņas</string>
+    <string name="credentialManagementEditButtonCopyUsername">Kopēt lietotājvārdu</string>
+    <string name="credentialManagementEditButtonCopyPassword">Kopēt paroli</string>
+    <string name="credentialManagementEditLastUpdated" instruction="Placeholder is a date">Pieteikšanās dati pēdējo reizi atjaunināti %1$s</string>
+
+    <string name="credentialManagementAutofillToggleLabel">Saglabāt un automātiski aizpildīt pieteikšanās datus</string>
+    <string name="credentialManagementViewMenuEdit">Rediģēt</string>
+    <string name="credentialManagementViewMenuDelete">Dzēst</string>
+
+    <string name="credentialManagementSuggestionsLabel">Ieteikts</string>
+    <string name="credentialManagementNoLoginsSavedTitle">Nav saglabātu pieteikšanās datu</string>
+    <string name="credentialManagementNoLoginsSavedSubtitle">Pieteikšanās dati tiek droši glabāti tikai šajā ierīcē.</string>
+
+    <string name="autofillManagementAddLogin">Pievienot pieteikšanās datus</string>
+    <string name="autofillManagementSearchLogins">Meklēt pieteikšanās datus</string>
+    <string name="autofillManagementSearchClearDescription">Notīrīt meklēšanas ievadi</string>
+    <string name="autofillManagementNoSearchResults" instruction="Placeholder is the query the user has searched for. e.g., No results for &apos;kittens&apos;">Vaicājumam “%1$s” nav rezultātu</string>
+
+    <string name="autofillDeleteLoginDialogCancel">Atcelt</string>
+    <string name="autofillDeleteLoginDialogDelete">Dzēst</string>
+    <string name="autofillDeleteLoginDialogTitle">Vai tiešām vēlies dzēst šos pieteikšanās datus?</string>
+
+    <string name="autofillManagementUsernameCopied">Lietotājvārds nokopēts</string>
+    <string name="autofillManagementPasswordCopied">Parole nokopēta</string>
+
+</resources>
