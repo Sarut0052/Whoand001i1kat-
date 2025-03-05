@@ -1,0 +1,21 @@
+appId: com.duckduckgo.mobile.android
+tags:
+    - privacyTest
+---
+- launchApp:
+    clearState: true
+- runFlow: ../shared/onboarding.yaml
+- inputText: "https://privacy-test-pages.site/privacy-protections/query-parameters/"
+- pressKey: Enter
+- extendedWaitUntil:
+    visible:
+        text: ".*Got It.*"
+    timeout: 60000
+- assertVisible:
+    text: "Link with utm_source and 1 standard parameter"
+- tapOn:
+    text: "Link with utm_source and 1 standard parameter"
+- assertNotVisible:
+    text: "utm_source=something&q=other"
+- assertVisible:
+    text: "q=other"

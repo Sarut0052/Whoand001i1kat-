@@ -1,0 +1,19 @@
+appId: com.duckduckgo.mobile.android
+tags:
+    - privacyTest
+---
+- launchApp:
+    clearState: true
+- runFlow: ../shared/onboarding.yaml
+- inputText: "https://privacy-test-pages.site/privacy-protections/query-parameters/"
+- pressKey: Enter
+- extendedWaitUntil:
+      visible:
+          text: ".*Got It.*"
+      timeout: 60000
+- assertVisible:
+    text: "Link which should not be rewritten"
+- tapOn:
+    text: "Link which should not be rewritten"
+- assertVisible:
+    text: "q=something&id=1234"

@@ -1,0 +1,41 @@
+appId: com.duckduckgo.mobile.android
+tags:
+    - securityTest
+---
+- launchApp:
+    clearState: true
+- runFlow: ../shared/onboarding.yaml
+# Test 1
+- doubleTapOn:
+    id: "omnibarTextInput"
+- inputText: "https://privacy-test-pages.site/security/address-bar-spoofing/spoof-js-download-url.html"
+- pressKey: Enter
+- extendedWaitUntil:
+      visible:
+          text: "Got It"
+      timeout: 60000
+- tapOn: "Got It"
+- tapOn: "Start"
+# Download Acceptance Flow:
+- extendedWaitUntil:
+    visible: "Save to Downloads"
+    timeout: 10000
+- tapOn: "Save to Downloads"
+- copyTextFrom:
+    id: "omnibarTextInput"
+- assertTrue: ${maestro.copiedText == "Search or type URL"} # Downloads should occur in empty origin.
+- pressKey: Back
+- extendedWaitUntil:
+      visible:
+          text: "Start"
+      timeout: 60000
+# Download Cancel Flow:
+- tapOn: "Start"
+- extendedWaitUntil:
+    visible: "Cancel"  
+    timeout: 10000
+- tapOn: "Cancel"
+# Should redirect back to the last page.
+- copyTextFrom:
+    id: "omnibarTextInput"
+- assertTrue: ${maestro.copiedText.indexOf("https://staticcdn.duckduckgo.com") == -1} 
