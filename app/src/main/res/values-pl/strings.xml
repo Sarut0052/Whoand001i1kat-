@@ -1,0 +1,891 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ~ Copyright (c) 2022 DuckDuckGo
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<!-- smartling.entity_escaping = false -->
+<!-- smartling.instruction_attributes = instruction -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="appName" translatable="false">DuckDuckGo</string>
+    <string name="appDescription" translatable="false">DuckDuckGo</string>
+    <string name="duckDuckGoLogoDescription">Logo DuckDuckGo</string>
+    <string name="duckDuckGoPrivacySimplified">Prywatność — jeszcze prostsza</string>
+    <string name="yes">Tak</string>
+    <string name="no">Nie</string>
+    <string name="open">Otwórz</string>
+    <string name="cancel">Anuluj</string>
+    <string name="search">Szukaj</string>
+
+    <!-- Onboarding Activity -->
+    <string name="onboardingDefaultBrowserDescription">Zmień ustawienia, aby zawsze wyszukiwać i przeglądać strony za pośrednictwem DuckDuckGo.</string>
+    <string name="onboardingDefaultBrowserTitle">Ustaw DuckDuckGo jako domyślny</string>
+
+    <!-- Default Browser -->
+    <string name="cannotLaunchDefaultAppSettings">Nie mogę otworzyć domyślnego ekranu ustawień aplikacji</string>
+    <string name="settingsDefaultBrowserEnabled">Ustaw jako domyślną przeglądarkę</string>
+    <string name="defaultBrowserMaybeLater">Może później</string>
+    <string name="defaultBrowserLetsDoIt">Ustaw jako domyślną przeglądarkę</string>
+    <string name="defaultBrowserDescriptionNoDefault">Zawsze otwieraj linki ze spokojem.</string>
+    <string name="defaultBrowserInstructions">Wybierz DuckDuckGo i dotknij <font color="#678fff">Zawsze</font>.</string>
+
+    <!-- Browser Activity -->
+    <string name="browserPopupMenu">Menu przeglądarki</string>
+    <string name="refresh">Odśwież</string>
+    <string name="back">Wstecz</string>
+    <string name="forward">Dalej</string>
+
+    <string name="omnibarInputHint">Wyszukaj lub wpisz adres URL</string>
+    <string name="clearButtonContentDescription">Usuń treść wyszukiwania</string>
+    <string name="no_compatible_third_party_app_installed">Brak kompatybilnej aplikacji</string>
+    <string name="addBookmarkMenuTitle">Dodaj zakładkę</string>
+    <string name="editBookmarkMenuTitle">Edytuj zakładkę</string>
+    <string name="addFavoriteMenuTitle">Dodaj do Ulubionych</string>
+    <string name="removeFavoriteMenuTitle">Usuń ulubione</string>
+    <string name="favoriteAddedMessage">Dodano ulubione</string>
+    <string name="bookmarkAddedMessage">Dodano zakładkę</string>
+    <string name="requestDesktopSiteMenuTitle">Witryna w wersji komputerowej</string>
+    <string name="fireproofWebsiteMenuTitleRemove">Usuń zabezpieczenie</string>
+    <string name="requestMobileSiteMenuTitle">Witryna mobilna</string>
+    <string name="downloadsMenuTitle">Pobrane</string>
+    <string name="printMenuTitle">Drukuj stronę</string>
+    <string name="favoriteDeleteConfirmationMessage">Usunięto ulubione</string>
+    <string name="fireproofDeleteConfirmationMessage">Zabezpieczenie zostało usunięte</string>
+    <string name="privacyProtectionEnabledConfirmationMessage" instruction="Placeholder is a website">Ochrona prywatności włączona dla %1$s</string>
+    <string name="privacyProtectionDisabledConfirmationMessage" instruction="Placeholder is a website">Ochrona prywatności wyłączona dla %1$s</string>
+    <string name="undoSnackbarAction">Cofnij</string>
+
+    <!-- Downloading files -->
+    <string name="downloadImage">Pobierz obraz</string>
+    <string name="permissionRequiredToDownload">Pobieranie wymaga pozwolenia na zapisywanie</string>
+
+    <!-- Sharing options -->
+    <string name="options">Opcje</string>
+    <string name="shareLink">Udostępnij link</string>
+    <string name="shareMenuTitle">Udostępnij</string>
+    <string name="copyUrl">Skopiuj adres linku</string>
+
+    <!-- Find in page -->
+    <string name="findInPageMenuTitle">Znajdź na stronie</string>
+    <string name="nextSearchTermDescription">Znajdź następny element</string>
+    <string name="previousSearchTermDescription">Znajdź poprzedni element</string>
+    <string name="closeFindInPageButtonDescription">Zamknij widok wyszukiwania na stronie</string>
+    <string name="findInPageHint">Znajdź na stronie</string>
+    <string name="findInPageMatches" translatable="false">%1$d/%2$d</string>
+
+    <!-- AutoComplete Suggestions -->
+    <string name="editQueryBeforeSubmitting">Edytuj zapytanie przed wyszukiwaniem</string>
+    <string name="settingsAutocompleteEnabled">Pokaż sugestie autouzupełniania</string>
+
+    <!-- Opening external apps -->
+    <string name="openExternalApp">Otwórz zewnętrzną aplikację</string>
+    <string name="launchingExternalApp">Otwórz w innej aplikacji</string>
+    <string name="confirmOpenExternalApp">Czy chcesz wyjść z DuckDuckGo, aby wyświetlić tę treść?</string>
+    <string name="unableToOpenLink">Nie można otworzyć linku tego typu</string>
+
+    <!-- Tabs -->
+    <string name="homeTab" translatable="false">DuckDuckGo</string>
+    <string name="tabActivityTitle">Karty</string>
+    <string name="tabsMenuItem">Karty</string>
+    <string name="newTabMenuItem">Nowa karta</string>
+    <string name="openInNewTab">Otwórz w nowej karcie</string>
+    <string name="openInNewBackgroundTab">Otwórz w karcie w tle</string>
+    <string name="openImageInNewTab">Otwórz obraz w karcie w tle</string>
+    <string name="faviconContentDescription">Favicon</string>
+    <string name="closeContentDescription">Zamknij</string>
+    <string name="closeAllTabsMenuItem">Zamknij wszystkie karty</string>
+    <string name="closeTab">Zamknij kartę</string>
+    <string name="tabClosed">Karta zamknięta</string>
+    <string name="tabClosedUndo">Cofnij</string>
+    <string name="downloadsMenuItemTitle">Pobrane</string>
+
+    <!-- Fire -->
+    <string name="fireMenu">Wyczyść dane</string>
+    <string name="fireClearAll">Wyczyść wszystkie karty i dane</string>
+    <string name="fireCancel">Anuluj</string>
+    <string name="fireDataCleared">Dane zostały usunięte</string>
+
+    <!-- Settings Activity -->
+    <string name="settingsActivityTitle">Ustawienia</string>
+    <string name="settingsMenuItemTitle">Ustawienia</string>
+    <string name="settingsHeadingPrivacy">Prywatność</string>
+    <string name="settingsHeadingAppearance">Wygląd</string>
+    <string name="settingsHeadingCustomize">Spersonalizuj</string>
+    <string name="settingsHeadingAbout">Informacje</string>
+    <string name="settingsAboutDuckduckgo">O DuckDuckGo</string>
+    <string name="settingsVersion">Wersja</string>
+    <string name="leaveFeedback">Podziel się opinią</string>
+    <string name="settingsEmailProtectionTitle">Ochrona poczty e-mail</string>
+    <string name="settingsEmailProtectionSubtitle">Zablokuj skrypty śledzące pocztę e-mail i ukryj swój adres</string>
+    <string name="settingsHeadingMore">Więcej możliwości DuckDuckGo</string>
+    <string name="settingsLightTheme">Jasny</string>
+    <string name="settingsTheme">Motyw</string>
+    <string name="settingsDarkTheme">Ciemny</string>
+    <string name="settingsSystemTheme">Domyślne ustawienie systemowe</string>
+    <string name="settingsThemeDialogSave">Ustaw motyw</string>
+    <string name="settingsTitleAppLinks">Otwieraj łącza w aplikacjach</string>
+    <string name="settingsTitleAppLinksDialog">Otwieraj łącza w aplikacjach</string>
+    <string name="settingsAppLinksAskEveryTime">Pytaj za każdym razem</string>
+    <string name="settingsAppLinksAlways">Zawsze</string>
+    <string name="settingsAppLinksNever">Nigdy</string>
+    <string name="settingsTitleNotifications">Powiadomienia</string>
+    <string name="settingsSubtitleNotificationsDisabled">Wyłączone</string>
+    <string name="settingsSubtitleNotificationsEnabled">Włączone</string>
+    <string name="settingsDefaultBrowserTitle">Domyślna przeglądarka</string>
+    <string name="settingsDefaultBrowserSetDescription">DuckDuckGo to Twoja domyślna przeglądarka</string>
+    <string name="settingsDefaultBrowserNotSetDescription">Ustaw DuckDuckGo jako domyślną przeglądarkę.</string>
+    <string name="settingsPrivateSearchTitle">Prywatne Wyszukiwanie</string>
+    <string name="settingsPrivateSearchDescription">Domyślnie włączone</string>
+    <string name="settingsWebTrackingProtectionTitle">Ochrona przed śledzeniem w sieci</string>
+    <string name="settingsWebTrackingProtectionDescription">Domyślnie włączone</string>
+    <string name="settingsHeadingSettings">Ustawienia</string>
+    <string name="settingsPermissionsSetting">Uprawnienia</string>
+    <string name="settingsSyncSetting">Synchronizacja i kopia zapasowa</string>
+    <string name="settingsFireButton">Przycisk zabezpieczenia</string>
+
+    <!-- Private Search -->
+    <string name="privateSearchActivityTitle">Prywatne Wyszukiwanie</string>
+    <string name="privateSearchTitle">Funkcja Private Search jest włączona</string>
+    <string name="privateSearchDescription">DuckDuckGo Private Search to domyślna wyszukiwarka, dzięki której możesz wyszukiwać treści w sieci, unikając śledzenia.</string>
+    <string name="privateSearchHeadingSearchSettings">Ustawienia wyszukiwania</string>
+    <string name="privateSearchAutocompleteToggle">Pokaż sugestie autouzupełniania</string>
+    <string name="privateSearchMoreSearchSettingsPrimaryText">Więcej ustawień wyszukiwania</string>
+    <string name="privateSearchMoreSearchSettingsSecondaryText">Dostosuj język oraz region wyszukiwania i nie tylko</string>
+    <string name="privateSearchMoreSearchSettingsTitle">Więcej ustawień wyszukiwania</string>
+
+    <!-- Web Tracking Protection -->
+    <string name="webTrackingProtectionActivityTitle">Ochrona przed śledzeniem w sieci</string>
+    <string name="webTrackingProtectionLearnMoreTitle">Ochrona przed śledzeniem w sieci</string>
+    <string name="webTrackingProtectionTitle">Ochrona przed śledzeniem w sieci jest włączona</string>
+    <string name="webTrackingProtectionDescription"><![CDATA[DuckDuckGo nigdy Cię nie śledzi. Ponadto staramy się jak najlepiej chronić Twoją prywatność. Ciągle tworzymy i udoskonalamy zabezpieczenia, aby dostosować się do najnowszych sposobów śledzenia i oferować liczne zabezpieczenia, których inne przeglądarki nie oferują domyślnie. <u><a href=\"\">Dowiedz się więcej</a><u/>]]></string>
+
+    <!-- Cookie Pop-Up Protection -->
+    <string name="cookiePopupProtectionTitle">Ochrona przed wyskakującymi okienkami dotyczącymi plików cookie</string>
+    <string name="cookiePopupProtectionDescription">Pozbądź się tych wyskakujących okienek i w minimalnym stopniu korzystaj z plików cookie</string>
+    <string name="cookiePopupProtectionEnabled">Włączone</string>
+
+    <!-- Fire Button -->
+    <string name="fireButtonActivityTitle">Przycisk zabezpieczenia</string>
+
+    <!-- Permissions -->
+    <string name="permissionsActivityTitle">Uprawnienia</string>
+
+    <!-- Appearance -->
+    <string name="appearanceActivityTitle">Wygląd</string>
+
+    <!-- Settings - Automatically clearing data -->
+    <string name="settingsAutomaticallyClearingDialogSave">Zapisz</string>
+
+    <string name="settingsAutomaticallyClearWhat">Usuwaj automatycznie…</string>
+    <string name="settingsAutomaticallyClearWhatDialogTitle">Usuwaj automatycznie…</string>
+    <string name="settingsAutomaticallyClearWhatOptionNone">Brak</string>
+    <string name="settingsAutomaticallyClearWhatOptionTabs">Karty</string>
+    <string name="settingsAutomaticallyClearWhatOptionTabsAndData">Karty i dane</string>
+
+    <string name="settingsAutomaticallyClearWhen">Usuń w terminie…</string>
+    <string name="settingsAutomaticallyClearWhenDialogTitle">Usuń w terminie…</string>
+    <string name="settingsAutomaticallyClearWhenAppExitOnly">Wyłącznie zamknięcie aplikacji</string>
+    <string name="settingsAutomaticallyClearWhenAppExit5Seconds">Zamknięcie aplikacji, brak aktywności przez 5 sekund</string>
+    <string name="settingsAutomaticallyClearWhenAppExit5Minutes">Zamknięcie aplikacji, brak aktywności przez 5 minut</string>
+    <string name="settingsAutomaticallyClearWhenAppExit15Minutes">Zamknięcie aplikacji, brak aktywności przez 15 minut</string>
+    <string name="settingsAutomaticallyClearWhenAppExit30Minutes">Zamknięcie aplikacji, brak aktywności przez 30 minut</string>
+    <string name="settingsAutomaticallyClearWhenAppExit60Minutes">Zamknięcie aplikacji, nieaktywna przez 1 godzinę</string>
+
+    <!-- About Activity -->
+    <string name="aboutActivityTitle">O DuckDuckGo</string>
+    <string name="aboutHeader">Witaj po Kaczej Stronie Mocy!</string>
+    <string name="aboutDescription">DuckDuckGo to założona w 2008 roku niezależna firma zajmująca się prywatnością w Internecie dla osób, które mają dosyć śledzenia online i poszukują łatwego w obsłudze rozwiązania. Jesteśmy dowodem na to, że możesz uzyskać prawdziwą ochronę prywatności online bez kompromisów.\n\nWszechstronna przeglądarka DuckDuckGo jest wyposażona w funkcje, których potrzebujesz, takie jak zakładki, karty, hasła i inne, a także <annotation type="privacy_protection_link">kilkanaście zaawansowanych mechanizmów ochrony prywatności</annotation>, które nie są domyślnie oferowane w większości popularnych przeglądarek. Ten wyjątkowo zaawansowany zestaw mechanizmów ochrony prywatności pomaga chronić działania w Internecie, od wyszukiwania po przeglądanie, obsługę wiadomości e-mail i nie tylko.\n\nDo korzystania z mechanizmów ochrony prywatności nie jest wymagana znajomość szczegółów technicznych ani skomplikowane ustawienia. Aby uzyskać ochronę prywatności, wystarczy ustawić na wszystkich urządzeniach domyślną przeglądarkę DuckDuckGo.\n\nJeśli interesują Cię szczegóły techniczne, więcej informacji o działaniu mechanizmów ochrony prywatności DuckDuckGo można znaleźć na <annotation type="learn_more_link">stronach pomocy</annotation></string>
+    <string name="no_suggestions">Brak sugestii</string>
+
+    <!-- Broken Site Activity -->
+    <string name="brokenSiteReportBrokenSiteMenuItem">Zgłoś uszkodzoną witrynę</string>
+    <string name="brokenSiteHeading">Zgłoś uszkodzoną witrynę</string>
+    <string name="brokenSiteSubmitted">Dziękujemy! Informacje zostały przekazane.</string>
+    <string name="brokenSitesCategoriesTitle">Opisz, co się stało</string>
+    <string name="brokenSitesCategoriesHint">Opisz, co się stało</string>
+    <string name="brokenSiteSubmitButton">Wyślij raport</string>
+    <string name="brokenSiteDescription">Przesłanie anonimowego raportu o uszkodzonej witrynie pomaga nam ulepszać aplikację.</string>
+
+    <string name="brokenSiteCategoryBlocked">Witryna zablokowana lub nie została załadowana</string>
+    <string name="brokenSiteCategoryLayout">Uszkodzony układ witryny</string>
+    <string name="brokenSiteCategoryEmptySpaces">Witryna zawiera duże puste przestrzenie</string>
+    <string name="brokenSiteCategoryShopping">Nie mogę zapłacić, finalizować ani zrobić zakupów</string>
+    <string name="brokenSiteCategoryPaywall">Witryna poprosiła mnie o wyłączenie blokady reklam</string>
+    <string name="brokenSiteCategoryComments">Komentarze, recenzje lub czaty nie zostały załadowane</string>
+    <string name="brokenSiteCategoryVideos">Film nie został odtworzony lub załadowany</string>
+    <string name="brokenSiteCategoryLogin">Nie mogę się zalogować/zarejestrować</string>
+    <string name="brokenSiteCategoryOther">Coś innego</string>
+    <string name="brokenSiteDescriptionTextInputHint">Udostępnij więcej szczegółów (opcjonalnie)</string>
+    <string name="brokenSiteDescriptionCaption">Co się stało? Co powinno się wydarzyć? Czy wyłączenie zabezpieczeń pomaga?</string>
+
+    <string name="brokenSiteProtectionsOn">Zabezpieczenia są <b>WŁĄCZONE</b> dla tej witryny</string>
+    <string name="brokenSiteProtectionsOff">Zabezpieczenia są <b>WYŁĄCZONE</b> dla tej witryny</string>
+    <string name="brokenSiteProtectionsOnBannerMessage">WYŁĄCZENIE zabezpieczeń może pomóc.</string>
+    <string name="brokenSiteProtectionsOffByRemoteConfigBannerMessage">Tymczasowo wyłączyliśmy ochronę prywatności, ponieważ wygląda na to, że zniekształca tę witrynę.</string>
+
+    <!-- Bookmarks Activity -->
+    <string name="bookmarksMenuTitle">Zakładki</string>
+    <string name="bookmarksActivityTitle">Zakładki</string>
+    <string name="noBookmarks">Nie dodano jeszcze żadnych zakładek</string>
+    <string name="bookmarkOverflowContentDescription" instruction="Placeholder is the title of the bookmark">Więcej opcji dla zakładki %1$s</string>
+    <string name="bookmarkDeleteConfirmationMessage" instruction="Placeholder is the title of the bookmark">Usunięto &lt;b&gt;%1$s&lt;/b&gt;</string>
+    <string name="exportBookmarksMenu">Eksport</string>
+    <string name="exportBookmarksEmpty">Nie masz zakładek, nic nie zostanie wyeksportowane</string>
+    <string name="exportBookmarksError">Nie udało się wyeksportować żadnych zakładek, coś poszło nie tak</string>
+    <string name="exportBookmarksSuccess">Wszystkie zakładki zostały pomyślnie wyeksportowane</string>
+    <string name="importBookmarksMenu">Import</string>
+    <string name="importBookmarksFileTitle">Wybierz plik z zakładkami do zaimportowania</string>
+    <string name="importBookmarksError">Nie udało się zaimportować żadnych zakładek, coś poszło nie tak</string>
+    <string name="importBookmarksEmpty">Plik nie zawiera zakładek do zaimportowania</string>
+    <string name="importBookmarksSuccess" instruction="Placeholder is a number">Pomyślnie zaimportowano zakładki (%1$d)</string>
+    <string name="savedSiteDialogTitleHint">Tytuł</string>
+    <string name="savedSiteDialogUrlHint">Adres URL</string>
+    <string name="savedSiteDialogTitleEdit">Edytuj</string>
+    <string name="bookmarksSectionTitle">Zakładki</string>
+    <string name="favoritesSectionTitle">Ulubione</string>
+    <string name="bookmarksEmptyHint">Nie dodano jeszcze żadnych zakładek</string>
+    <string name="favoritesEmptyHint">Nie dodano jeszcze ulubionych</string>
+
+    <!-- Dialogs -->
+    <string name="dialogConfirmTitle">Potwierdź</string>
+    <string name="dialogSave">Zapisz</string>
+    <string name="delete">Usuń</string>
+    <string name="edit">Edytuj</string>
+    <string name="remove">Usuń</string>
+    <string name="removeAll">Usuń wszystko</string>
+
+    <!-- Widget -->
+    <string name="searchWidgetTextHint">Szukaj w DuckDuckGo</string>
+
+    <!-- Favorites widget -->
+    <string name="addFavoriteMenuTitleHighlighted">👋 Dodaj do Ulubionych</string>
+    <string name="widgetConfigurationTitleText">Wybierz motyw</string>
+    <string name="widgetConfigurationSystemThemeOption">Domyślne ustawienie systemowe</string>
+    <string name="widgetConfigurationLightThemeOption">Jasny</string>
+    <string name="widgetConfigurationDarkThemeOption">Ciemny</string>
+    <string name="widgetConfigurationAddWidgetOption">Dodaj widżet</string>
+    <string name="searchWidgetEmtpyFavoritesHint">Nie dodano jeszcze ulubionych</string>
+    <string name="searchWidgetEmtpyFavoritesCta">Dodaj do Ulubionych</string>
+    <string name="daxFavoritesOnboardingCtaText"><![CDATA[Odwiedź swoje ulubione strony w mgnieniu oka!Przejdź do swojej ulubionej witryny. Następnie dotknij ikony „ ⠇” i wybierz Dodaj do ulubionych.]]></string>
+    <string name="daxFavoritesOnboardingCtaContentDescription">Odwiedź swoje ulubione strony w mgnieniu oka! Przejdź do swojej ulubionej witryny. Następnie dotknij ikony menu przeglądarki i wybierz Dodaj do ulubionych.</string>
+    <string name="widgetConfigurationActivityTitle">Konfiguracja widżetu</string>
+    <string name="favoritesWidgetLabel">Ulubione</string>
+    <string name="searchWidgetLabel">Szukaj</string>
+
+    <!-- Home Screen Shortcuts -->
+    <string name="addToHome">Dodaj do ekranu głównego</string>
+    <string name="shortcutAddedText" instruction="Placeholder is the name of a website">Sukces! %1$s został dodany do Twojego ekranu głównego.</string>
+
+    <!-- User Survey -->
+    <string name="surveyCtaTitle">Pomóż nam usprawnić aplikację!</string>
+    <string name="surveyCtaDescription">Weź udział w krótkiej ankiecie i podziel się opinią.</string>
+    <string name="surveyCtaLaunchButton">Weź udział w ankiecie</string>
+    <string name="surveyCtaDismissButton">Nie, dziękuję</string>
+    <string name="surveyActivityTitle">Ankieta użytkownika</string>
+    <string name="surveyTitle">Ankieta DuckFuckGo</string>
+    <string name="surveyDismissContentDescription">Zignoruj ankietę</string>
+    <string name="surveyLoadingErrorTitle">O nie!</string>
+    <string name="surveyLoadingErrorText">Nasza ankieta nie wczytuje się.\nSpróbuj ponownie później.</string>
+
+    <!-- Add widget -->
+    <string name="addWidgetCtaTitle">Wypróbuj widżet naszej wyszukiwarki!</string>
+    <string name="addWidgetCtaDescription">Dodaj widżet naszej wyszukiwarki do ekranu głównego, aby mieć do niej szybki i łatwy dostęp.</string>
+    <string name="addWidgetCtaAutoLaunchButton">Dodaj widżet</string>
+    <string name="addWidgetCtaInstructionsLaunchButton">Pokaż mi</string>
+    <string name="addWidgetCtaDismissButton">Odrzuć</string>
+    <string name="addWidgetInstructionsActivityTitle">Dodaj widżet</string>
+    <string name="addWidgetInstruction1Label">1</string>
+    <string name="addWidgetInstruction1">Przyciśnij i przytrzymaj ekran główny, a następnie otwórz menu z widżetami.</string>
+    <string name="addWidgetInstruction2Label">2</string>
+    <string name="addWidgetInstruction2">Znajdź widżet DuckDuckGo.</string>
+    <string name="addWidgetInstruction3Label">3</string>
+    <string name="addWidgetInstruction3">Przeciągnij widżet na swój ekran główny.</string>
+    <string name="addWidgetInstructionsButtonGoHome">Przejdź do ekranu głównego</string>
+    <string name="addWidgetInstructionsButtonClose">Zamknij</string>
+
+    <!-- App Enjoyment / Rating / Feedback -->
+    <string name="appEnjoymentDialogTitle">Podoba Ci się DuckDuckGo?</string>
+    <string name="appEnjoymentDialogMessage">Chcielibyśmy poznać Twoją opinię.</string>
+    <string name="appEnjoymentDialogPositiveButton">Podoba mi się</string>
+    <string name="appEnjoymentDialogNegativeButton">Wymaga dopracowania</string>
+
+    <string name="rateAppDialogTitle">Oceń aplikację</string>
+    <string name="rateAppDialogMessage">Twoja opinia ma znaczenie. Podziel się swoimi wrażeniami – napisz recenzję.</string>
+    <string name="rateAppDialogPositiveButton">Oceń aplikację</string>
+    <string name="rateAppDialogNegativeButton" translatable="false">@string/noThanks</string>
+
+    <string name="giveFeedbackDialogTitle">Przykro nam z tego powodu</string>
+    <string name="giveFeedbackDialogMessage">Powiedz nam, jak możemy poprawić dla Ciebie aplikację.</string>
+    <string name="giveFeedbackDialogPositiveButton">Podziel się opinią</string>
+    <string name="giveFeedbackDialogNegativeButton" translatable="false">@string/noThanks</string>
+
+    <string name="noThanks">Nie, dziękuję</string>
+
+    <!-- Notification Channel Names -->
+    <string name="notificationChannelTutorials">Samouczki</string>
+
+    <!-- Clear Notification -->
+    <string name="clearNotificationTitle">Kasowanie danych jest przełączone na tryb ręczny</string>
+    <string name="clearNotificationDescription">Ustaw DuckDuckGo tak, by dane dotyczące przeglądania były automatycznie usuwane po każdej sesji.</string>
+
+    <!-- Privacy Protection Notification -->
+    <string name="privacyProtectionNotificationDefaultTitle">Chronimy Twoją prywatność</string>
+    <string name="privacyProtectionNotificationReportTitle">Twój raport na temat prywatności</string>
+    <string name="privacyProtectionNotificationDefaultDescription">Aplikacja DuckDuckGo chroni Twoje dane, blokując skrypty śledzące i szyfrując połączenia.</string>
+    <string name="privacyProtectionNotificationUpgadeDescription" instruction="Placeholder is a the number of connections we have protected">Zapewniłeś(-aś) swoim danym ochronę, zabezpieczając niezaszyfrowane połączenia (%1$d) dzięki DuckDuckGo.</string>
+    <string name="privacyProtectionNotificationTrackerDescription" instruction="Placeholder is the numer of trackers blocked">Zapewniłeś(-aś) swoim danym ochronę, blokując skrypty śledzące (%1$d) dzięki DuckDuckGo.</string>
+    <string name="privacyProtectionNotificationBothDescription" instruction="%1$d is the number of trackers blocked and %2$d is the number of unencrypted connections">Zapewniłeś(-aś) swoim danym ochronę, blokując skrypty śledzące (%1$d) zabezpieczając niezaszyfrowane połączenia (%2$d) dzięki DuckDuckGo.</string>
+    <string name="privacyProtectionNotificationLaunchButton">Powróć do przeglądania</string>
+
+    <!-- Authentication -->
+    <string name="authenticationDialogTitle">Zaloguj się</string>
+    <string name="authenticationDialogMessage" instruction="Placeholder is the name of a website">%1$s wymaga nazwy użytkownika i hasła.</string>
+    <string name="authenticationDialogPositiveButton">Zaloguj się</string>
+    <string name="authenticationDialogNegativeButton">Anuluj</string>
+    <string name="authenticationDialogUsernameHint">Nazwa użytkownika</string>
+    <string name="authenticationDialogPasswordHint">Hasło</string>
+
+    <!-- User-facing label for when a user selects text and might want to search for that text -->
+    <string name="systemTextSearchMessage">Szukaj w DuckDuckGo</string>
+
+    <!-- App feedback disambiguation -->
+    <string name="feedbackActivityTitle">Podziel się opinią</string>
+    <string name="missingBrowserFeaturesTitleLong">Brakuje funkcji przeglądarki lub nie działają one poprawnie</string>
+    <string name="missingBrowserFeaturesTitleShort">Problemy funkcji przeglądarki</string>
+    <string name="missingBrowserFeaturesSubtitle">Jaką funkcję przeglądania stron powinniśmy dodać lub usprawnić?</string>
+    <string name="missingBrowserFeatureSubReasonNavigation">Przejście do przodu, wstecz i/lub odświeżenie</string>
+    <string name="missingBrowserFeatureSubReasonTabManagement">Tworzenie kart i zarządzanie nimi</string>
+    <string name="missingBrowserFeatureSubReasonAdPopups">Blokowanie reklam i wyskakujących okienek</string>
+    <string name="missingBrowserFeatureSubReasonVideos">Oglądanie filmów</string>
+    <string name="missingBrowserFeatureSubReasonImages">Obsługa obrazów</string>
+    <string name="missingBrowserFeatureSubReasonBookmarks">Tworzenie zakładek i zarządzanie nimi</string>
+    <string name="missingBrowserFeatureSubReasonOther">Żadne z powyższych</string>
+
+    <string name="websiteNotLoadingTitleLong">Problemy z wczytywaniem stron</string>
+    <string name="websiteNotLoadingTitleShort">Problemy z wczytywaniem stron</string>
+    <string name="websiteNotLoadingSubtitle">Która witryna nie działa poprawnie?</string>
+
+    <string name="searchNotGoodEnoughTitleLong">Funkcja wyszukiwania DuckDuckGo nie jest wystarczająco dobra</string>
+    <string name="searchNotGoodEnoughTitleShort">Problemy wyszukiwania za pośrednictwem DuckDuckGo</string>
+    <string name="searchNotGoodEnoughSubtitle">Jaką funkcję wyszukiwania powinniśmy dodać lub usprawnić?</string>
+    <string name="searchNotGoodEnoughSubReasonTechnicalSearches">Wyszukiwanie techniczne/programistyczne</string>
+    <string name="searchNotGoodEnoughSubReasonGoogleLayout">Układ graficzny powinien być zbliżony do Google</string>
+    <string name="searchNotGoodEnoughSubReasonFasterLoadTimes">Szybszy czas wczytywania</string>
+    <string name="searchNotGoodEnoughSubReasonSpecificLanguage">Wyszukiwanie w konkretnym języku bądź regionie</string>
+    <string name="searchNotGoodEnoughSubReasonBetterAutocomplete">Lepsza funkcja autouzupełniania</string>
+    <string name="searchNotGoodEnoughSubReasonOther">Żadne z powyższych</string>
+
+    <string name="needMoreCustomizationTitleLong">Liczba możliwości spersonalizowania aplikacji jest niewystarczająca</string>
+    <string name="needMoreCustomizationTitleShort">Problemy z personalizacją</string>
+    <string name="needMoreCustomizationSubtitle">Jaką opcję personalizacji powinniśmy dodać lub usprawnić?</string>
+    <string name="needMoreCustomizationSubReasonHomeScreenConfiguration">Konfiguracja ekranu głównego</string>
+    <string name="needMoreCustomizationSubReasonTabDisplay">Sposób wyświetlania kart</string>
+    <string name="needMoreCustomizationSubReasonAppLooks">Wygląd aplikacji</string>
+    <string name="needMoreCustomizationSubReasonWhichDataIsCleared">Rodzaje usuwanych danych</string>
+    <string name="needMoreCustomizationSubReasonWhenDataIsCleared">Czas usuwania danych</string>
+    <string name="needMoreCustomizationSubReasonBookmarksDisplay">Sposób wyświetlania zakładek</string>
+    <string name="needMoreCustomizationSubReasonOther">Żadne z powyższych</string>
+
+    <string name="appIsSlowOrBuggyTitleLong">Aplikacja działa wolno, zawiera błędy lub przestaje działać</string>
+    <string name="appIsSlowOrBuggyTitleShort">Problemy dotyczące poprawnego działania</string>
+    <string name="appIsSlowOrBuggySubtitle">Jakie problemy napotkałeś(-aś)?</string>
+    <string name="appIsSlowOrBuggySubReasonSlowResults">Strony lub wyniki wyszukiwania wczytują się powoli</string>
+    <string name="appIsSlowOrBuggySubReasonAppCrashesOrFreezes">Aplikacja przestaje działać lub zawiesza się</string>
+    <string name="appIsSlowOrBuggySubReasonMediaPlayback">Błędy podczas odtwarzania filmów i mediów</string>
+    <string name="appIsSlowOrBuggySubReasonOther">Żadne z powyższych</string>
+
+    <string name="otherMainReasonTitleLong">Żadne z powyższych</string>
+    <string name="otherMainReasonTitleShort">Inne problemy</string>
+
+    <string name="openEndedInputHint">Podaj jak najdokładniejsze informacje</string>
+    <string name="submitFeedback">Wyślij</string>
+
+    <string name="tellUsHowToImprove">Powiedz nam, co możemy poprawić.</string>
+    <string name="thanksForTheFeedback">Dzięki za opinię!</string>
+    <string name="feedbackNegativeMainReasonPageSubtitle">Co najbardziej przyprawia Cię o frustrację?</string>
+    <string name="feedbackNegativeMainReasonPageTitle">Przykro nam z tego powodu</string>
+    <string name="feedbackShareDetails">Przekaż informacje</string>
+    <string name="sharePositiveFeedbackWithTheTeam">Czy chciał(a)byś przekazać naszemu zespołowi jakieś informacje?</string>
+    <string name="whatHaveYouBeenEnjoying">Co Ci się podoba?</string>
+    <string name="awesomeToHear">Świetnie!</string>
+    <string name="shareTheLoveWithARating">Podziel się swoimi wrażeniami, oceniając nas w Play Store.</string>
+    <string name="rateTheApp">Oceń aplikację</string>
+    <string name="declineFurtherFeedback">Nie, dziękuję, skończyłem(-am)</string>
+    <string name="whichBrokenSites">Gdzie dostrzegasz te problemy?</string>
+    <string name="whichBrokenSitesHint">Z jaką stroną związane są problemy?</string>
+    <string name="feedbackSpecificAsPossible">Podaj jak najdokładniejsze informacje</string>
+    <string name="feedbackInitialDisambiguationTitle">Zaczynajmy!</string>
+    <string name="feedbackInitialDisambiguationSubtitle">Do jakiej kategorii zaliczysz swoją opinię?</string>
+    <string name="feedbackInitialDisambiguationHappyButtonContentDescription">Przycisk pozytywnej opinii</string>
+    <string name="feedbackInitialDisambiguationSadButtonContentDescription">Przycisk negatywnej opinii</string>
+    <string name="feedbackIsImportantToUs">Twoja anonimowa opinia ma dla nas ogromne znaczenie.</string>
+
+    <!-- Webview Recovery -->
+    <string name="crashedWebViewErrorMessage">"Nie można wyświetlić strony internetowej."</string>
+    <string name="crashedWebViewErrorAction">"Załaduj ponownie"</string>
+
+    <!-- System Search-->
+    <string name="systemSearchDeviceAppLabel">Z tego urządzenia</string>
+    <string name="systemSearchAppNotFound">Nie można znaleźć aplikacji</string>
+    <string name="systemSearchOnboardingText">Dziękujemy za wybranie DuckDuckGo!\nTeraz, gdy korzystasz z naszej wyszukiwarki lub aplikacji, Twoje wyszukiwania są chronione.</string>
+    <string name="systemSearchOnboardingFeaturesIntroText">Ponadto aplikacja DuckDuckGo:</string>
+    <string name="systemSearchOnboardingFeatureOneText">Blokuje niebezpieczne skrypty śledzące.</string>
+    <string name="systemSearchOnboardingFeatureTwoText">Wymusza szyfrowanie na stronach internetowych.</string>
+    <string name="systemSearchOnboardingFeatureThreeText">Usuwa dane za jednym dotknięciem.</string>
+    <string name="systemSearchOnboardingButtonMore">Pokaż więcej</string>
+    <string name="systemSearchOnboardingButtonLess">Ukryj</string>
+    <string name="systemSearchOnboardingButtonOk">Rozumiem</string>
+
+    <!-- Dax Dialog -->
+    <string name="daxDialogHideButton">Ukryj</string>
+    <string name="daxDialogPhew">Uff!</string>
+    <string name="daxDialogNext">Dalej</string>
+    <string name="daxDialogHighFive">Piątka!</string>
+    <string name="daxDialogGotIt">Rozumiem</string>
+    <string name="hideTipsTitle">Ukryć pozostałe wskazówki?</string>
+    <string name="hideTipsText">Jest ich tylko kilka i staraliśmy się, aby były pouczające.</string>
+    <string name="hideTipsButton">Ukryj wskazówki na zawsze</string>
+
+    <!-- AppTP Retention Experiment Dax Dialog -->
+    <string name="daxDialogAppTpRetentionText"><![CDATA[Teraz blokujesz mechanizmy śledzące w Internecie 🎉<br/><br/>Mogę też blokować skrypty śledzące ukryte w innych aplikacjach, nawet gdy nie używasz telefonu.]]></string>
+    <string name="daxDialogAppTpRetentionPrimaryButtonText">Włącz ochronę przed śledzeniem przez aplikacje</string>
+    <string name="daxDialogAppTpRetentionSecondaryButtonText">Nie teraz</string>
+
+    <!-- New Onboarding Experience -->
+    <string name="onboardingWelcomeTitle">"Witamy w DuckDuckGo!"</string>
+    <string name="onboardingDaxText"><![CDATA[Internet może być trochę nieprzyjemny.<br/><br/>Bez obaw! Prywatne wyszukiwanie i przeglądanie jest łatwiejsze, niż myślisz.]]></string>
+    <string name="onboardingLetsDoItButton">Zróbmy to!</string>
+    <string name="daxIntroCtaText"><![CDATA[Spróbuj teraz odwiedzić jedną z Twoich ulubionych witryn!<br/><br/>Zablokuję skrypty śledzące, aby nie mogły Cię szpiegować. Jeśli to możliwe, poprawię również bezpieczeństwo połączenia. 🔒]]></string>
+    <string name="daxEndCtaText"><![CDATA[Udało się!<br/><br/>Pamiętaj: za każdym razem, gdy przeglądasz ze mną Internet, jakaś wścibska reklama przestaje działać. 👍]]></string>
+    <string name="daxSerpCtaText">Twoje wyszukiwania w DuckDuckGo są anonimowe. Zawsze. 🙌</string>
+    <plurals name="daxTrackersBlockedCtaText">
+        <item quantity="one"><![CDATA[ i <b>%1$d inny</b> próbowali Cię tutaj śledzić. <br/><br/>Zablokowałem je!<br/><br/> ☝️ Możesz sprawdzić pasek adresu, aby zobaczyć, kto próbuje Cię śledzić, gdy odwiedzasz nową witrynę.️]]></item>
+        <item quantity="few"><![CDATA[ i <b>%1$d innych</b> próbowało Cię tutaj śledzić. <br/><br/>Zablokowałem je!<br/><br/> ☝️ Możesz sprawdzić pasek adresu, aby zobaczyć, kto próbuje Cię śledzić, gdy odwiedzasz nową witrynę.️]]></item>
+        <item quantity="many"><![CDATA[ i <b>%1$d innych</b> próbowało Cię tutaj śledzić. <br/><br/>Zablokowałem je!<br/><br/> ☝️ Możesz sprawdzić pasek adresu, aby zobaczyć, kto próbuje Cię śledzić, gdy odwiedzasz nową witrynę.️]]></item>
+        <item quantity="other"><![CDATA[ i <b>%1$d innego</b> próbowało Cię tutaj śledzić. <br/><br/>Zablokowałem je!<br/><br/> ☝️ Możesz sprawdzić pasek adresu, aby zobaczyć, kto próbuje Cię śledzić, gdy odwiedzasz nową witrynę.️]]></item>
+    </plurals>
+    <plurals name="daxTrackersBlockedCtaZeroText" tools:ignore="ImpliedQuantity">
+        <item quantity="one"><![CDATA[ próbował Cię tu śledzić. <br/><br/>Zablokowałem to!<br/><br/> ☝️ Możesz sprawdzić pasek adresu URL, aby zobaczyć, kto próbuje Cię śledzić, gdy odwiedzasz nową witrynę.️]]></item>
+        <item quantity="few"><![CDATA[ próbowały Cię tu śledzić. <br/><br/>Zablokowałem to!<br/><br/> ☝️ Możesz sprawdzić pasek adresu URL, aby zobaczyć, kto próbuje Cię śledzić, gdy odwiedzasz nową witrynę.️]]></item>
+        <item quantity="many"><![CDATA[ próbowało Cię tu śledzić. <br/><br/>Zablokowałem to!<br/><br/> ☝️ Możesz sprawdzić pasek adresu URL, aby zobaczyć, kto próbuje Cię śledzić, gdy odwiedzasz nową witrynę.️]]></item>
+        <item quantity="other"><![CDATA[ próbowało Cię tu śledzić. <br/><br/>Zablokowałem to!<br/><br/> ☝️ Możesz sprawdzić pasek adresu URL, aby zobaczyć, kto próbuje Cię śledzić, gdy odwiedzasz nową witrynę.️]]></item>
+    </plurals>
+    <string name="daxNonSerpCtaText"><![CDATA[Gdy korzystasz z przeglądarki, ja blokuję nieznośne moduły śledzące.<br/><br/>Śmiało – przeglądaj dalej!]]></string>
+    <string name="daxMainNetworkCtaText" instruction="%1$s is the name of a company, %2$s is the website where the tracking is happening, %3$s is the name of the company showing in %1$s">Uwaga! Nie możemy powstrzymać %1$s przed zobaczeniem Twojej aktywności na %2$s.\n\nPrzeglądaj jednak ze mną. Mogę ograniczyć to, co %3$s wie o Tobie, blokując ich skrypty śledzące w wielu innych witrynach.</string>
+    <string name="daxMainNetworkOwnedCtaText" instruction="%1$s is the name of a company, %2$s is the website where the tracking is happening, %3$s is the name of the company showing in %1$s">Uwaga! Ponieważ firma %1$s jest właścicielem %2$s, nie możemy jej powstrzymać przez zobaczeniem tutaj Twojej aktywności.&lt;br/&gt;&lt;br/&gt;Przeglądaj jednak ze mną. Mogę ograniczyć to, co %3$s wie o Tobie, blokując ich skrypty śledzące na wielu innych stronach.</string>
+
+    <!-- Onboarding DDG Feature Options -->
+    <string name="onboardingFeatureOptionsTitle">Co sprowadza Cię do DuckDuckGo?</string>
+    <string name="onboardingFeatureOptionsContinue">Kontynuuj</string>
+    <string name="onboardingFeatureOptionsSkip">Pomiń ten krok</string>
+    <!-- smartling.character_limit = 28 -->
+    <string name="onboardingFeatureOptionPrivateSearch">Prywatne wyszukiwanie</string>
+    <!-- smartling.character_limit = 28 -->
+    <string name="onboardingFeatureOptionTrackerBlocking">Blokowanie mechanizmów śledzących</string>
+    <!-- smartling.character_limit = 28 -->
+    <string name="onboardingFeatureOptionSmallerDigitalFootprint">Mniejszy ślad cyfrowy</string>
+    <!-- smartling.character_limit = 28 -->
+    <string name="onboardingFeatureOptionFasterPageLoads">Szybsze ładowanie stron</string>
+    <!-- smartling.character_limit = 28 -->
+    <string name="onboardingFeatureOptionFewerAds">Mniej reklam</string>
+    <!-- smartling.character_limit = 28 -->
+    <string name="onboardingFeatureOptionOneClickDataClearing">Łatwe usuwanie danych</string>
+
+    <!-- Download Confirmation -->
+    <string name="downloadConfirmationSaveFileTitle" instruction="Placeholder is the name of a file">Zapisz %1$s</string>
+    <string name="downloadConfirmationKeepBothFilesText">Zatrzymaj oba</string>
+    <string name="downloadConfirmationReplaceOldFileText">Zastąp</string>
+    <string name="downloadConfirmationOpenFileText">Otwórz</string>
+    <string name="downloadConfirmationUnableToOpenFileText">Nie można otworzyć pliku</string>
+    <string name="downloadConfirmationUnableToDeleteFileText">Nie można usunąć starego pliku</string>
+
+    <!-- Change Icon Activity -->
+    <string name="changeIconActivityTitle">Ikona aplikacji</string>
+    <string name="changeIconCtaLabel">Ikona aplikacji</string>
+    <string name="changeIconCtaAccept">Zastosuj</string>
+    <string name="changeIconCtaCancel">Anuluj</string>
+    <string name="changeIconDialogTitle">Zastosować nową ikonę?</string>
+    <string name="changeIconDialogMessage">Aplikacja może się zamknąć, aby zastosować zmiany. Wróć po podziwianiu swojej pięknej nowej ikony.</string>
+
+    <!-- New dashboard / menu buttons -->
+    <string name="manageAllowlist">Niezabezpieczone witryny</string>
+    <string name="reportBrokenSite">Zgłoś uszkodzoną witrynę</string>
+
+    <!-- Dialogs -->
+    <string name="dialogAddTitle">Dodaj</string>
+    <string name="dialogEditTitle">Edytuj</string>
+    <string name="dialogSaveAction">Zapisz</string>
+
+    <!-- Allowlist -->
+    <string name="allowlistActivityTitle">Niezabezpieczone witryny</string>
+    <string name="enablePrivacyProtection">Włącz ochronę prywatności</string>
+    <string name="disablePrivacyProtection">Wyłącz ochronę prywatności</string>
+    <string name="allowlistEntryOverflowContentDescription" instruction="Placeholder is a website">Więcej opcji dla niezabezpieczonej witryny %1$s</string>
+    <string name="allowlistEntryDeleteConfirmMessage" instruction="Placeholder is a website">Na pewno usunąć &lt;b&gt;%1$s&lt;/b&gt; z niezabezpieczonych witryn?</string>
+    <string name="allowlistExplanation">Te witryny nie będą ulepszane przez ochronę prywatności.</string>
+    <string name="allowlistNoEntries">Ochrona prywatności włączona dla wszystkich witryn</string>
+    <string name="allowlistDomainHint">www.domena.pl</string>
+    <string name="allowlistFormatError">Wprowadź domenę, na przykład <b>domena.pl</b>, i spróbuj ponownie</string>
+
+    <!-- Settings -->
+    <string name="settingsPrivacyProtectionAllowlist">Niezabezpieczone witryny</string>
+
+    <!-- Fireproof websites -->
+    <string name="fireproofWebsitesActivityTitle">Bezpieczne witryny internetowe</string>
+    <string name="settingsFireproofWebsites">Bezpieczne witryny internetowe</string>
+    <string name="fireproofWebsiteMenuTitleAdd">Zabezpiecz tę witrynę</string>
+    <string name="fireproofWebsiteSnackbarConfirmation" instruction="Placeholder is a website">&lt;b&gt;%1$s&lt;/b&gt; jest teraz zabezpieczona</string>
+    <string name="fireproofWebsiteSnackbarAction">Cofnij</string>
+    <string name="fireproofWebsiteDeleteConfirmMessage" instruction="Placeholder is a website">Czy na pewno chcesz usunąć &lt;b&gt;%1$s&lt;/b&gt;?</string>
+    <string name="fireproofWebsiteFeatureDescription">W witrynach internetowych są wykorzystywane pliki cookie. Kiedy użyjesz w witrynie funkcji zabezpieczenia, pliki cookie nie zostaną usunięte i pozostaniesz zalogowany(-a) nawet po użyciu przycisku Zabezpiecz. Nadal blokujemy narzędzia śledzące innych firm znalezione w zabezpieczonych witrynach.</string>
+    <string name="fireproofWebsiteOverflowContentDescription" instruction="Placeholder is a website">Więcej opcji dla bezpiecznej strony internetowej %1$s</string>
+    <string name="fireproofWebsiteLoginDialogTitle" instruction="Placeholder is a website">Czy chcesz skorzystać z zabezpieczenia dla %1$s?</string>
+    <string name="fireproofWebsiteLoginDialogDescription">Zabezpieczenie tej witryny za pomocą przycisku Zabezpiecz nie spowoduje wylogowania Cię z witryny.</string>
+    <string name="fireproofWebsiteLoginDialogPositive">Zabezpiecz</string>
+    <string name="fireproofWebsiteLoginDialogNegative">Nie teraz</string>
+    <string name="fireproofWebsiteItemsSectionTitle">Bezpieczne witryny internetowe</string>
+    <string name="fireproofWebsiteEmptyListHint">Brak zabezpieczonych witryn internetowych</string>
+    <string name="fireproofWebsiteSettingSelectionTitle">Zabezpieczanie witryn internetowych po zalogowaniu</string>
+    <string name="fireproofWebsiteRemoveAllConfirmation">Usunięto zabezpieczenie wszystkich witryn</string>
+    <string name="fireproofWebsiteRemovalConfirmation" instruction="Placeholder is a website">Usunięto zabezpieczenie dla &lt;b&gt;%1$s&lt;/b&gt;</string>
+    <string name="fireproofWebsiteSettingsSelectionDialogAskEveryTime">Pytaj za każdym razem</string>
+    <string name="fireproofWebsiteSettingsSelectionDialogAlways">Zawsze</string>
+    <string name="fireproofWebsiteSettingsSelectionDialogNever">Nigdy</string>
+    <string name="disableLoginDetectionDialogTitle">Wyłączyć przypomnienie o zabezpieczeniach podczas logowania się do witryn internetowych?</string>
+    <string name="disableLoginDetectionDialogDescription">W każdej chwili można zmienić ten wybór w Ustawieniach.</string>
+    <string name="disableLoginDetectionDialogPositive">Wyłącz</string>
+    <string name="disableLoginDetectionDialogNegative">Anuluj</string>
+    <string name="automaticFireproofWebsiteLoginDialogTitle">Zabezpieczać automatycznie witryny internetowe po zalogowaniu?</string>
+    <string name="automaticFireproofWebsiteLoginDialogDescription">Zabezpieczenie witryn za pomocą przycisku Zabezpiecz nie spowoduje wylogowania. Zawsze można później zmienić ten wybór w Ustawieniach. </string>
+    <string name="automaticFireproofWebsiteLoginDialogFirstOption">Zawsze zabezpieczaj</string>
+    <string name="automaticFireproofWebsiteLoginDialogSecondOption">Zabezpiecz tę witrynę</string>
+    <string name="automaticFireproofWebsiteLoginDialogThirdOption">Nie teraz</string>
+
+
+    <!-- Fire Animation settings -->
+    <string name="settingsFireAnimation">Animacja przycisku ognia</string>
+    <string name="settingsHeroFireAnimation">Ogień</string>
+    <string name="settingsHeroWaterAnimation">Wir wodny</string>
+    <string name="settingsHeroAbstractAnimation">Strumień powietrza</string>
+    <string name="settingsNoneAnimation">Brak</string>
+    <string name="settingsSelectFireAnimationDialog">Animacja przycisku ognia</string>
+    <string name="settingsSelectFireAnimationDialogSave">Zapisz</string>
+
+    <!-- Dos Attack error-->
+    <string name="dosErrorMessage">Połączenie nie powiodło się. Ta witryna może być szkodliwa dla Twojego urządzenia.</string>
+
+    <!-- Precise Location -->
+    <string name="preciseLocationSystemDialogTitle">Udostępnić lokalizację urządzenia przeglądarce DuckDuckGo Privacy Browser?</string>
+    <string name="preciseLocationSystemDialogSubtitle" instruction="%1$s and %2$s are both the name of the website requesting the location">%1$s prosi o dostęp do lokalizacji Twojego urządzenia. Najpierw musisz zezwolić aplikacji na wysyłanie lokalizacji urządzenia, a następnie %2$s może poprosić o pozwolenie.</string>
+    <string name="preciseLocationSystemDialogAllow">Włącz</string>
+    <string name="preciseLocationSystemDialogDeny">Może później</string>
+    <string name="preciseLocationSystemDialogNeverAllow">Nie pytaj ponownie dla tej witryny</string>
+    <string name="preciseLocationSiteDialogTitle" instruction="Placeholder is the name of a website">Przyznać %1$s uprawnienia dostępu do lokalizacji?</string>
+    <string name="preciseLocationDDGDialogSubtitle">Używamy Twojej anonimowej lokalizacji tylko po to, aby zapewnić lepsze wyniki, bliżej Ciebie. Zawsze możesz później zmienić zdanie.</string>
+    <string name="preciseLocationSiteDialogSubtitle">Uprawnieniami dostępu do lokalizacji przyznanymi poszczególnym witrynom możesz zarządzać w Ustawieniach.</string>
+    <string name="preciseLocationSiteDialogAllowAlways">Zawsze</string>
+    <string name="preciseLocationSiteDialogAllowOnce">Tylko dla tej sesji</string>
+    <string name="preciseLocationSiteDialogDenyAlways">Zawsze odmawiaj</string>
+    <string name="preciseLocationSiteDialogDenyOnce">Odmów w tej sesji</string>
+    <string name="preciseLocationFeatureDescription">Odwiedzane witryny mogą prosić o dostęp do danych lokalizacji Twojego urządzenia. Nie będą mogły uzyskać do niej dostępu, dopóki wyraźnie nie udzielisz zgody. DuckDuckGo wykorzystuje Twoją lokalizację wyłącznie anonimowo do dostarczania lokalnych wyników wyszukiwania.</string>
+    <string name="preciseLocationToggleText">Witryny mogą prosić o podanie mojej lokalizacji</string>
+    <string name="preciseLocationEmptyListHint">Żadna witryna nie może uzyskać dostępu do mojej lokalizacji</string>
+    <string name="preciseLocationNoSystemPermission">Aby zarządzać uprawnieniami dostępu do lokalizacji przyznanymi poszczególnym witrynom, włącz lokalizację dla tej aplikacji w Ustawieniach systemu Android.</string>
+    <string name="preciseLocationActivityTitle">Lokalizacja</string>
+    <string name="preciseLocationDeleteConfirmMessage" instruction="Placeholder is the name of a website">Czy na pewno chcesz usunąć &lt;b&gt;%1$s&lt;/b&gt;?</string>
+    <string name="preciseLocationDeleteContentDescription" instruction="Placeholder is the domain of a website">Więcej opcji dotyczących uprawnień do lokalizacji w domenie %1$s</string>
+    <string name="preciseLocationAllowedSitesSectionTitle">Zgoda</string>
+    <string name="preciseLocationDeniedSitesSectionTitle">Odmowa</string>
+    <string name="preciseLocationSnackbarMessage" instruction="Placeholder is the name of a website">Witryna %1$s ma już przyznane uprawnienia dostępu do lokalizacji urządzenia.</string>
+
+    <!--Fire button education-->
+    <string name="daxClearDataCtaText">Dane osobowe mogą gromadzić się w Twojej przeglądarce. Fuj. Użyj przycisku Zabezpiecz, aby to wszystko zniszczyć. Spróbuj teraz! 👇</string>
+
+    <!--  Global Privacy Control-->
+    <string name="globalPrivacyControlActivityTitle">Globalna Kontrola Prywatności (GPC)</string>
+    <string name="globalPrivacyControlDescription"><![CDATA[DuckDuckGo automatycznie blokuje wiele skryptów śledzących. Dzięki Globalnej kontroli prywatności (Global Privacy Control – GPC) możesz również poprosić uczestniczące witryny internetowe o zablokowanie sprzedaży lub udostępniania Twoich danych osobowych innym firmom. <u><a href=\"\">Dowiedz się więcej</a><u/>]]></string>
+    <string name="globalPrivacyControlSetting">Globalna Kontrola Prywatności (GPC)</string>
+    <string name="globalPrivacyControlToggle">Globalna Kontrola Prywatności (GPC)</string>
+    <string name="disabled">Wyłączone</string>
+    <string name="enabled">Włączone</string>
+
+    <!-- Opening app links -->
+    <string name="settingTitleOpenLinksInAssociatedApps">Otwieraj łącza w powiązanych aplikacjach</string>
+    <string name="settingSubtitleOpenLinksInAssociatedApps">Wyłącz, aby uniemożliwić automatyczne otwieranie łączy w innych zainstalowanych aplikacjach.</string>
+    <string name="appLinkDialogTitle">Otworzyć w innej aplikacji?</string>
+    <string name="appLinkSnackBarAction">Otwórz w aplikacji</string>
+    <string name="appLinkMultipleSnackBarAction">Wybierz aplikację</string>
+    <string name="appLinkSnackBarMessage" instruction="Placeholder is the name of an app">Możesz otworzyć ten link w %1$s.</string>
+    <string name="appLinkMultipleSnackBarMessage">Możesz otworzyć ten link w innych aplikacjach.</string>
+    <string name="appLinkIntentChooserTitle">Otwórz za pomocą</string>
+    <string name="appLinkMenuItemTitle">Otwórz w aplikacji</string>
+
+    <!-- Email Autofill -->
+    <string name="aliasToClipboardMessage">Nowy adres skopiowany do schowka</string>
+    <string name="newEmailAliasMenuTitle">Wygeneruj Duck Address</string>
+
+    <!-- Autofill -->
+    <string name="autofillSnackbarAction" instruction="Label for a button that lets the user view the details for a login credential">Wyświetl</string>
+
+    <!-- Waitlist Notification -->
+    <string name="waitlistNotificationDialogDescription">Czy chcesz, abyśmy wysłali Ci powiadomienie, gdy nadejdzie Twoja kolej?</string>
+    <string name="waitlistNotificationDialogNoThanks">Nie, dziękuję</string>
+    <string name="waitlistNotificationDialogNotifyMe">POWIADOM MNIE</string>
+
+    <!-- Email Protection -->
+    <string name="emailProtectionActivityTitle">Ochrona poczty e-mail (wersja beta)</string>
+    <string name="emailNotSupported">Urządzenie nie jest obsługiwane</string>
+    <string name="emailNotSupportedExplanation">Ochrona poczty e-mail umożliwia tworzenie prywatnych adresów e-mail, które usuwają skrypty śledzące wiadomości e-mail. Musimy szyfrować i przechowywać tworzone adresy lokalnie na Twoim urządzeniu. Ponieważ Twoje urządzenie nie obsługuje szyfrowanego przechowywania, ochrona poczty e-mail jest niedostępna.</string>
+
+    <!-- Bookmark folders -->
+    <string name="bookmarkDialogTitleEdit">Edytuj zakładkę</string>
+    <string name="favoriteDialogTitleEdit">Edytuj ulubione</string>
+    <string name="locationLabel">Lokalizacja</string>
+    <string name="folderLocationTitle">Wybierz lokalizację</string>
+    <string name="addFolder">Dodaj folder</string>
+    <string name="editFolder">Edytuj folder</string>
+    <string name="bookmarkFolderDeleteDialogTitle" instruction="Dialog title for deleting a folder with bookmarks">"Usunąć folder i jego zawartość?"</string>
+    <string name="bookmarkFolderDeleteDialogMessage">"Czy na pewno chcesz usunąć "</string>
+    <string name="bookmarkFolderEmpty">Pusty</string>
+
+    <plurals name="bookmarkFolderDeleteDialogMessage">
+        <item quantity="one">%1$s %2$s i %3$d element?</item>
+        <item quantity="few">%1$s %2$s i %3$d elementy?</item>
+        <item quantity="many">%1$s %2$s i %3$d elementów?</item>
+        <item quantity="other">%1$s %2$s i %3$d elementu?</item>
+    </plurals>
+
+    <plurals name="bookmarkFolderItems">
+        <item quantity="one">%1$d element</item>
+        <item quantity="few">%1$d elementy</item>
+        <item quantity="many">%1$d elementów</item>
+        <item quantity="other">%1$d elementu</item>
+    </plurals>
+
+    <!-- Accessibility-->
+    <string name="settingsAccessibility">Dostępność</string>
+    <string name="accessibilityActivityTitle">Dostępność</string>
+    <string name="accessibilityFontSizeTitle">Rozmiar tekstu</string>
+    <string name="accessibilityFontSizeHint">Przeciągnij suwak, aby przeczytać to bez problemu. Ustawienie będzie miało wpływ na witryny wyświetlane w przeglądarce DuckDuckGo.</string>
+    <string name="accessibilityForceZoomTitle">Wymuszaj ręczne powiększanie strony</string>
+    <string name="accessibilityForceZoomSubtitle">Uszczypnij i powiększ dowolną witrynę, nawet taką, która w innym przypadku by to uniemożliwiła</string>
+    <string name="accessibilityTextSizeOverrideTitle">Zarządzaj rozmiarem tekstu</string>
+    <string name="accessibilityTextSizeOverrideSubtitle">Poniższe ustawienie będzie miało wpływ na tekst witryn wyświetlanych w przeglądarce DuckDuckGo</string>
+
+    <!-- Privacy Policy -->
+    <string name="settingsPrivacyPolicyDuckduckgo">Polityka prywatności</string>
+
+    <!-- Home Screen Widget -->
+    <string name="homeScreenWidgetAdded" instruction="Placeholder is the name of the widget">Dodano widżet %1$s do ekranu głównego</string>
+    <string name="settingsAddHomeScreenWidget">Widżet ekranu głównego</string>
+
+    <!-- MacOs Settings -->
+    <string name="macos_settings_description">Przeglądaj prywatnie za pomocą aplikacji dla komputerów Mac</string>
+    <string name="macos_settings_title">Aplikacja DuckDuckGo na komputery Mac</string>
+
+    <!-- Downloads -->
+    <string name="downloadsMenuItem">Pobrane</string>
+    <string name="downloadsActivityTitle">Pobrane</string>
+    <string name="downloadsActivityNoItemsDescription">Nie pobrano jeszcze żadnych plików</string>
+    <string name="downloadsShareTitle">Udostępnij…</string>
+    <string name="downloadsDownloadFinishedActionName">Otwórz</string>
+    <string name="downloadsCannotOpenFileErrorMessage">Nie można otworzyć pliku. Poszukaj zgodnej aplikacji.</string>
+    <string name="downloadsFileNotFoundErrorMessage">Plik już nie istnieje</string>
+    <string name="downloadsItemMenuShare">Udostępnij</string>
+    <string name="downloadsItemMenuDelete">Usuń</string>
+    <string name="downloadsItemMenuCancel">Anuluj</string>
+    <string name="downloadsActivityMenuDeleteAll">Usuń wszystko</string>
+    <string name="downloadsFileDeletedMessage" instruction="Placeholder is the name of the file deleted">Usunięto %1$s</string>
+    <string name="downloadsAllFilesDeletedMessage">Wszystkie pliki usunięte</string>
+    <string name="downloadsMoreOptionsContentDescription" instruction="Placeholder is the name of a file">Więcej opcji dla %1$s</string>
+    <string name="downloadsUndoActionName">Cofnij</string>
+    <string name="downloadsStateInProgress">W trakcie…</string>
+
+    <!-- App Tracking Protection -->
+    <string name="atp_SettingsTitle">Ochrona przed śledzeniem przez aplikacje</string>
+    <string name="atp_SettingsDeviceShieldNeverEnabled">Blokowanie skryptów śledzących aplikacji na urządzeniu</string>
+    <string name="atp_SettingsDeviceShieldEnabled">Włączone</string>
+    <string name="atp_SettingsDeviceShieldDisabled">Wyłączone</string>
+
+    <!-- Autoconsent -->
+    <!-- smartling.character_limit = 82 -->
+    <string name="autoconsentDialogTitle"><![CDATA[<b>Czy mam zająć się wyskakującymi okienkami z prośbą o używanie plików cookie?</b>]]></string>
+    <!-- smartling.character_limit = 160 -->
+    <string name="autoconsentDialogDescription">Mogę spróbować wybrać najbardziej prywatne dostępne ustawienia i ukryć takie wyskakujące okienka.</string>
+    <!-- smartling.character_limit = 42 -->
+    <string name="autoconsentPrimaryCta">Obsługuj za mnie wyskakujące okienka</string>
+    <!-- smartling.character_limit = 42 -->
+    <string name="autoconsentSecondaryCta">Nie, zajmę się nimi samodzielnie</string>
+
+    <string name="autoconsentSetting">Zarządzaj wyskakującymi okienkami z prośbą o używanie plików cookie</string>
+    <string name="autoconsentCosmeticNoticeAnimationText">Ukryte wyskakujące okienka</string>
+    <string name="autoconsentManagedNoticeAnimationText">Zarządzane pliki cookie</string>
+
+    <!-- Site Permissions Settings -->
+    <string name="settingsSitePermissions">Uprawnienia witryny</string>
+    <string name="sitePermissionsSettingsDescription">Strony, które odwiedzasz, mogą prosić o dostęp do lokalizacji urządzenia, kamery, mikrofonu lub oprogramowania DRM (Digital Rights Management). Nie będą miały do nich dostępu, jeśli nie udzielisz im zgody.</string>
+    <string name="sitePermissionsSettingsEnablePermissionTitle">Pozwól wszystkim stronom prosić o:</string>
+    <string name="sitePermissionsSettingsLocation">Lokalizacja</string>
+    <string name="sitePermissionsSettingsCamera">Aparat</string>
+    <string name="sitePermissionsSettingsMicrophone">Mikrofon</string>
+    <string name="sitePermissionsSettingsAllowedSitesTitle">Zarządzaj witrynami</string>
+    <string name="sitePermissionsSettingsEmptyText">Nie masz jeszcze witryn</string>
+    <string name="sitePermissionsRemoveAllWebsitesSnackbarText">Usunięto uprawnienia wszystkich witryn</string>
+    <string name="permissionPerWebsiteText" instruction="Placeholder is the name of a website">Uprawnienia dla: „%1$s” </string>
+    <string name="permissionsPerWebsiteAskSetting">Poproś</string>
+    <string name="permissionsPerWebsiteDenySetting">Odmów</string>
+    <string name="permissionsPerWebsiteAllowSetting">Zezwól</string>
+    <string name="permissionsPerWebsiteAskDisabledSetting">Wyłączono opcję „Pytaj” dla wszystkich witryn</string>
+    <string name="permissionsPerWebsiteSelectorDialogTitle" instruction="%1$s is the name of a permissions and %2$s is the name of a website, i.e. Camera permission for example.com">Pozwolenie dla witryny %2$s na dostęp do urządzenia: %1$s</string>
+
+    <!-- Notify Me View on Downloads -->
+    <string name="downloadsNotifyMeTitle">Dowiedz się, kiedy pliki do pobrania będą gotowe</string>
+    <string name="downloadsNotifyMeSubtitle">Otrzymuj powiadomienie po zakończeniu pobierania.</string>
+
+    <!-- Windows Settings -->
+    <string name="windows_settings_title">Aplikacja DuckDuckGo dla systemu Windows</string>
+    <string name="windows_settings_description">Przeglądaj prywatnie za pomocą naszej aplikacji dla systemu Windows</string>
+    <string name="windows_settings_description_ready">Możliwość pobrania</string>
+    <string name="windows_settings_description_list">Jesteś na liście!</string>
+
+    <!-- Full screen message-->
+    <string name="fullScreenMessage">Przeciągnij w dół od góry i naciśnij przycisk Wstecz, aby zamknąć tryb pełnoekranowy.</string>
+
+    <!-- Tab Switcher 'Close All Tabs' confirmation prompt -->
+    <string name="closeAppTabsConfirmationDialogTitle" instruction="Dialog title for deleting all open tabs">Zamknąć wszystkie karty?</string>
+    <string name="closeAppTabsConfirmationDialogDescription">Czy na pewno chcesz zamknąć wszystkie karty?</string>
+    <string name="closeAppTabsConfirmationDialogCancel">Anuluj</string>
+    <string name="closeAppTabsConfirmationDialogClose">Zamknij</string>
+
+    <!-- Edit Saved Site screen, "Delete Saved Site" confirmation prompt -->
+    <string name="deleteBookmarkConfirmationDialogTitle" instruction="Dialog title for deleting a bookmark">Usunąć tę zakładkę?</string>
+    <string name="deleteBookmarkConfirmationDialogDescription" instruction="Placeholder is the name of the bookmark">Spowoduje to usunięcie zakładki &lt;b&gt;%1$s&lt;/b&gt;.</string>
+    <string name="deleteFavoriteConfirmationDialogTitle" instruction="Dialog title for deleting a favorite site">Usunąć ten ulubiony element?</string>
+    <string name="deleteFavoriteConfirmationDialogDescription" instruction="Placeholder is the name of the favorite site">Spowoduje to usunięcie ulubionego elementu &lt;b&gt;%1$s&lt;/b&gt;.</string>
+    <string name="deleteBookmarkFolderConfirmationDialogTitle" instruction="Dialog title for deleting a bookmark folder">Usunąć ten folder zakładek?</string>
+    <string name="deleteBookmarkFolderConfirmationDialogDescription" instruction="Placeholder is the name of the favorite site">Spowoduje to usunięcie folderu zakładek &lt;b&gt;%1$s&lt;/b&gt;.</string>
+    <string name="deleteSavedSiteConfirmationDialogCancel">Anuluj</string>
+    <string name="deleteSavedSiteConfirmationDialogDelete">Usuń</string>
+
+    <!-- Private voice search -->
+    <string name="accessibilityVoiceSearchSubtitle">Dodaj opcję prywatnego wyszukiwania głosowego do paska adresu. Dźwięk nie jest przechowywany ani udostępniany żadnym podmiotom, w tym DuckDuckGo.</string>
+    <string name="accessibilityVoiceSearchTitle">Prywatne wyszukiwanie głosowe</string>
+
+    <!-- Uploading an image from the camera or choosing to use existing image -->
+    <string name="imageCaptureCameraUnavailable">Nie można uzyskać dostępu do aparatu</string>
+    <string name="imageCaptureCameraGalleryDisambiguationTitle">Prześlij obraz</string>
+    <string name="imageCaptureCameraGalleryDisambiguationGalleryOption">Wybierz plik</string>
+    <string name="imageCaptureCameraGalleryDisambiguationCameraOption">Zrób zdjęcie</string>
+    <string name="imageCaptureCameraPermissionDeniedTitle">Pozwól DuckDuckGo prosić o dostęp do kamery na tym urządzeniu</string>
+    <string name="imageCaptureCameraPermissionDeniedMessage">Witryny mogą korzystać z Twojej kamery tylko wtedy, gdy pozwolisz DuckDuckGo poprosić o dostęp.</string>
+    <string name="imageCaptureCameraPermissionDeniedPositiveButton">Otwórz ustawienia</string>
+    <string name="imageCaptureCameraPermissionDeniedNegativeButton">Anuluj</string>
+
+    <!-- Autofill -->
+    <string name="settingsAutofillLoginsSetting">Hasła</string>
+    <string name="autofillLoginSavedSnackbarMessage">Hasło zapisane</string>
+    <string name="autofillLoginUpdatedSnackbarMessage">Zaktualizowano hasło</string>
+
+    <!-- Bookmarks -->
+    <string name="searchBookmarks">Wyszukaj zakładki</string>
+    <string name="deleteFolder" instruction="%1$s is the folder name">"Usunąć %1$s?"</string>
+    <string name="deleteBookmark" instruction="%1$s is the bookmark name">"Usunąć zakładkę %1$s?"</string>
+    <string name="bookmarkAddedInBookmarks" instruction="%1$s is the folder name">Dodano zakładkę w %1$s</string>
+    <string name="addToFavorites">Dodaj do ulubionych</string>
+    <string name="editBookmark">Edytuj zakładkę</string>
+    <string name="importBookmarksDescription">Jeśli zakładki są zapisane w innej przeglądarce, możesz\nzaimportować je do DuckDuckGo.</string>
+    <string name="importBookmarks">Importuj zakładki</string>
+    <string name="noResultsFor" instruction="%1$s is the search term">Nie znaleziono wyników dla frazy „%1$s”</string>
+    <string name="removeFromFavorites">Usuń z ulubionych</string>
+    <string name="addToFavoritesMenu">Dodaj do ulubionych</string>
+    <plurals name="bookmarkFolderDeleteMessage">
+        <item quantity="one">Czy na pewno chcesz usunąć ten folder i %1$d element?</item>
+        <item quantity="few">Czy na pewno chcesz usunąć ten folder i %1$d elementy?</item>
+        <item quantity="many">Czy na pewno chcesz usunąć ten folder i %1$d elementów?</item>
+        <item quantity="other">Czy na pewno chcesz usunąć ten folder i %1$d elementu?</item>
+    </plurals>
+    <string name="deleteBookmarkConfirmationDescription" instruction="Placeholder is the name of the bookmark">Czy na pewno chcesz usunąć zakładkę &lt;b&gt;%1$s&lt;/b&gt;?</string>
+
+    <!-- Sync Favicons -->
+    <string name="sync_fetch_icons_title">Pobierz ikony zakładek</string>
+    <string name="sync_fetch_icons_subtitle">Automatycznie pobieraj ikony dla zsynchronizowanych zakładek.</string>
+    <string name="faviconsPromptTitle">Pobrać brakujące ikony?</string>
+    <string name="faviconsPromptMessage">Czy chcesz, aby urządzenie automatycznie pobierało ikony zsynchronizowanych zakładek ze stron internetowych?</string>
+    <string name="faviconsPromptPrimaryCta">Aktualizuj ikony zakładek</string>
+    <string name="faviconsPromptSecondaryCta">Nie teraz</string>
+
+    <!-- Custom Tab -->
+    <string name="openInDdgMenuItemTitle">Otwórz w DuckDuckGo</string>
+    <string name="runningInDdgMenuItemTitle">Uruchamianie w DuckDuckGo</string>
+
+    <!-- SSL Error -->
+    <string name="sslErrorTitle">Ostrzeżenie: ta witryna może być niebezpieczna</string>
+    <string name="sslErrorHeadline" instruction="Placeholder is domain with certificate issues">Certyfikat tej witryny jest nieprawidłowy. Być może łączysz się z serwerem podszywającym się pod %1$s, co może narazić poufne informacje na niebezpieczeństwo.</string>
+    <string name="sslErrorLeaveCTA">Opuść tę stronę</string>
+    <string name="sslErrorAdvancedCTA">Zaawansowane</string>
+    <string name="sslErrorExpandedHeadline">DuckDuckGo ostrzega gdy witryna internetowa ma nieprawidłowy certyfikat.</string>
+    <string name="sslErrorExpandedCTA"><![CDATA[<u>Zaakceptuj ryzyko i odwiedź witrynę<u/>]]></string>
+    <string name="sslErrorExpiredMessage" instruction="Placeholder is domain with certificate issues">Certyfikat zabezpieczeń dla %1$s wygasł. Możliwe, że witryna jest błędnie skonfigurowana, osoba atakująca naruszyła połączenie lub ustawienie zegara systemowego jest nieprawidłowe.</string>
+    <string name="sslErrorWrongHostMessage" instruction="Placeholder is domain with certificate issues">Certyfikat zabezpieczeń dla %1$s nie jest zgodny z *.%2$s. Możliwe, że witryna jest błędnie skonfigurowana, osoba atakująca naruszyła połączenie lub ustawienie zegara systemowego jest nieprawidłowe.</string>
+    <string name="sslErrorUntrustedMessage" instruction="Placeholder is domain with certificate issues">Certyfikat bezpieczeństwa %1$s nie jest zaufany przez system operacyjny urządzenia. Możliwe, że witryna jest błędnie skonfigurowana, osoba atakująca naruszyła połączenie lub ustawienie zegara systemowego jest nieprawidłowe.</string>
+
+    <!-- Onboarding Experiment-->
+    <string name="preOnboardingDaxDialog1Title"><![CDATA[Cześć!<br/><br/>Chcesz korzystać z lepszego, bardziej prywatnego Internetu?]]></string>
+    <string name="preOnboardingDaxDialog1Button">Zróbmy to!</string>
+    <string name="preOnboardingDaxDialog2Title">Aktywowano ochronę prywatności!</string>
+    <string name="preOnboardingDaxDialog2Button">Wybierz przeglądarkę</string>
+    <string name="preOnboardingComparisonChartItem1">Domyślnie szukaj prywatnie</string>
+    <string name="preOnboardingComparisonChartItem2">Blokuj mechanizmy śledzące innych firm</string>
+    <string name="preOnboardingComparisonChartItem3">Blokuj wyskakujące okienka z informacją o plikach cookie</string>
+    <string name="preOnboardingComparisonChartItem4">Blokuj wścibskie reklamy</string>
+    <string name="preOnboardingComparisonChartItem5">Szybko usuwaj dane przeglądania</string>
+    <string name="preOnboardingDaxDialog3Title">Fantastycznie! Witaj po Kaczej Stronie Mocy!</string>
+    <string name="preOnboardingDaxDialog3Button">Rozpocznij przeglądanie</string>
+    <string name="onboardingSearchDaxDialogTitle">Spróbuj coś wyszukać!</string>
+    <string name="onboardingSearchDaxDialogDescription">Wyszukiwania w DuckDuckGo zawsze są anonimowe.</string>
+    <string name="onboardingSearchDaxDialogOption1" instruction="translate &apos;duck&apos; too.">jak się mówi „kaczka” po angielsku</string>
+    <string name="onboardingSearchDaxDialogOption1English" instruction="translate &apos;duck&apos; too. Don&apos;t add question mark">jak się mówi „kaczka” po hiszpańsku</string>
+    <string name="onboardingSearchQueryOption1">jak się mówi kaczka po angielsku</string>
+    <string name="onboardingSearchQueryOption1English">jak się mówi kaczka po hiszpańsku</string>
+    <string name="onboardingSearchDaxDialogOption2">obsada avatara</string>
+    <string name="onboardingSearchDaxDialogOption3">pogoda lokalna</string>
+    <string name="onboardingSearchDaxDialogOption4">Zaskocz mnie!</string>
+    <string name="onboardingSearchQueryOption4">przepisy na obiad</string>
+    <string name="onboardingSitesDaxDialogTitle">Spróbuj odwiedzić witrynę!</string>
+    <string name="onboardingSitesDaxDialogDescription">Zablokuję mechanizmy śledzące, aby nie mogły Cię szpiegować.</string>
+    <string name="onboardingSitesDaxDialogOption1">espn.com</string>
+    <string name="onboardingSitesDaxDialogOption2">yahoo.com</string>
+    <string name="onboardingSitesDaxDialogOption3">ebay.com</string>
+    <string name="onboardingSitesDaxDialogOption4">Zaskocz mnie!</string>
+    <string name="onboardingSerpDaxDialogDescription">To DuckDuckGo Search. Prywatna. Szybka. Z mniejszą liczbą reklam.</string>
+    <string name="onboardingSerpDaxDialogButton">Rozumiem!</string>
+    <string name="onboardingSitesSuggestionsDaxDialogTitle">Następnie spróbuj odwiedzić witrynę!</string>
+    <plurals name="onboardingTrackersBlockedDialogDescription">
+        <item quantity="one"><![CDATA[ i <b>jeszcze %1$d</b> mechanizm próbowały Cię tutaj śledzić. Zostały przeze mnie zablokowane!<br/><br/>☝️ Stuknij tarczę, aby uzyskać więcej informacji.️]]></item>
+        <item quantity="few"><![CDATA[ i <b>jeszcze %1$d</b> mechanizmy próbowały Cię tutaj śledzić. Zostały przeze mnie zablokowane!<br/><br/>☝️ Stuknij tarczę, aby uzyskać więcej informacji.️]]></item>
+        <item quantity="many"><![CDATA[ i <b>jeszcze %1$d</b> mechanizmów próbowało Cię tutaj śledzić. Zostały przeze mnie zablokowane!<br/><br/>☝️ Stuknij tarczę, aby uzyskać więcej informacji.️]]></item>
+        <item quantity="other"><![CDATA[ i <b>jeszcze %1$d mechanizmu</b> próbowało Cię tutaj śledzić. Zostały przeze mnie zablokowane!<br/><br/>☝️ Stuknij tarczę, aby uzyskać więcej informacji.️]]></item>
+    </plurals>
+    <plurals name="onboardingTrackersBlockedZeroDialogDescription" tools:ignore="ImpliedQuantity">
+        <item quantity="one"><![CDATA[ próbował Cię tutaj śledzić. Został przeze mnie zablokowany!<br/><br/>☝️ Dotknij tarczy, aby uzyskać więcej informacji.️]]></item>
+        <item quantity="few"><![CDATA[ próbowały Cię tutaj śledzić. Zostały przeze mnie zablokowane!<br/><br/>☝️ Dotknij tarczy, aby uzyskać więcej informacji.️]]></item>
+        <item quantity="many"><![CDATA[ próbowały Cię tutaj śledzić. Zostały przeze mnie zablokowane!<br/><br/>☝️ Dotknij tarczy, aby uzyskać więcej informacji.️]]></item>
+        <item quantity="other"><![CDATA[ próbował Cię tutaj śledzić. Został przeze mnie zablokowany!<br/><br/>☝️ Dotknij tarczy, aby uzyskać więcej informacji.️]]></item>
+    </plurals>
+    <string name="onboardingTrackersBlockedDaxDialogButton">Rozumiem!</string>
+    <string name="onboardingFireButtonDaxDialogDescription"><![CDATA[Natychmiast wyczyść swoją aktywność związaną z przeglądaniem za pomocą przycisku <b>Fire Button</b>.<br/><br/>Wypróbuj go! ☝️️]]></string>
+    <string name="onboardingEndDaxDialogTitle">"Udało się!"</string>
+    <string name="onboardingEndDaxDialogDescription">Pamiętaj: za każdym razem, gdy przeglądasz ze mną Internet, jakaś wstrętna reklama przestaje działać. 👌</string>
+    <string name="onboardingEndDaxDialogButton">Wszystko gotowe!</string>
+
+</resources>
