@@ -1,0 +1,198 @@
+/*
+ * Copyright (c) 2019 DuckDuckGo
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+package com.duckduckgo.referral
+
+import android.content.ComponentName
+import android.content.Context
+import android.content.Intent
+import android.content.pm.PackageManager
+import com.android.installreferrer.api.InstallReferrerClient
+import com.android.installreferrer.api.InstallReferrerClient.InstallReferrerResponse.*
+import com.android.installreferrer.api.InstallReferrerStateListener
+import com.duckduckgo.app.playstore.PlayStoreAndroidUtils.Companion.PLAY_STORE_PACKAGE
+import com.duckduckgo.app.playstore.PlayStoreAndroidUtils.Companion.PLAY_STORE_REFERRAL_SERVICE
+import com.duckduckgo.app.referral.*
+import com.duckduckgo.app.referral.AppInstallationReferrerStateListener.Companion.MAX_REFERRER_WAIT_TIME_MS
+import com.duckduckgo.app.referral.ParseFailureReason.*
+import com.duckduckgo.app.referral.ParsedReferrerResult.*
+import com.duckduckgo.app.statistics.AtbInitializerListener
+import com.duckduckgo.app.statistics.VariantManager
+import com.duckduckgo.di.scopes.AppScope
+import dagger.SingleInstanceIn
+import javax.inject.Inject
+import kotlinx.coroutines.delay
+import timber.log.Timber
+
+@SingleInstanceIn(AppScope::class)
+class PlayStoreAppReferrerStateListener @Inject constructor(
+    val context: Context,
+    private val packageManager: PackageManager,
+    private val appInstallationReferrerParser: AppInstallationReferrerParser,
+    private val appReferrerDataStore: AppReferrerDataStore,
+    private val variantManager: VariantManager,
+) : InstallReferrerStateListener, AppInstallationReferrerStateListener, AtbInitializerListener {
+
+    private val referralClient = InstallReferrerClient.newBuilder(context).build()
+    private var initialisationStartTime: Long = 0
+
+    private var referralResult: ParsedReferrerResult = ReferrerInitialising
+
+    /**
+     * Initialises the referrer service. This should only be called once.
+     */
+    override fun initialiseReferralRetrieval() {
+        try {
+            Timber.i("Initialising referral retrieval")
+            initialisationStartTime = System.currentTimeMillis()
+
+            if (appReferrerDataStore.referrerCheckedPreviously) {
+                referralResult = if (appReferrerDataStore.installedFromEuAuction) {
+                    Timber.i("Already inspected this referrer data (EU auction")
+                    EuAuctionReferrerFound(fromCache = true)
+                } else {
+                    Timber.i("Already inspected this referrer data (non-EU auction")
+                    loadPreviousReferrerData()
+                }
+
+                Timber.i("Already inspected this referrer data")
+                return
+            }
+
+            if (playStoreReferralServiceInstalled()) {
+                Timber.i("Starting connection to referrer service")
+                referralClient.startConnection(this)
+            } else {
+                Timber.w("Play store referral service not installed")
+                referralResult = ParseFailure(ReferralServiceUnavailable)
+            }
+        } catch (e: RuntimeException) {
+            Timber.w(e, "Failed to obtain referrer information")
+            referralResult = ParseFailure(UnknownError)
+        }
+    }
+
+    private fun loadPreviousReferrerData(): ParsedReferrerResult {
+        val suffix = loadFromDataStore()
+        return if (suffix == null) {
+            Timber.i("Already saw referrer data, but no campaign suffix saved")
+            ReferrerNotFound(fromCache = true)
+        } else {
+            Timber.i("Already have referrer data from previous run - $suffix")
+            CampaignReferrerFound(suffix, fromCache = true)
+        }
+    }
+
+    override fun onInstallReferrerSetupFinished(responseCode: Int) {
+        val referrerRetrievalDurationMs = System.currentTimeMillis() - initialisationStartTime
+        Timber.i("Took ${referrerRetrievalDurationMs}ms to get initial referral data callback. Response code: $responseCode")
+        try {
+            when (responseCode) {
+                OK -> {
+                    kotlin.runCatching {
+                        Timber.d("Successfully connected to Referrer service")
+                        val response = referralClient.installReferrer
+                        val referrer = response.installReferrer
+                        val parsedResult = appInstallationReferrerParser.parse(referrer)
+                        Timber.w("Referrer received: $referrer")
+                        referralResultReceived(parsedResult)
+                    }.onFailure {
+                        Timber.e(it, "Error getting install referrer")
+                        referralResultFailed(UnknownError)
+                    }
+                }
+                FEATURE_NOT_SUPPORTED -> referralResultFailed(FeatureNotSupported)
+                SERVICE_UNAVAILABLE -> referralResultFailed(ServiceUnavailable)
+                DEVELOPER_ERROR -> referralResultFailed(DeveloperError)
+                SERVICE_DISCONNECTED -> referralResultFailed(ServiceDisconnected)
+                else -> referralResultFailed(UnknownError)
+            }
+
+            referralClient.endConnection()
+        } catch (e: RuntimeException) {
+            Timber.w(e, "Failed to retrieve referrer data")
+            referralResultFailed(UnknownError)
+        }
+    }
+
+    /**
+     * Retrieves the app installation referral code.
+     * This might return a result immediately or might wait for a result to become available. There is no guarantee that a result will ever be returned.
+     *
+     * It is the caller's responsibility to guard against this function not returning a result in a timely manner, or not returning a result ever.
+     */
+    override suspend fun waitForReferrerCode(): ParsedReferrerResult {
+        if (referralResult != ReferrerInitialising) {
+            Timber.d("Referrer already determined (%s); immediately answering", referralResult.javaClass.simpleName)
+            return referralResult
+        }
+
+        Timber.i("Referrer: Retrieving referral code from Play Store referrer service")
+
+        // poll, awaiting referral result to become available
+        while (referralResult == ReferrerInitialising) {
+            Timber.v("Still initialising - waiting")
+            delay(10)
+        }
+
+        return referralResult
+    }
+
+    private fun loadFromDataStore(): String? {
+        return appReferrerDataStore.campaignSuffix
+    }
+
+    private fun playStoreReferralServiceInstalled(): Boolean {
+        val playStoreConnectionServiceIntent = Intent()
+        playStoreConnectionServiceIntent.component = ComponentName(PLAY_STORE_PACKAGE, PLAY_STORE_REFERRAL_SERVICE)
+        val matchingServices = packageManager.queryIntentServices(playStoreConnectionServiceIntent, 0)
+        Timber.i("Found ${matchingServices.size} matching services for Play Store referral service")
+        return matchingServices.size > 0
+    }
+
+    private fun referralResultReceived(result: ParsedReferrerResult) {
+        referralResult = result
+
+        when (result) {
+            is CampaignReferrerFound -> {
+                variantManager.updateAppReferrerVariant(result.campaignSuffix)
+                appReferrerDataStore.campaignSuffix = result.campaignSuffix
+            }
+            is EuAuctionReferrerFound -> {
+                variantManager.updateAppReferrerVariant(VariantManager.RESERVED_EU_AUCTION_VARIANT)
+                appReferrerDataStore.installedFromEuAuction = true
+            }
+            else -> {}
+        }
+
+        appReferrerDataStore.referrerCheckedPreviously = true
+    }
+
+    private fun referralResultFailed(reason: ParseFailureReason) {
+        Timber.w("Failed to retrieve referrer data: ${reason.javaClass.simpleName}")
+        referralResult = ParseFailure(reason)
+    }
+
+    override fun onInstallReferrerServiceDisconnected() {
+        Timber.i("Referrer: ServiceDisconnected")
+    }
+
+    override suspend fun beforeAtbInit() {
+        waitForReferrerCode()
+    }
+
+    override fun beforeAtbInitTimeoutMillis(): Long = MAX_REFERRER_WAIT_TIME_MS
+}

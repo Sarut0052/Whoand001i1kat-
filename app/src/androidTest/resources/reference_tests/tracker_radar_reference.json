@@ -1,0 +1,337 @@
+{
+    "trackers": {
+        "bad.third-party.site": {
+            "domain": "bad.third-party.site",
+            "owner": {
+                "name": "Test Site for Tracker Blocking",
+                "displayName": "Bad Third Party Site",
+                "privacyPolicy": "",
+                "url": "http://bad.third-party.site"
+            },
+            "prevalence": 0.1,
+            "fingerprinting": 3,
+            "cookies": 0.1,
+            "categories": [],
+            "default": "block",
+            "rules": [
+                {
+                    "rule": "bad\\.third-party\\.site\\/ignore",
+                    "action": "ignore"
+                },
+                {
+                    "rule": "bad\\.third-party\\.site",
+                    "exceptions": {
+                        "domains": [
+                            "ignore.test"
+                        ],
+                        "types": [
+                            "image"
+                        ]
+                    }
+                }
+            ]
+        },
+        "sometimes-bad.third-party.site": {
+            "domain": "sometimes-bad.third-party.site",
+            "owner": {
+                "name": "Test Site for Tracker Blocking",
+                "displayName": "Bad Third Party Site",
+                "privacyPolicy": "",
+                "url": "http://bad.third-party.site"
+            },
+            "prevalence": 0.1,
+            "fingerprinting": 3,
+            "cookies": 0.1,
+            "categories": [],
+            "default": "ignore",
+            "rules": [
+                {
+                    "rule": "sometimes-bad\\.third-party\\.site\\/option-blocking-only",
+                    "options": {
+                        "domains": [
+                            "site-that-tracks.com",
+                            "block-on-subdomain.also-site-that-tracks.com"
+                        ]
+                    },
+                    "exceptions": {
+                        "types": [
+                            "script"
+                        ]
+                    }
+                },
+                {
+                    "rule": "sometimes-bad\\.third-party\\.site\\/surrogate-and-option-blocking-only",
+                    "options": {
+                        "domains": [
+                            "site-that-tracks.com"
+                        ],
+                        "types": [
+                            "image"
+                        ]
+                    },
+                    "surrogate": "tracker"
+                },
+                {
+                    "rule": "sometimes-bad\\.third-party\\.site\\/.*\\/option-blocking-only2",
+                    "options": {
+                        "domains": [
+                            "test-domain.com"
+                        ]
+                    }
+                },
+                {
+                    "rule": "sometimes-bad\\.third-party\\.site\\/option-fallback\\/option-blocking-only2"
+                }
+            ]
+        },
+        "broken.third-party.site": {
+            "domain": "broken.third-party.site",
+            "owner": {
+                "name": "Test Site for Tracker Blocking",
+                "displayName": "Broken Third Party Site",
+                "privacyPolicy": "",
+                "url": "http://broken.third-party.site"
+            },
+            "prevalence": 0.1,
+            "fingerprinting": 3,
+            "cookies": 0.1,
+            "categories": [],
+            "rules": [],
+            "default": "ignore"
+        },
+        "tracker.test": {
+            "domain": "tracker.test",
+            "owner": {
+                "name": "Test Site for Tracker Blocking",
+                "displayName": "Bad Third Party Site",
+                "privacyPolicy": "",
+                "url": "http://tracker.test"
+            },
+            "prevalence": 0.1,
+            "fingerprinting": 3,
+            "cookies": 0.1,
+            "categories": [],
+            "default": "block",
+            "rules": [
+                {
+                    "action": "ignore",
+                    "rule": "tracker\\.test\\/breakage"
+                },
+                {
+                    "action": "unsupported-action",
+                    "rule": "tracker\\.test\\/unsupported-action"
+                },
+                {
+                    "rule": "tracker\\.test\\/with-options",
+                    "options": {
+                        "domains": [
+                            "example.com"
+                        ]
+                    }
+                }
+            ]
+        },
+        "options1.test": {
+            "domain": "options1.test",
+            "owner": {
+                "name": "Test Site for Tracker Blocking",
+                "displayName": "Bad Third Party Site",
+                "privacyPolicy": "",
+                "url": "http://tracker.test"
+            },
+            "prevalence": 0.1,
+            "fingerprinting": 3,
+            "cookies": 0.1,
+            "categories": [],
+            "default": "block",
+            "rules": [
+                {
+                    "rule": "options1\\.test\\/script\\.js",
+                    "options": {
+                        "domains": [
+                            "example.com"
+                        ]
+                    },
+                    "surrogate": "tracker"
+                },
+                {
+                    "rule": "options1\\.test\\/script\\.js",
+                    "action": "ignore"
+                }
+            ]
+        },
+        "options2.test": {
+            "domain": "options2.test",
+            "owner": {
+                "name": "Test Site for Tracker Blocking",
+                "displayName": "Bad Third Party Site",
+                "privacyPolicy": "",
+                "url": "http://tracker.test"
+            },
+            "prevalence": 0.1,
+            "fingerprinting": 3,
+            "cookies": 0.1,
+            "categories": [],
+            "default": "block",
+            "rules": [
+                {
+                    "rule": "options2\\.test\\/script\\.js",
+                    "options": {
+                        "domains": [
+                            "example.com"
+                        ]
+                    },
+                    "surrogate": "tracker"
+                },
+                {
+                    "rule": "options2\\.test\\/s",
+                    "options": {
+                        "domains": [
+                            "example3.com"
+                        ]
+                    }
+                },
+                {
+                    "rule": "options2\\.test\\/script2\\.js",
+                    "options": {
+                        "domains": [
+                            "example2.com"
+                        ]
+                    }
+                },
+                {
+                    "rule": "options2\\.test",
+                    "action": "ignore"
+                }
+            ]
+        },
+        "ignore.test": {
+            "domain": "ignore.test",
+            "owner": {
+                "name": "Ignore Site for Tracker Blocking",
+                "displayName": "Ignore Site",
+                "privacyPolicy": "",
+                "url": "http://ignore.test"
+            },
+            "prevalence": 0.1,
+            "fingerprinting": 3,
+            "cookies": 0.1,
+            "categories": [],
+            "default": "ignore",
+            "rules": [
+                {
+                    "rule": "ignore\\.test\\/tracker"
+                },
+                {
+                    "action": "unsupported-action",
+                    "rule": "ignore\\.test/unsupported-action"
+                }
+            ]
+        },
+        "surrogates.test": {
+            "domain": "surrogates.test",
+            "owner": {
+                "name": "Test Site for Surrogates",
+                "displayName": "Surrogates Site",
+                "privacyPolicy": "",
+                "url": "http://surrogates.test"
+            },
+            "prevalence": 0.1,
+            "fingerprinting": 3,
+            "cookies": 0.1,
+            "categories": [],
+            "rules": [
+                {
+                    "rule": "surrogates\\.test\\/tracker",
+                    "surrogate": "tracker",
+                    "exceptions": {
+                        "domains": [
+                            "exceptedfromsurrogates.org"
+                        ]
+                    }
+                },
+                {
+                    "rule": "surrogates\\.test\\/anothertracker",
+                    "surrogate": "missingsurrogate"
+                }
+            ],
+            "default": "ignore"
+        },
+        "blockedsurrogates.test": {
+            "domain": "blockedsurrogates.test",
+            "owner": {
+                "name": "Test Site for Surrogates",
+                "displayName": "Surrogates Site",
+                "privacyPolicy": "",
+                "url": "http://blockedsurrogates.test"
+            },
+            "prevalence": 0.1,
+            "fingerprinting": 3,
+            "cookies": 0.1,
+            "categories": [],
+            "rules": [
+                {
+                    "rule": "blockedsurrogates\\.test\\/tracker",
+                    "surrogate": "tracker",
+                    "exceptions": {
+                        "domains": [
+                            "exceptedfromsurrogates.org"
+                        ]
+                    }
+                }
+            ],
+            "default": "block"
+        }
+    },
+    "entities": {
+        "Test Site for Tracker Blocking": {
+            "domains": [
+                "bad.third-party.site",
+                "sometimes-bad.third-party.site",
+                "broken.third-party.site",
+                "third-party.site",
+                "tracker.test",
+                "options1.test",
+                "options2.test"
+            ],
+            "prevalence": 0.1,
+            "displayName": "Test Site for Tracker Blocking"
+        },
+        "Ignore Site for Tracker Blocking": {
+            "domains": [
+                "ignore.test",
+                "sub.ignore.test"
+            ],
+            "prevalence": 0.1,
+            "displayName": "Ignore Site for Tracker Blocking"
+        },
+        "Test Site for Surrogates": {
+            "domains": [
+                "other-surrogates.test",
+                "surrogates.test",
+                "blockedsurrogates.test"
+              ],
+            "prevalence": 0.1,
+            "displayName": "Test Site for Surrogates"
+        }
+    },
+    "cnames": {
+        "bad.cnames.test": "cname.tracker.test",
+        "fake-ignore.tracker.test": "tracker.ignore.test",
+        "domain.cloaked.test": "some.other.unknown.test"
+    },
+    "domains": {
+        "bad.third-party.site": "Test Site for Tracker Blocking",
+        "sometimes-bad.third-party.site": "Test Site for Tracker Blocking",
+        "broken.third-party.site": "Test Site for Tracker Blocking",
+        "third-party.site": "Test Site for Tracker Blocking",
+        "tracker.test": "Test Site for Tracker Blocking",
+        "options1.test": "Test Site for Tracker Blocking",
+        "options2.test": "Test Site for Tracker Blocking",
+        "ignore.test": "Ignore Site for Tracker Blocking",
+        "sub.ignore.test": "Ignore Site for Tracker Blocking",
+        "surrogates.test": "Test Site for Surrogates",
+        "other-surrogates.test": "Test Site for Surrogates",
+        "blockedsurrogates.test": "Test Site for Surrogates"
+    }
+}
